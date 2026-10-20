@@ -1,0 +1,19 @@
+LLM_hierarchy,GroundTruth_hierarchy,n
+Author suggested,Specific function,11
+Author suggested,Structure or domain,34
+Generic function,Generic function,16
+Generic function,Specific function,53
+Generic function,Structure or domain,6
+Generic function,Unknown function,9
+Specific function,Generic function,203
+Specific function,Specific function,1633
+Specific function,Structure or domain,238
+Specific function,Unknown function,17
+Structure or domain,Generic function,7
+Structure or domain,Specific function,119
+Structure or domain,Structure or domain,56
+Structure or domain,Unknown function,14
+Unknown function,Generic function,1
+Unknown function,Specific function,37
+Unknown function,Structure or domain,18
+Unknown function,Unknown function,3

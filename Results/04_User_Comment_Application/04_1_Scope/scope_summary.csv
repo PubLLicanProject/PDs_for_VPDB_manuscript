@@ -1,0 +1,4 @@
+tier,n_pairs,n_genes,n_pmids,n_organisms,n_databases,pct_pairs
+1 Needs a description,6675,6196,600,199,11,20.5
+2 Potential for alternative PD,24945,20674,3063,188,11,76.5
+3 Already covered,986,969,463,20,3,3

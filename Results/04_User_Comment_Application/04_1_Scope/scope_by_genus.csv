@@ -1,0 +1,113 @@
+genus,tier,n_pairs
+Acanthamoeba,1 Needs a description,1
+Acanthamoeba,2 Potential for alternative PD,19
+Aedes,1 Needs a description,31
+Aedes,2 Potential for alternative PD,46
+Anopheles,1 Needs a description,1
+Anopheles,2 Potential for alternative PD,7
+Aphanomyces,1 Needs a description,6
+Aspergillus,1 Needs a description,2209
+Aspergillus,2 Potential for alternative PD,7492
+Aspergillus,3 Already covered,110
+Babesia,1 Needs a description,8
+Babesia,2 Potential for alternative PD,75
+Besnoitia,2 Potential for alternative PD,2
+Blechomonas,1 Needs a description,2
+Blechomonas,2 Potential for alternative PD,1
+Bodo,1 Needs a description,2
+Bodo,2 Potential for alternative PD,4
+Botrytis,1 Needs a description,2
+Candida,1 Needs a description,4
+Candida,2 Potential for alternative PD,14
+Cenococcum,2 Potential for alternative PD,1
+Chromera,1 Needs a description,12
+Chromera,2 Potential for alternative PD,5
+Cladophialophora,2 Potential for alternative PD,6
+Clavispora,1 Needs a description,5
+Coccidioides,2 Potential for alternative PD,3
+Coccidioides,3 Already covered,1
+Coprinopsis,1 Needs a description,2
+Crithidia,1 Needs a description,11
+Crithidia,2 Potential for alternative PD,20
+Cryptococcus,1 Needs a description,29
+Cryptococcus,2 Potential for alternative PD,146
+Cryptococcus,3 Already covered,72
+Cryptosporidium,1 Needs a description,61
+Cryptosporidium,2 Potential for alternative PD,218
+Cyclospora,1 Needs a description,2
+Cyclospora,2 Potential for alternative PD,6
+Cystoisospora,1 Needs a description,3
+Cystoisospora,2 Potential for alternative PD,6
+Dictyostelium,2 Potential for alternative PD,1
+Eimeria,1 Needs a description,64
+Eimeria,2 Potential for alternative PD,81
+Encephalitozoon,1 Needs a description,15
+Endotrypanum,1 Needs a description,2
+Endotrypanum,2 Potential for alternative PD,2
+Entamoeba,1 Needs a description,156
+Entamoeba,2 Potential for alternative PD,867
+Fusarium,1 Needs a description,226
+Fusarium,2 Potential for alternative PD,1071
+Fusarium,3 Already covered,9
+Giardia,1 Needs a description,34
+Giardia,2 Potential for alternative PD,115
+Haemoproteus,1 Needs a description,1
+Hammondia,1 Needs a description,5
+Hammondia,2 Potential for alternative PD,12
+Hepatocystis,1 Needs a description,1
+Histoplasma,1 Needs a description,1
+Homo,2 Potential for alternative PD,13
+Leishmania,1 Needs a description,375
+Leishmania,2 Potential for alternative PD,1040
+Leptomonas,1 Needs a description,8
+Leptomonas,2 Potential for alternative PD,7
+Lutzomyia,1 Needs a description,18
+Lutzomyia,2 Potential for alternative PD,2
+Malassezia,2 Potential for alternative PD,1
+Naegleria,1 Needs a description,9
+Naegleria,2 Potential for alternative PD,18
+Nakaseomyces,2 Potential for alternative PD,7
+Neospora,1 Needs a description,99
+Neospora,2 Potential for alternative PD,57
+Neurospora,1 Needs a description,76
+Neurospora,2 Potential for alternative PD,441
+Neurospora,3 Already covered,50
+Paratrypanosoma,1 Needs a description,1
+Phlebotomus,1 Needs a description,5
+Phlebotomus,2 Potential for alternative PD,1
+Phytophthora,1 Needs a description,10
+Phytophthora,2 Potential for alternative PD,4
+Plasmodium,1 Needs a description,443
+Plasmodium,2 Potential for alternative PD,1748
+Plasmodium,3 Already covered,280
+Podospora,1 Needs a description,8
+Porcisia,1 Needs a description,4
+Pyricularia,1 Needs a description,82
+Pyricularia,2 Potential for alternative PD,56
+Pyricularia,3 Already covered,99
+Rhizopus,1 Needs a description,4
+Saccharomyces,2 Potential for alternative PD,5
+Saprolegnia,1 Needs a description,4
+Sarcocystis,1 Needs a description,3
+Sarcocystis,2 Potential for alternative PD,8
+Schizosaccharomyces,2 Potential for alternative PD,4
+Sclerotinia,1 Needs a description,2
+Sordaria,2 Potential for alternative PD,103
+Spizellomyces,1 Needs a description,1
+Spizellomyces,2 Potential for alternative PD,2
+Talaromyces,2 Potential for alternative PD,2
+Theileria,1 Needs a description,5
+Theileria,2 Potential for alternative PD,44
+Toxoplasma,1 Needs a description,507
+Toxoplasma,2 Potential for alternative PD,1859
+Toxoplasma,3 Already covered,365
+Trichoderma,2 Potential for alternative PD,7
+Trichomonas,1 Needs a description,50
+Trichomonas,2 Potential for alternative PD,117
+Trypanosoma,1 Needs a description,2049
+Trypanosoma,2 Potential for alternative PD,9161
+Ustilago,1 Needs a description,11
+Ustilago,2 Potential for alternative PD,14
+Vitrella,1 Needs a description,5
+Vitrella,2 Potential for alternative PD,3
+Zymoseptoria,2 Potential for alternative PD,1

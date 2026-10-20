@@ -1,0 +1,262 @@
+species,tier,n_pairs
+Acanthamoeba castellanii,1 Needs a description,1
+Acanthamoeba castellanii,2 Potential for alternative PD,19
+Aedes aegypti,1 Needs a description,31
+Aedes aegypti,2 Potential for alternative PD,46
+Anopheles funestus,1 Needs a description,1
+Anopheles funestus,2 Potential for alternative PD,1
+Anopheles gambiae,2 Potential for alternative PD,6
+Aphanomyces astaci,1 Needs a description,3
+Aphanomyces invadans,1 Needs a description,3
+Aspergillus clavatus,2 Potential for alternative PD,2
+Aspergillus fischeri,2 Potential for alternative PD,1
+Aspergillus flavus,1 Needs a description,2
+Aspergillus fumigatus,1 Needs a description,2164
+Aspergillus fumigatus,2 Potential for alternative PD,7300
+Aspergillus fumigatus,3 Already covered,70
+Aspergillus luchuensis,2 Potential for alternative PD,2
+Aspergillus nidulans,1 Needs a description,36
+Aspergillus nidulans,2 Potential for alternative PD,171
+Aspergillus nidulans,3 Already covered,40
+Aspergillus niger,1 Needs a description,1
+Aspergillus niger,2 Potential for alternative PD,11
+Aspergillus novofumigatus,2 Potential for alternative PD,1
+Aspergillus oryzae,1 Needs a description,1
+Aspergillus oryzae,2 Potential for alternative PD,4
+Aspergillus terreus,1 Needs a description,5
+Babesia bigemina,2 Potential for alternative PD,1
+Babesia bovis,1 Needs a description,6
+Babesia bovis,2 Potential for alternative PD,66
+Babesia divergens,2 Potential for alternative PD,4
+Babesia microti,1 Needs a description,2
+Babesia microti,2 Potential for alternative PD,1
+Babesia ovata,2 Potential for alternative PD,3
+Besnoitia besnoiti,2 Potential for alternative PD,2
+Blechomonas ayalai,1 Needs a description,2
+Blechomonas ayalai,2 Potential for alternative PD,1
+Bodo saltans,1 Needs a description,2
+Bodo saltans,2 Potential for alternative PD,4
+Botrytis cinerea,1 Needs a description,2
+Candida albicans,2 Potential for alternative PD,13
+Candida auris,1 Needs a description,4
+Candida auris,2 Potential for alternative PD,1
+Cenococcum geophilum,2 Potential for alternative PD,1
+Chromera velia,1 Needs a description,12
+Chromera velia,2 Potential for alternative PD,5
+Cladophialophora carrionii,2 Potential for alternative PD,6
+Clavispora lusitaniae,1 Needs a description,5
+Coccidioides immitis,2 Potential for alternative PD,1
+Coccidioides immitis,3 Already covered,1
+Coccidioides posadasii,2 Potential for alternative PD,2
+Coprinopsis cinerea,1 Needs a description,2
+Crithidia fasciculata,1 Needs a description,11
+Crithidia fasciculata,2 Potential for alternative PD,20
+Cryptococcus gattii,2 Potential for alternative PD,17
+Cryptococcus neoformans,1 Needs a description,29
+Cryptococcus neoformans,2 Potential for alternative PD,129
+Cryptococcus neoformans,3 Already covered,72
+Cryptosporidium hominis,1 Needs a description,14
+Cryptosporidium hominis,2 Potential for alternative PD,34
+Cryptosporidium muris,1 Needs a description,9
+Cryptosporidium muris,2 Potential for alternative PD,47
+Cryptosporidium parvum,1 Needs a description,38
+Cryptosporidium parvum,2 Potential for alternative PD,137
+Cyclospora cayetanensis,1 Needs a description,2
+Cyclospora cayetanensis,2 Potential for alternative PD,6
+Cystoisospora suis,1 Needs a description,3
+Cystoisospora suis,2 Potential for alternative PD,6
+Dictyostelium discoideum,2 Potential for alternative PD,1
+Eimeria acervulina,1 Needs a description,2
+Eimeria acervulina,2 Potential for alternative PD,5
+Eimeria brunetti,1 Needs a description,2
+Eimeria falciformis,1 Needs a description,2
+Eimeria maxima,1 Needs a description,3
+Eimeria maxima,2 Potential for alternative PD,4
+Eimeria mitis,1 Needs a description,2
+Eimeria necatrix,1 Needs a description,3
+Eimeria necatrix,2 Potential for alternative PD,5
+Eimeria praecox,1 Needs a description,2
+Eimeria tenella,1 Needs a description,48
+Eimeria tenella,2 Potential for alternative PD,67
+Encephalitozoon cuniculi,1 Needs a description,7
+Encephalitozoon hellem,1 Needs a description,6
+Encephalitozoon intestinalis,1 Needs a description,2
+Endotrypanum monterogeii,1 Needs a description,2
+Endotrypanum monterogeii,2 Potential for alternative PD,2
+Entamoeba dispar,1 Needs a description,8
+Entamoeba dispar,2 Potential for alternative PD,11
+Entamoeba histolytica,1 Needs a description,139
+Entamoeba histolytica,2 Potential for alternative PD,850
+Entamoeba invadens,1 Needs a description,5
+Entamoeba invadens,2 Potential for alternative PD,6
+Entamoeba moshkovskii,1 Needs a description,2
+Entamoeba nuttalli,1 Needs a description,2
+Fusarium fujikuroi,1 Needs a description,1
+Fusarium fujikuroi,2 Potential for alternative PD,5
+Fusarium graminearum,1 Needs a description,195
+Fusarium graminearum,2 Potential for alternative PD,1062
+Fusarium graminearum,3 Already covered,9
+Fusarium oxysporum,1 Needs a description,28
+Fusarium oxysporum,2 Potential for alternative PD,1
+Fusarium verticillioides,1 Needs a description,2
+Fusarium verticillioides,2 Potential for alternative PD,3
+Giardia Assemblage,1 Needs a description,34
+Giardia Assemblage,2 Potential for alternative PD,115
+Haemoproteus tartakovskyi,1 Needs a description,1
+Hammondia hammondi,1 Needs a description,5
+Hammondia hammondi,2 Potential for alternative PD,12
+Hepatocystis sp.,1 Needs a description,1
+Histoplasma capsulatum,1 Needs a description,1
+Homo sapiens,2 Potential for alternative PD,13
+Leishmania aethiopica,1 Needs a description,9
+Leishmania aethiopica,2 Potential for alternative PD,10
+Leishmania amazonensis,1 Needs a description,3
+Leishmania amazonensis,2 Potential for alternative PD,1
+Leishmania arabica,1 Needs a description,10
+Leishmania arabica,2 Potential for alternative PD,8
+Leishmania braziliensis,1 Needs a description,12
+Leishmania braziliensis,2 Potential for alternative PD,50
+Leishmania donovani,1 Needs a description,11
+Leishmania donovani,2 Potential for alternative PD,60
+Leishmania enriettii,1 Needs a description,9
+Leishmania enriettii,2 Potential for alternative PD,7
+Leishmania gerbilli,1 Needs a description,9
+Leishmania gerbilli,2 Potential for alternative PD,8
+Leishmania infantum,1 Needs a description,20
+Leishmania infantum,2 Potential for alternative PD,81
+Leishmania major,1 Needs a description,202
+Leishmania major,2 Potential for alternative PD,567
+Leishmania martiniquensis,1 Needs a description,15
+Leishmania martiniquensis,2 Potential for alternative PD,7
+Leishmania mexicana,1 Needs a description,20
+Leishmania mexicana,2 Potential for alternative PD,207
+Leishmania orientalis,1 Needs a description,4
+Leishmania panamensis,1 Needs a description,10
+Leishmania panamensis,2 Potential for alternative PD,9
+Leishmania tarentolae,1 Needs a description,26
+Leishmania tarentolae,2 Potential for alternative PD,13
+Leishmania tropica,1 Needs a description,9
+Leishmania tropica,2 Potential for alternative PD,8
+Leishmania turanica,1 Needs a description,6
+Leishmania turanica,2 Potential for alternative PD,4
+Leptomonas pyrrhocoris,1 Needs a description,4
+Leptomonas pyrrhocoris,2 Potential for alternative PD,6
+Leptomonas seymouri,1 Needs a description,4
+Leptomonas seymouri,2 Potential for alternative PD,1
+Lutzomyia longipalpis,1 Needs a description,18
+Lutzomyia longipalpis,2 Potential for alternative PD,2
+Malassezia globosa,2 Potential for alternative PD,1
+Naegleria fowleri,2 Potential for alternative PD,15
+Naegleria gruberi,1 Needs a description,9
+Naegleria gruberi,2 Potential for alternative PD,3
+Nakaseomyces glabratus,2 Potential for alternative PD,7
+Neospora caninum,1 Needs a description,99
+Neospora caninum,2 Potential for alternative PD,57
+Neurospora crassa,1 Needs a description,76
+Neurospora crassa,2 Potential for alternative PD,441
+Neurospora crassa,3 Already covered,50
+Paratrypanosoma confusum,1 Needs a description,1
+Phlebotomus papatasi,1 Needs a description,5
+Phlebotomus papatasi,2 Potential for alternative PD,1
+Phytophthora infestans,2 Potential for alternative PD,4
+Phytophthora sojae,1 Needs a description,10
+Plasmodium adleri,1 Needs a description,1
+Plasmodium adleri,2 Potential for alternative PD,4
+Plasmodium berghei,1 Needs a description,4
+Plasmodium berghei,2 Potential for alternative PD,118
+Plasmodium berghei,3 Already covered,35
+Plasmodium billcollinsi,1 Needs a description,1
+Plasmodium billcollinsi,2 Potential for alternative PD,4
+Plasmodium blacklocki,1 Needs a description,1
+Plasmodium blacklocki,2 Potential for alternative PD,4
+Plasmodium chabaudi,2 Potential for alternative PD,33
+Plasmodium chabaudi,3 Already covered,7
+Plasmodium coatneyi,1 Needs a description,3
+Plasmodium coatneyi,2 Potential for alternative PD,2
+Plasmodium cynomolgi,1 Needs a description,2
+Plasmodium cynomolgi,2 Potential for alternative PD,8
+Plasmodium falciparum,1 Needs a description,389
+Plasmodium falciparum,2 Potential for alternative PD,1272
+Plasmodium falciparum,3 Already covered,188
+Plasmodium fragile,1 Needs a description,5
+Plasmodium gaboni,1 Needs a description,2
+Plasmodium gaboni,2 Potential for alternative PD,8
+Plasmodium gallinaceum,2 Potential for alternative PD,1
+Plasmodium gallinaceum,3 Already covered,4
+Plasmodium inui,1 Needs a description,5
+Plasmodium knowlesi,1 Needs a description,1
+Plasmodium knowlesi,2 Potential for alternative PD,59
+Plasmodium knowlesi,3 Already covered,10
+Plasmodium malariae,2 Potential for alternative PD,2
+Plasmodium malariae,3 Already covered,5
+Plasmodium ovale,2 Potential for alternative PD,1
+Plasmodium ovale,3 Already covered,4
+Plasmodium praefalciparum,1 Needs a description,1
+Plasmodium praefalciparum,2 Potential for alternative PD,4
+Plasmodium reichenowi,1 Needs a description,1
+Plasmodium reichenowi,2 Potential for alternative PD,5
+Plasmodium reichenowi,3 Already covered,4
+Plasmodium relictum,2 Potential for alternative PD,2
+Plasmodium relictum,3 Already covered,5
+Plasmodium vinckei,1 Needs a description,8
+Plasmodium vinckei,2 Potential for alternative PD,4
+Plasmodium vivax,1 Needs a description,6
+Plasmodium vivax,2 Potential for alternative PD,96
+Plasmodium vivax,3 Already covered,4
+Plasmodium vivax-like,1 Needs a description,1
+Plasmodium yoelii,1 Needs a description,12
+Plasmodium yoelii,2 Potential for alternative PD,121
+Plasmodium yoelii,3 Already covered,14
+Podospora anserina,1 Needs a description,7
+Podospora comata,1 Needs a description,1
+Porcisia hertigi,1 Needs a description,4
+Pyricularia oryzae,1 Needs a description,82
+Pyricularia oryzae,2 Potential for alternative PD,56
+Pyricularia oryzae,3 Already covered,99
+Rhizopus delemar,1 Needs a description,4
+Saccharomyces cerevisiae,2 Potential for alternative PD,5
+Saprolegnia diclina,1 Needs a description,2
+Saprolegnia parasitica,1 Needs a description,2
+Sarcocystis neurona,1 Needs a description,3
+Sarcocystis neurona,2 Potential for alternative PD,8
+Schizosaccharomyces pombe,2 Potential for alternative PD,4
+Sclerotinia sclerotiorum,1 Needs a description,2
+Sordaria macrospora,2 Potential for alternative PD,103
+Spizellomyces punctatus,1 Needs a description,1
+Spizellomyces punctatus,2 Potential for alternative PD,2
+Talaromyces marneffei,2 Potential for alternative PD,1
+Talaromyces stipitatus,2 Potential for alternative PD,1
+Theileria annulata,1 Needs a description,5
+Theileria annulata,2 Potential for alternative PD,19
+Theileria parva,2 Potential for alternative PD,25
+Toxoplasma gondii,1 Needs a description,507
+Toxoplasma gondii,2 Potential for alternative PD,1859
+Toxoplasma gondii,3 Already covered,365
+Trichoderma reesei,2 Potential for alternative PD,7
+Trichomonas vaginalis,1 Needs a description,50
+Trichomonas vaginalis,2 Potential for alternative PD,117
+Trypanosoma brucei,1 Needs a description,830
+Trypanosoma brucei,2 Potential for alternative PD,5048
+Trypanosoma congolense,1 Needs a description,437
+Trypanosoma congolense,2 Potential for alternative PD,618
+Trypanosoma cruzi,1 Needs a description,735
+Trypanosoma cruzi,2 Potential for alternative PD,3442
+Trypanosoma equiperdum,1 Needs a description,5
+Trypanosoma equiperdum,2 Potential for alternative PD,1
+Trypanosoma evansi,1 Needs a description,11
+Trypanosoma evansi,2 Potential for alternative PD,10
+Trypanosoma grayi,1 Needs a description,10
+Trypanosoma grayi,2 Potential for alternative PD,10
+Trypanosoma melophagium,1 Needs a description,3
+Trypanosoma melophagium,2 Potential for alternative PD,2
+Trypanosoma rangeli,1 Needs a description,10
+Trypanosoma rangeli,2 Potential for alternative PD,6
+Trypanosoma theileri,1 Needs a description,5
+Trypanosoma theileri,2 Potential for alternative PD,1
+Trypanosoma vivax,1 Needs a description,3
+Trypanosoma vivax,2 Potential for alternative PD,23
+Ustilago maydis,1 Needs a description,11
+Ustilago maydis,2 Potential for alternative PD,14
+Vitrella brassicaformis,1 Needs a description,5
+Vitrella brassicaformis,2 Potential for alternative PD,3
+Zymoseptoria tritici,2 Potential for alternative PD,1

@@ -1,0 +1,8 @@
+# Store and check out every file byte for byte.
+#
+# Without this, git rewrites line endings per platform. The user-comment records
+# carry newlines inside quoted fields, so a CRLF checkout inflates the character
+# counts the deployment analysis reports: Table S16's "characters removed" moved
+# by up to 37 characters in 32 of its 119 rows. The inputs here are LF, which is
+# what the reported numbers were computed from.
+* -text

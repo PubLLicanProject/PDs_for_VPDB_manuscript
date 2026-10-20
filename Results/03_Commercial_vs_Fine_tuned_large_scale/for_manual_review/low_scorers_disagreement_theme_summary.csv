@@ -1,0 +1,10 @@
+review_theme,n_rows,n_No,n_Review,n_distinct_pairs,genera,example
+extraction_failure (no usable PD),53,52,1,47,Fungi/Other/Plasmodium/Toxoplasma/Trypanosoma,"no relevant gene info in this paper   vs  Mitochondrial small ribosomal subunit mS66, putative"
+unverifiable LLM claim,41,0,41,27,Fungi/Leishmania/Plasmodium/Toxoplasma/Trypanosoma,putative RNA helicase FD1   vs  female development protein FD1
+"symbol_collapse (one label, many genes)",20,20,0,20,Trypanosoma,"DEAD-box RNA helicase LAF2   vs  Mitochondrial small ribosomal subunit mS62, putative"
+ortholog/paralog ambiguity,7,0,7,7,Leishmania/Plasmodium/Toxoplasma/Trypanosoma,microneme secretion regulator PRP1   vs  phosphoglucomutase PGM1
+annotation conflict (LLM vs curator),6,1,5,4,Fungi/Plasmodium/Toxoplasma/Trypanosoma,pheromone-responsive MAPK pathway kinase CPK1   vs  Calcium-dependent protein kinase 1
+other,5,0,5,5,Fungi/Plasmodium,"artemisinin resistance modulator, putative   vs  kelch protein K10"
+wrong_identity,4,4,0,4,Plasmodium,"ATP synthase subunit F1F0-ATP synthase   vs  eukaryotic translation initiation factor 3 subunit H, putative"
+symbol/name collision,3,0,3,3,Fungi/Plasmodium,indole-3-pyruvate decarboxylase CFP   vs  cellular filamentous protein
+LLM under-specified / vague,2,0,2,2,Plasmodium,"gametocyte-expressed protein   vs  AP2 domain transcription factor AP2-O3, putative"

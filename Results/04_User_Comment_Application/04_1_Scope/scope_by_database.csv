@@ -1,0 +1,26 @@
+database,tier,n_pairs
+AmoebaDB,1 Needs a description,166
+AmoebaDB,2 Potential for alternative PD,905
+CryptoDB,1 Needs a description,78
+CryptoDB,2 Potential for alternative PD,226
+FungiDB,1 Needs a description,2682
+FungiDB,2 Potential for alternative PD,9380
+FungiDB,3 Already covered,341
+GiardiaDB,1 Needs a description,34
+GiardiaDB,2 Potential for alternative PD,115
+HostDB,2 Potential for alternative PD,13
+MicrosporidiaDB,1 Needs a description,15
+PiroplasmaDB,1 Needs a description,13
+PiroplasmaDB,2 Potential for alternative PD,119
+PlasmoDB,1 Needs a description,445
+PlasmoDB,2 Potential for alternative PD,1748
+PlasmoDB,3 Already covered,280
+ToxoDB,1 Needs a description,683
+ToxoDB,2 Potential for alternative PD,2031
+ToxoDB,3 Already covered,365
+TriTrypDB,1 Needs a description,2454
+TriTrypDB,2 Potential for alternative PD,10235
+TrichDB,1 Needs a description,50
+TrichDB,2 Potential for alternative PD,117
+VectorBase,1 Needs a description,55
+VectorBase,2 Potential for alternative PD,56

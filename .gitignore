@@ -1,0 +1,66 @@
+# Manuscript drafts (kept locally, not distributed)
+Manuscript/
+
+# Build output of the figure scripts
+EDITS_ONLY/
+Results/07_Paper_Figures/panels_v2/
+# Interface screenshots: show a contributor's name, not distributed
+Results/07_Paper_Figures/assets/
+
+# Rendered images and documents. Only the submitted figures and the slide
+# exports they are built from are tracked.
+*.png
+*.PNG
+*.pdf
+*.docx
+!Results/07_Paper_Figures/figures_published/*.png
+!Results/07_Paper_Figures/slides/*.png
+!Results/07_Paper_Figures/slides/*.PNG
+
+# Plot directories written by the analysis scripts
+Results/01_PipelineComponents/plots_final_June2026/
+Results/02_Optimal_Pipeline_Model_Comparison/plots/full_comparison/
+Results/03_Commercial_vs_Fine_tuned_large_scale/**/plots/
+Results/04_User_Comment_Application/04_1_Scope/plots/
+Results/04_User_Comment_Application/04_2_Results/plots/
+Results/Post_Implementation_Analysis/plots/
+Results/07_Paper_Figures/plots/
+
+# Tables written by scripts but not used downstream
+Results/04_User_Comment_Application/04_1_Scope/uninformative_PDs.tsv
+Results/04_User_Comment_Application/04_2_Results/processed_with_tiers.tsv
+Results/04_User_Comment_Application/04_2_Results/processed_by_*.csv
+Results/04_User_Comment_Application/04_2_Results/batch_needs_description_outstanding.tsv
+Results/04_User_Comment_Application/04_2_Results/tier*_for_review.tsv
+Results/04_User_Comment_Application/04_2_Results/unmatched_pilot_pairs.tsv
+Results/Post_Implementation_Analysis/results/per_comment_summary.csv
+Results/00_Scoring_method_comparison/plots_final_Jun2026/discordant_cases_*.csv
+Results/00_Scoring_method_comparison/plots_final_Jun2026/explore_good_highLev.csv
+Results/00_Scoring_method_comparison/plots_final_Jun2026/indicative_category_thresholds.csv
+Results/00_Scoring_method_comparison/plots_final_Jun2026/real_vs_null_B_distribution.csv
+Results/00_archive_early_comparisons/00_2_representative_subset_selection_2025_10_07/out/all_scores_to_date_07_10_25/plots/
+Results/01_PipelineComponents/verification_benefit/verification_all_pairs.csv
+Results/01_PipelineComponents/verification_benefit/verification_improved_cases.csv
+Results/01_PipelineComponents/new_plots_nosummary/
+Results/03_Commercial_vs_Fine_tuned_large_scale/LARGE_SCALE_NOSUPP_VS_FINETUNED/divergent_reference_pairs.csv
+Results/03_Commercial_vs_Fine_tuned_large_scale/LARGE_SCALE_NOSUPP_VS_FINETUNED/leakage_check.csv
+Results/03_Commercial_vs_Fine_tuned_large_scale/LARGE_SCALE_NOSUPP_VS_FINETUNED/tag_headline.csv
+Results/03_Commercial_vs_Fine_tuned_large_scale/SUPP_vs_noSUPP/apd_rescue_comparison.csv
+Results/03_Commercial_vs_Fine_tuned_large_scale/SUPP_vs_noSUPP/candidate_recovery_by_transition.csv
+Results/03_Commercial_vs_Fine_tuned_large_scale/for_manual_review/low_scorers_disagreements_worklist.csv
+
+# R / Python
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# Editors, OS, assistant config
+.idea/
+.vscode/
+.claude/
+CLAUDE.md
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,3 @@
+comparison,n_pairs,improved,worse,tied,improved_material,worse_material,mean_delta,median_delta,match_gained,match_lost
+select-PD (selected),94,15,15,64,7,12,-0.0051,0,2,6
+verify-PDs (RPD),94,10,9,75,6,6,-6e-4,0,3,3

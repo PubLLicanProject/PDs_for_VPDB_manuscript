@@ -1,0 +1,9 @@
+predicted_stratum,curator_grade,n,pct,tot
+Poor,Excellent,7,11.666666666666666,60
+Poor,Good,45,75,60
+Poor,Acceptable,3,5,60
+Poor,Poor,5,8.333333333333334,60
+Acceptable,Excellent,2,5,40
+Acceptable,Good,36,90,40
+Acceptable,Acceptable,1,2.5,40
+Acceptable,Poor,1,2.5,40

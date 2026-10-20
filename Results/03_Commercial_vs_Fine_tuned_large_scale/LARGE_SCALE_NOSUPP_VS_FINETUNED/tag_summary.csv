@@ -1,0 +1,63 @@
+level,group,Tag,n,pct
+direction,fine-tuned better,symbol_abbreviation_identical,50,11.185682326621924
+direction,fine-tuned better,nomenclature_style_swap,132,29.530201342281877
+direction,fine-tuned better,information_gain,28,6.263982102908278
+direction,fine-tuned better,information_loss,199,44.51901565995526
+direction,fine-tuned better,different_entity,25,5.592841163310962
+direction,fine-tuned better,pipeline_failure_meta_text,4,0.8948545861297539
+direction,fine-tuned better,other,9,2.0134228187919465
+direction,commercial better,symbol_abbreviation_identical,38,15.139442231075698
+direction,commercial better,nomenclature_style_swap,99,39.44223107569721
+direction,commercial better,information_loss,39,15.53784860557769
+direction,commercial better,different_entity,74,29.48207171314741
+direction,commercial better,other,1,0.398406374501992
+transition,Bronze -> Failed,information_loss,1,50
+transition,Bronze -> Failed,other,1,50
+transition,Bronze -> Gold,symbol_abbreviation_identical,10,4.329004329004329
+transition,Bronze -> Gold,nomenclature_style_swap,77,33.333333333333336
+transition,Bronze -> Gold,information_gain,20,8.658008658008658
+transition,Bronze -> Gold,information_loss,112,48.484848484848484
+transition,Bronze -> Gold,different_entity,11,4.761904761904762
+transition,Bronze -> Gold,other,1,0.4329004329004329
+transition,Bronze -> Silver,symbol_abbreviation_identical,3,13.043478260869565
+transition,Bronze -> Silver,nomenclature_style_swap,2,8.695652173913043
+transition,Bronze -> Silver,information_loss,9,39.130434782608695
+transition,Bronze -> Silver,different_entity,9,39.130434782608695
+transition,Failed -> Bronze,information_gain,2,50
+transition,Failed -> Bronze,pipeline_failure_meta_text,2,50
+transition,Failed -> Gold,information_gain,1,100
+transition,Failed -> Silver,pipeline_failure_meta_text,2,100
+transition,Gold -> Bronze,symbol_abbreviation_identical,22,13.017751479289942
+transition,Gold -> Bronze,nomenclature_style_swap,62,36.68639053254438
+transition,Gold -> Bronze,information_loss,21,12.42603550295858
+transition,Gold -> Bronze,different_entity,64,37.8698224852071
+transition,Gold -> Silver,symbol_abbreviation_identical,2,6.0606060606060606
+transition,Gold -> Silver,nomenclature_style_swap,26,78.78787878787878
+transition,Gold -> Silver,information_loss,3,9.090909090909092
+transition,Gold -> Silver,different_entity,2,6.0606060606060606
+transition,Silver -> Bronze,symbol_abbreviation_identical,14,31.818181818181817
+transition,Silver -> Bronze,nomenclature_style_swap,11,25
+transition,Silver -> Bronze,information_loss,11,25
+transition,Silver -> Bronze,different_entity,8,18.181818181818183
+transition,Silver -> Failed,information_loss,3,100
+transition,Silver -> Gold,symbol_abbreviation_identical,37,19.892473118279568
+transition,Silver -> Gold,nomenclature_style_swap,53,28.49462365591398
+transition,Silver -> Gold,information_gain,5,2.6881720430107525
+transition,Silver -> Gold,information_loss,78,41.935483870967744
+transition,Silver -> Gold,different_entity,5,2.6881720430107525
+transition,Silver -> Gold,other,8,4.301075268817204
+genus,Fungi,symbol_abbreviation_identical,4,3.6036036036036037
+genus,Fungi,nomenclature_style_swap,11,9.90990990990991
+genus,Fungi,information_gain,3,2.7027027027027026
+genus,Fungi,information_loss,74,66.66666666666667
+genus,Fungi,different_entity,16,14.414414414414415
+genus,Fungi,pipeline_failure_meta_text,3,2.7027027027027026
+genus,Plasmodium,symbol_abbreviation_identical,84,14.457831325301205
+genus,Plasmodium,nomenclature_style_swap,216,37.177280550774526
+genus,Plasmodium,information_gain,23,3.9586919104991396
+genus,Plasmodium,information_loss,164,28.227194492254732
+genus,Plasmodium,different_entity,83,14.285714285714286
+genus,Plasmodium,pipeline_failure_meta_text,1,0.1721170395869191
+genus,Plasmodium,other,10,1.721170395869191
+genus,Toxoplasma,nomenclature_style_swap,4,66.66666666666667
+genus,Toxoplasma,information_gain,2,33.333333333333336

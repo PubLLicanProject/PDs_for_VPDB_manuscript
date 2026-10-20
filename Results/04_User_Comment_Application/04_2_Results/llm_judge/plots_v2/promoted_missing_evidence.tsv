@@ -1,0 +1,17 @@
+gene_id	pmid	organism	generated_PD	note	n
+TcIL3000.A.H_000961600	35501882	Trypanosoma congolense IL3000 2019	small nucleolar RNA	comment reports only differential expression so snoRNA identity has no support	5
+TcIL3000.A.H_000143800	35501882	Trypanosoma congolense IL3000 2019	microtubule-associated protein, putative	microtubule association absent from the comment	3
+TcIL3000.A.H_000011100	35501882	Trypanosoma congolense IL3000 2019	cell-surface phylome family Fam75 protein	Fam75 assignment absent from the comment	2
+TcIL3000.A.H_000125300	35501882	Trypanosoma congolense IL3000 2019	cell-surface phylome family Fam13 protein	Fam13 assignment absent from the comment	2
+TcIL3000.A.H_000144800	35501882	Trypanosoma congolense IL3000 2019	adenylate cyclase	adenylate cyclase not mentioned in the comment	2
+TcIL3000.A.H_000259100	35501882	Trypanosoma congolense IL3000 2019	brucei alanine-rich protein (BARP) family protein	BARP family absent from the comment	2
+TcIL3000.A.H_000439200	35501882	Trypanosoma congolense IL3000 2019	ingi-related retroposon (pseudogene)	retroposon identity absent from the comment	2
+TcIL3000.A.H_000566700	35501882	Trypanosoma congolense IL3000 2019	brucei alanine-rich protein (BARP) family protein	BARP family absent from the comment	2
+TcIL3000.A.H_000568700	35501882	Trypanosoma congolense IL3000 2019	protein kinase	kinase function absent from the comment	2
+TcIL3000.A.H_000962500	35501882	Trypanosoma congolense IL3000 2019	small nucleolar RNA	snoRNA identity absent from the comment	2
+PF3D7_0832200	25106850	Plasmodium falciparum 3D7	PHISTa family protein	PHISTa family comes from the existing product and the export detail is lost	1
+Tb927.11.18700	35704590	Trypanosoma brucei brucei TREU927	stumpy form differentiation factor	comment reports snoRNA targeting only, not stumpy differentiation	1
+Tb927.11.8280	19309510	Trypanosoma brucei brucei TREU927	exosome complex exonuclease RRP44	RRP44 identity not in comment and phenotype wording differs	1
+PF3D7_0726100	22215999	Plasmodium falciparum 3D7	host defense evasion protein	evasion function rests on a computational prediction alone	1
+PF3D7_1319900	22215999	Plasmodium falciparum 3D7	invasion protein MAL13P1.107	legacy gene ID embedded and invasion role unsupported	1
+Tb927.11.3700	22278056	Trypanosoma brucei brucei TREU927	DUF155 domain-containing protein, putative	DUF155 conflicts with the existing YagE COG1723 annotation	1

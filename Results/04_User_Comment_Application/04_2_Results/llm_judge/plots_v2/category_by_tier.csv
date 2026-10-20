@@ -1,0 +1,10 @@
+tier,category,n,pct
+1 Needs a description,blocked by pipeline guardrail,437,17.536115569823433
+1 Needs a description,placeholder string,518,20.786516853932586
+1 Needs a description,compartment-only string,269,10.79454253611557
+1 Needs a description,substantive description,1268,50.88282504012841
+2 Potential for alternative PD,blocked by pipeline guardrail,20,0.7275372862859222
+2 Potential for alternative PD,placeholder string,41,1.4914514368861405
+2 Potential for alternative PD,compartment-only string,8,0.29101491451436884
+2 Potential for alternative PD,substantive description,2680,97.48999636231356
+3 Already covered,substantive description,481,100

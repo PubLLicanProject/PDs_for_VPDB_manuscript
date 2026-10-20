@@ -1,0 +1,33 @@
+pmid,output_type,n,tot,pct,lab
+21629719,substantive description,6,25,24,"PMID 21629719
+(n=25)"
+21629719,placeholder string,19,25,76,"PMID 21629719
+(n=25)"
+22047078,substantive description,31,31,100,"PMID 22047078
+(n=31)"
+28727848,substantive description,10,168,5.9523809523809526,"PMID 28727848
+(n=168)"
+28727848,compartment-only string,17,168,10.119047619047619,"PMID 28727848
+(n=168)"
+28727848,placeholder string,141,168,83.92857142857143,"PMID 28727848
+(n=168)"
+30964924,substantive description,1,292,0.3424657534246575,"PMID 30964924
+(n=292)"
+30964924,compartment-only string,238,292,81.5068493150685,"PMID 30964924
+(n=292)"
+30964924,placeholder string,52,292,17.80821917808219,"PMID 30964924
+(n=292)"
+30964924,explicit refusal,1,292,0.3424657534246575,"PMID 30964924
+(n=292)"
+35501882,substantive description,126,361,34.903047091412745,"PMID 35501882
+(n=361)"
+35501882,placeholder string,235,361,65.09695290858726,"PMID 35501882
+(n=361)"
+38719885,substantive description,246,246,100,"PMID 38719885
+(n=246)"
+39690155,substantive description,55,55,100,"PMID 39690155
+(n=55)"
+40258068,substantive description,203,204,99.50980392156863,"PMID 40258068
+(n=204)"
+40258068,placeholder string,1,204,0.49019607843137253,"PMID 40258068
+(n=204)"

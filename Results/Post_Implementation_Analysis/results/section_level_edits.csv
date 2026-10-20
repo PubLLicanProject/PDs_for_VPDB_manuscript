@@ -1,0 +1,186 @@
+comment,section,changed,removed,orig_chars,posted_chars
+100300983,Executive summary,False,False,247,247
+100300983,Details,False,False,597,597
+100300983,Evidence,False,False,899,899
+100300983,Additional inferences,False,False,754,754
+100300983,AI-suggested product description,False,False,493,493
+100301013,Executive summary,False,False,342,342
+100301013,Details,False,False,637,637
+100301013,Evidence,False,False,1119,1119
+100301013,Additional inferences,False,False,714,714
+100301013,AI-suggested product description,False,False,500,500
+100301113,Executive summary,False,False,475,475
+100301113,Details,False,False,3541,3541
+100301113,Evidence,False,False,4797,4797
+100301113,Additional inferences,False,False,1494,1494
+100301113,AI-suggested product description,False,False,1073,1073
+100301123,Executive summary,False,False,407,407
+100301123,Details,False,False,1981,1981
+100301123,Evidence,False,False,3326,3326
+100301123,Additional inferences,False,False,1630,1630
+100301123,AI-suggested product description,True,True,1006,0
+100301133,Executive summary,False,False,337,337
+100301133,Details,False,False,1046,1046
+100301133,Evidence,False,False,1674,1674
+100301133,Additional inferences,False,False,956,956
+100301133,AI-suggested product description,False,False,571,571
+100301173,Executive summary,False,False,573,573
+100301173,Details,False,False,3028,3028
+100301173,Evidence,False,False,2960,2960
+100301173,Additional inferences,False,False,1642,1642
+100301173,AI-suggested product description,False,False,911,911
+100301183,Executive summary,False,False,416,416
+100301183,Details,False,False,3077,3077
+100301183,Evidence,False,False,5201,5201
+100301183,Additional inferences,False,False,1804,1804
+100301183,AI-suggested product description,False,False,887,887
+100301213,Executive summary,False,False,374,374
+100301213,Details,False,False,2454,2454
+100301213,Evidence,False,False,3080,3080
+100301213,Additional inferences,False,False,1547,1547
+100301213,AI-suggested product description,False,False,697,697
+100301353,Executive summary,False,False,352,352
+100301353,Details,False,False,1962,1962
+100301353,Evidence,False,False,3675,3675
+100301353,Additional inferences,False,False,1514,1514
+100301353,AI-suggested product description,False,False,622,622
+100301413,Executive summary,False,False,278,278
+100301413,Details,False,False,667,667
+100301413,Evidence,False,False,973,973
+100301413,Additional inferences,False,False,727,727
+100301413,AI-suggested product description,False,False,620,620
+100301433,Executive summary,False,False,408,408
+100301433,Details,False,False,2731,2731
+100301433,Evidence,False,False,3803,3803
+100301433,Additional inferences,False,False,1584,1584
+100301433,AI-suggested product description,False,False,810,810
+100301443,Executive summary,False,False,288,288
+100301443,Details,False,False,1799,1799
+100301443,Evidence,False,False,2918,2918
+100301443,Additional inferences,False,False,931,931
+100301443,AI-suggested product description,False,False,714,714
+100301453,Executive summary,False,False,355,355
+100301453,Details,False,False,1907,1907
+100301453,Evidence,False,False,2984,2984
+100301453,Additional inferences,False,False,1063,1063
+100301453,AI-suggested product description,False,False,612,612
+100301483,Executive summary,False,False,475,475
+100301483,Details,True,False,3169,2524
+100301483,Evidence,True,False,3459,2837
+100301483,Additional inferences,False,False,1531,1531
+100301483,AI-suggested product description,True,False,619,538
+100302443,Executive summary,True,True,450,0
+100302443,Details,True,True,2742,0
+100302443,Evidence,True,True,3802,0
+100302443,Additional inferences,True,True,1458,0
+100302443,AI-suggested product description,True,True,633,0
+100302783,Executive summary,True,False,346,308
+100302783,Details,True,True,2597,0
+100302783,Evidence,True,True,4762,0
+100302783,Additional inferences,True,True,1629,0
+100302783,AI-suggested product description,True,True,940,0
+100302793,Executive summary,False,False,285,285
+100302793,Details,False,False,838,838
+100302793,Evidence,True,True,1617,0
+100302793,Additional inferences,True,True,981,0
+100302793,AI-suggested product description,True,True,717,0
+100302803,Executive summary,False,False,291,291
+100302803,Details,False,False,2178,2178
+100302803,Evidence,True,True,3012,0
+100302803,Additional inferences,True,True,1143,0
+100302803,AI-suggested product description,True,True,988,0
+100302813,Executive summary,False,False,321,321
+100302813,Details,False,False,2255,2255
+100302813,Evidence,True,True,3250,0
+100302813,Additional inferences,True,True,1222,0
+100302813,AI-suggested product description,True,True,1017,0
+100302823,Executive summary,False,False,374,374
+100302823,Details,False,False,1571,1571
+100302823,Evidence,True,True,2914,0
+100302823,Additional inferences,True,True,1087,0
+100302823,AI-suggested product description,True,True,721,0
+100302843,Executive summary,True,False,367,312
+100302843,Details,False,False,1325,1325
+100302843,Evidence,True,True,2495,0
+100302843,Additional inferences,True,True,992,0
+100302843,AI-suggested product description,True,True,687,0
+100302853,Executive summary,True,False,527,467
+100302853,Details,False,False,1613,1613
+100302853,Evidence,True,True,2558,0
+100302853,Additional inferences,True,True,862,0
+100302853,AI-suggested product description,True,True,689,0
+100302863,Executive summary,False,False,499,499
+100302863,Details,False,False,2197,2197
+100302863,Evidence,True,True,2660,0
+100302863,Additional inferences,True,True,1126,0
+100302863,AI-suggested product description,True,True,935,0
+100302873,Executive summary,False,False,360,360
+100302873,Details,False,False,1578,1578
+100302873,Evidence,True,True,2460,0
+100302873,Additional inferences,True,True,1122,0
+100302873,AI-suggested product description,True,True,619,0
+100302883,Executive summary,False,False,305,305
+100302883,Details,False,False,1544,1544
+100302883,Evidence,True,True,2468,0
+100302883,Additional inferences,True,True,825,0
+100302883,AI-suggested product description,True,True,1125,0
+100303813,Executive summary,False,False,345,345
+100303813,Details,False,False,2769,2769
+100303813,Evidence,False,False,3384,3384
+100303813,Additional inferences,False,False,1521,1521
+100303813,AI-suggested product description,False,False,832,832
+100303833,Executive summary,True,True,407,0
+100303833,Details,True,True,2576,0
+100303833,Evidence,True,True,3156,0
+100303833,Additional inferences,True,True,1518,0
+100303833,AI-suggested product description,True,True,1191,0
+100303983,Executive summary,True,True,319,0
+100303983,Details,True,True,2099,0
+100303983,Evidence,True,True,4175,0
+100303983,Additional inferences,True,True,1109,0
+100303983,AI-suggested product description,True,True,654,0
+100304423,Executive summary,False,False,368,368
+100304423,Details,False,False,2837,2837
+100304423,Evidence,False,False,3741,3741
+100304423,Additional inferences,False,False,1576,1576
+100304423,AI-suggested product description,False,False,941,941
+100304433,Executive summary,False,False,493,493
+100304433,Details,False,False,2894,2894
+100304433,Evidence,False,False,5223,5223
+100304433,Additional inferences,False,False,1568,1568
+100304433,AI-suggested product description,False,False,1198,1198
+100304443,Executive summary,False,False,340,340
+100304443,Details,False,False,1864,1864
+100304443,Evidence,False,False,2628,2628
+100304443,Additional inferences,False,False,1281,1281
+100304443,AI-suggested product description,False,False,843,843
+100304453,Executive summary,False,False,431,431
+100304453,Details,False,False,3028,3028
+100304453,Evidence,False,False,5201,5201
+100304453,Additional inferences,False,False,1212,1212
+100304453,AI-suggested product description,False,False,1187,1187
+100304463,Executive summary,False,False,382,382
+100304463,Details,False,False,2777,2777
+100304463,Evidence,False,False,5230,5230
+100304463,Additional inferences,False,False,1311,1311
+100304463,AI-suggested product description,False,False,876,876
+100304473,Executive summary,False,False,360,360
+100304473,Details,False,False,2211,2211
+100304473,Evidence,False,False,3914,3914
+100304473,Additional inferences,False,False,1558,1558
+100304473,AI-suggested product description,False,False,976,976
+100304483,Executive summary,False,False,371,371
+100304483,Details,False,False,1680,1680
+100304483,Evidence,False,False,2865,2865
+100304483,Additional inferences,False,False,1265,1265
+100304483,AI-suggested product description,False,False,586,586
+100307713,Executive summary,False,False,340,340
+100307713,Details,False,False,1063,1063
+100307713,Evidence,False,False,1970,1970
+100307713,Additional inferences,False,False,687,687
+100307713,AI-suggested product description,False,False,598,598
+100307723,Executive summary,False,False,347,347
+100307723,Details,False,False,2047,2047
+100307723,Evidence,False,False,2846,2846
+100307723,Additional inferences,False,False,1267,1267
+100307723,AI-suggested product description,False,False,1039,1039

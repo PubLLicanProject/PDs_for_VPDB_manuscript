@@ -1,0 +1,197 @@
+row_id,pmid,gene_ID,LLM_PD,curated_PD,grade_code,curator_grade,curator_note,predicted_stratum,Levenshtein,BioMedBERT,design_weight,source
+dev_PF3D7_0503300_25188378,25188378,PF3D7_0503300,SR protein kinase CLK-3,serine/arginine-rich splicing factor 12,5,Poor,Please see the Materials and Methods section. CLK-3 has the gene ID PF3D7_1114700. Please see the correct description on PlasmoDB: https://plasmodb.org/plasmo/app/record/gene/PF3D7_0503300,development_set,0.42105263157894735,0.907712996006012,1,development_set
+dev_PF3D7_0826100_28790316,28790316,PF3D7_0826100,virulence factor HEUL,"HECT-like E3 ubiquitin ligase, putative",5,Poor,The analysis was done in P. yoelii. The evidence code should be ISO. Please see correct product description in publication and PlasmoDB: https://plasmodb.org/plasmo/app/record/gene/PF3D7_0826100#AllProducts,development_set,0.2222222222222222,0.8627548217773438,1,development_set
+dev_TGME49_289680_19165333,19165333,TGME49_289680,vesicle trafficking regulator RAB11A,ras-related protein RAB11A,3,Acceptable,Current product on VEuPathDB should be the preferred product description. This could maybe be a possible alternative product. ,development_set,0.375,0.8968816995620728,1,development_set
+dev_Tb927.7.5940_19444208,19444208,Tb927.7.5940,citrate transporter PAD2,Protein Associated with Differentiation,3,Acceptable,Current product on VEuPathDB should be the preferred product description.  Maybe possible alternative product.,development_set,0.3846153846153846,0.886947751045227,1,development_set
+dev_TGME49_287270_22144892,22144892,TGME49_287270,apicoplast protein import factor PPP1,peripheral plastid protein 1,3,Acceptable,"I would use the current ToxoDB product description as main product. The current product description is based on the following sentence: Our studies suggest that this peripheral plastid protein, PPP1�",development_set,0.5172413793103448,0.940650224685669,1,development_set
+dev_Tb927.3.1600_27991487,27991487,Tb927.3.1600,intermembrane space chaperone TIM10,Mitochondrial import inner membrane translocase subunit 10,3,Acceptable,Current product on VEuPathDB should be the preferred product description. This could maybe be a possible alternative product. ,development_set,0.45238095238095233,0.8141797780990601,1,development_set
+dev_PF3D7_0822700_28115054,28115054,PF3D7_0822700,sporozoite egress protein TRP1,"thrombospondin-related protein 1, putative",3,Acceptable,"Incorrect evidence code. Evidence code should be ISO, the experiments were done in P. berghei. Current product description on VEuPathDB should be the preferred product. This could maybe be a possible alternative product. ",development_set,0.5454545454545454,0.8417847156524658,1,development_set
+dev_PF3D7_0813700_30212465,30212465,PF3D7_0813700,apicoplast biogenesis protein ABCF1,ABC transporter F family member 1,3,Acceptable,Current product on VEuPathDB should be the preferred product description. This could maybe be a possible alternative product. ,development_set,0.33333333333333337,0.8974581956863403,1,development_set
+dev_PF3D7_0301800_16507167,16507167,PF3D7_0301800,exported protein,"Plasmodium exported protein, unknown function",2,Good,Incorrect evidence code. IEP is an experimental evidence code. This gene has not been experimentally verified as exported into the host cell. ,development_set,0.5,0.8801751732826233,1,development_set
+dev_Tb927.5.890_20382188,20382188,Tb927.5.890,oligosaccharyltransferase complex subunit,"oligosaccharyl transferase subunit, putative",2,Good,Putative should be part of the product description: https://tritrypdb.org/tritrypdb/app/record/gene/Tb927.5.890#AllProducts,development_set,0.88,0.980988621711731,1,development_set
+dev_PF3D7_1355700_25011111,25011111,PF3D7_1355700,NIF-like phosphatase NIF3,"NLI interacting factor-like phosphatase, putative",2,Good,"Incorrect evidence code. Product description should include putative. Evidence code should be ISO, the experiments were done in P. berghei. Please also see: https://plasmodb.org/plasmo/app/record/gene/PF3D7_1355700#AllProducts",development_set,0.7142857142857143,0.8800419569015503,1,development_set
+dev_PF3D7_1309200_25011111,25011111,PF3D7_1309200,protein phosphatase PPM6,"protein phosphatase PPM6, putative",2,Good,"Incorrect evidence code. Product description should include putative. Evidence code should be ISO, the experiments were done in P. berghei. Please also see: https://plasmodb.org/plasmo/app/record/gene/PF3D7_1309200#AllProducts",development_set,1.0,0.9447864294052124,1,development_set
+dev_PF3D7_1138500_25011111,25011111,PF3D7_1138500,gametocyte sex allocation regulator PPM2,"protein phosphatase PPM2, putative",2,Good,"Incorrect evidence code. Product description should include putative. Evidence code should be ISO, the experiments were done in P. berghei.",development_set,0.2962962962962963,0.8403422832489014,1,development_set
+dev_PF3D7_0609800_26526684,26526684,PF3D7_0609800,palmitoyltransferase DHHC2,"palmitoyltransferase DHHC2, putative",2,Good,The evidence code should be ISO. Experiments were done in P. berghei. The product description should be putative: https://plasmodb.org/plasmo/app/record/gene/PF3D7_0609800#AllProducts,development_set,1.0,0.8981181383132935,1,development_set
+dev_PF3D7_1446500_30050042,30050042,PF3D7_1446500,nucleoporin NUP313,"nucleoporin NUP313, putative",2,Good,"Incorrect evidence code. Product description should include putative. Evidence code should be ISO, the experiments were done in P. berghei. Please also see: https://plasmodb.org/plasmo/app/record/gene/PF3D7_1446500#AllProducts",development_set,1.0,0.8836228251457214,1,development_set
+dev_PF3D7_0617600_31363031,31363031,PF3D7_0617600,STEVOR variant,stevor,2,Good,,development_set,0.6,0.976929247379303,1,development_set
+dev_Tb927.10.7580_31392978,31392978,Tb927.10.7580,nuclear transport protein Xpo-5,"Exportin-5, putative",2,Good,"Ideally, I would use exportin-5 as preferred product. This is also the recommended product in UniProt. ",development_set,0.4242424242424242,0.9149787425994873,1,development_set
+dev_Tb927.11.6660_33589495,33589495,Tb927.11.6660,kDNA-associated protein,kDNA-linked TEX-like protein,2,Good,,development_set,0.6274509803921569,0.9711636304855347,1,development_set
+dev_PF3D7_1314200_15722485,15722485,PF3D7_1314200,telomerase reverse transcriptase TERT,telomerase reverse transcriptase,1,Excellent,The gene name should not be part of the product description. In particular for such a well recognised product. Please also see UniProt:  https://www.uniprot.org/uniprotkb?query=telomerase+reverse+transcriptase,development_set,1.0,1.0000003576278687,1,development_set
+dev_Afu1g14660_17432932,17432932,Afu1g14660,secondary metabolite gene cluster regulator LaeA,Secondary metabolism regulator laeA,1,Excellent,In A. fumigatus genes names do not start with a capital letter. Please also see: https://fungidb.org/fungidb/app/record/gene/Afu1g14660#AllProducts,development_set,0.8192771084337349,0.9937993288040161,1,development_set
+dev_Afu3g11250_19220748,19220748,Afu3g11250,conidiation regulator Ace2,Conidiophore development regulator ace2,1,Excellent,,development_set,0.7076923076923076,0.9912078380584717,1,development_set
+dev_Tb927.3.3540_19525551,19525551,Tb927.3.3540,nucleoporin NUP53B,Nucleoporin NUP53b,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_Tb927.11.11090_19525551,19525551,Tb927.11.11090,nucleoporin Nup140,Nucleoporin NUP140,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_Tb927.6.1850_20121244,20121244,Tb927.6.1850,quiescin sulfhydryl oxidase QSOX,quiescin sulfhydryl oxidase,1,Excellent,Gene name should not be part of the product description. Please also see: https://fungidb.org/fungidb/app/record/gene/Afu1g14660#AllProducts,development_set,1.0,0.9999997615814209,1,development_set
+dev_Tb927.1.1330_20403364,20403364,Tb927.1.1330,UTP-specific terminal uridylyltransferase MEAT1,Mitochondrial Editosome-like Complex TUTase,1,Excellent,,development_set,0.33333333333333337,0.9250537157058716,1,development_set
+dev_Afu3g05650_20545865,20545865,Afu3g05650,trehalose-6-phosphate phosphatase OrlA,Trehalose 6-phosphate phosphatase (T6PP),1,Excellent,In A. fumigatus genes names do not start with a capital letter.,development_set,0.8888888888888888,0.9457985162734985,1,development_set
+dev_TGME49_243545_20658557,20658557,TGME49_243545,apical polar ring protein RNG1,apical ring protein RNG1,1,Excellent,,development_set,0.8636363636363636,0.9818859100341797,1,development_set
+dev_Afu2g04210_22046314,22046314,Afu2g04210,p-hydroxyphenylpyruvate dioxygenase HmgX,L-tyrosine degradation gene cluster protein hmgX,1,Excellent,,development_set,0.4545454545454546,0.9634503722190857,1,development_set
+dev_PF3D7_0201800_22970262,22970262,PF3D7_0201800,knob-associated heat shock protein 40,knob associated heat shock protein 40,1,Excellent,,development_set,1.0,0.9866988658905029,1,development_set
+dev_Tb927.11.1790_23133390,23133390,Tb927.11.1790,histone H1,histone H1,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_Tb927.7.1470_23326569,23326569,Tb927.7.1470,ATP synthase subunit c-3,"ATPase subunit 9, putative, Mitochondrial ATP synthase subunit c-3",1,Excellent,,development_set,0.7586206896551724,0.9842974543571472,1,development_set
+dev_Afu7g00170_23368997,23368997,Afu7g00170,prenyltransferase NscD,Prenyltransferase nscD,1,Excellent,,development_set,1.0,0.9999998211860657,1,development_set
+dev_Afu7g00130_23368997,23368997,Afu7g00130,transcriptional regulator NscR,C6 finger domain transcription factor nscR,1,Excellent,,development_set,0.6388888888888888,0.9539943337440491,1,development_set
+dev_TGME49_224290_23638681,23638681,TGME49_224290,palmitoyltransferase DHHC5,palmitoyltransferase DHHC5,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_TGME49_266940_23638681,23638681,TGME49_266940,palmitoyltransferase DHHC16,palmitoyltransferase DHHC16,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_TGME49_255650_23638681,23638681,TGME49_255650,palmitoyltransferase DHHC8,palmitoyltransferase DHHC8,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_TGME49_213550_23638681,23638681,TGME49_213550,palmitoyltransferase DHHC4,palmitoyltransferase DHHC4,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_Afu1g06210_23844980,23844980,Afu1g06210,phosphoacetylglucosamine mutase AGM1,Phosphoacetylglucosamine mutase,1,Excellent,,development_set,0.9253731343283582,0.9182562828063965,1,development_set
+dev_PF3D7_1017100_23937520,23937520,PF3D7_1017100,rhoptry neck protein RON12,rhoptry neck protein 12,1,Excellent,The gene name should not be part of the product description. ,development_set,1.0,0.9561541080474854,1,development_set
+dev_Afu4g02970_23996062,23996062,Afu4g02970,Ca2+-gated ion channel and phospholipid scramblase TMEM16,Dual function calcium channel/ scramblase protein,1,Excellent,,development_set,0.56,0.9340255856513977,1,development_set
+dev_TGME49_218270_24070999,24070999,TGME49_218270,rhoptry protein ROP48,rhoptry protein ROP48,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_Afu8g00420_24116213,24116213,Afu8g00420,fumagillin cluster transcription factor fumR,C6 finger transcription factor fumR,1,Excellent,,development_set,0.7848101265822784,0.9666717648506165,1,development_set
+dev_TGME49_290950_24147036,24147036,TGME49_290950,clathrin heavy chain CHC1,clathrin heavy chain,1,Excellent,,development_set,1.0,0.9999999403953552,1,development_set
+dev_Tb927.8.3680_24582333,24582333,Tb927.8.3680,kinetoplastid kinetochore protein KKT4,kinetoplastid kinetochore protein 4,1,Excellent,,development_set,1.0,0.9619472026824951,1,development_set
+dev_TGME49_289100_24841368,24841368,TGME49_289100,microneme protein MIC18,protein hook,1,Excellent,,development_set,1.0,0.9999999403953552,1,development_set
+dev_TGME49_241000_24841368,24841368,TGME49_241000,rhoptry protein ROP51,rhoptry protein ROP51,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_TGME49_294790_24841368,24841368,TGME49_294790,microneme protein MIC19,microneme protein MIC19,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_PF3D7_1021800_24855263,24855263,PF3D7_1021800,schizont egress antigen SEA-1,schizont egress antigen-1,1,Excellent,,development_set,0.92,0.9680334329605103,1,development_set
+dev_PF3D7_1329700_24877144,24877144,PF3D7_1329700,apicoplast calcium binding protein 1,apicoplast calcium binding protein 1,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_PF3D7_0507100_24913268,24913268,PF3D7_0507100,60S ribosomal protein uL4,60S ribosomal protein L4,1,Excellent,,development_set,0.975609756097561,0.9454455375671387,1,development_set
+dev_PF3D7_0706400_24913268,24913268,PF3D7_0706400,60S ribosomal protein eL37,60S ribosomal protein L37,1,Excellent,,development_set,0.9767441860465115,0.9645466804504395,1,development_set
+dev_Tb927.7.2650_25180513,25180513,Tb927.7.2650,subpellicular corset protein CAP51V,Cytoskeleton associated protein 51V,1,Excellent,,development_set,0.4444444444444444,0.8042636513710022,1,development_set
+dev_TGME49_283510_25393004,25393004,TGME49_283510,IMC-associated protein IAP1,IMC-associated protein IAP1,1,Excellent,,development_set,1.0,1.000000238418579,1,development_set
+dev_Afu6g03460_25582336,25582336,Afu6g03460,fumipyrrole biosynthesis protein FmpC,Fumipyrrole biosynthesis protein C,1,Excellent,Gene name should not be part of the product description. Also in A. fumigatus gene names should not start with a capital letter. ,development_set,0.9577464788732395,0.9580248594284058,1,development_set
+dev_Afu6g03450_25582336,25582336,Afu6g03450,secondary metabolite biosynthesis protein FmpB,N-methyltransferase fmpB,1,Excellent,,development_set,0.45714285714285713,0.9561161994934082,1,development_set
+dev_TGME49_304670_25691595,25691595,TGME49_304670,inner membrane complex protein IMC23,inner membrane complex protein IMC23,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_TGME49_217510_25691595,25691595,TGME49_217510,inner membrane complex protein IMC19,inner membrane complex protein IMC19,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_PF3D7_0503600_25802338,25802338,PF3D7_0503600,myosin B,myosin B,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_TGME49_222170_25974303,25974303,TGME49_222170,dense granule protein GRA17,dense granule protein GRA17,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_Tb927.6.2400_26224545,26224545,Tb927.6.2400,gamma-tubulin complex component GCP4,Gamma-tubulin complex component 4,1,Excellent,Gene name should not be part of the product description. ,development_set,1.0,0.9684200286865234,1,development_set
+dev_Afu4g14580_26242966,26242966,Afu4g14580,methyltransferase TpcA,O-methyltransferase tpcA,1,Excellent,Gene name should not start with a capital letter in A. fumigatus.,development_set,1.0,0.9740430116653442,1,development_set
+dev_Afu4g14570_26242966,26242966,Afu4g14570,trypacidin biosynthesis protein TpcB,Trypacidin synthesis protein B,1,Excellent,Gene name should not be part of the product description. It also should not start with a capital letter. ,development_set,0.9090909090909091,0.9499578475952148,1,development_set
+dev_Afu4g14460_26242966,26242966,Afu4g14460,trypacidin biosynthesis methyltransferase TpcM,Methyltransferase tpcM,1,Excellent,,development_set,0.6470588235294117,0.9659281969070435,1,development_set
+dev_Afu4g14480_26242966,26242966,Afu4g14480,trypacidin biosynthesis protein TpcL,emodin anthrone oxidase,1,Excellent,,development_set,0.3728813559322034,0.8808857798576355,1,development_set
+dev_Afu4g14550_26242966,26242966,Afu4g14550,trypacidin biosynthesis co-activator TpcD,Trypacidin cluster transcriptional coactivator tpcD,1,Excellent,,development_set,0.7173913043478263,0.9818769097328186,1,development_set
+dev_Tb927.7.1060_26378228,26378228,Tb927.7.1060,chromatin silencing factor FYRP,ISWI complex protein,1,Excellent,,development_set,0.36065573770491793,0.9000470638275146,1,development_set
+dev_Afu7g02260_26529322,26529322,Afu7g02260,conidiation regulator SomA,Transcriptional activator somA,1,Excellent,,development_set,0.5714285714285714,0.8912365436553955,1,development_set
+dev_Tb927.11.9780_26891179,26891179,Tb927.11.9780,nucleoporin NUP119,Nucleoporin NUP119,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_Afu3g07870_27048799,27048799,Afu3g07870,galactosaminogalactan deacetylase Agd3,Galactosaminogalactan deacetylase,1,Excellent,,development_set,0.9295774647887324,0.9436829090118408,1,development_set
+dev_TGME49_228420_27247232,27247232,TGME49_228420,protein kinase A catalytic subunit PKAc2,cAMP-dependent protein kinase subunit PKAc2,1,Excellent,,development_set,0.6376811594202898,0.9695652723312378,1,development_set
+dev_TGME49_290700_27486190,27486190,TGME49_290700,dense granule protein GRA25,dense granule protein GRA25,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_TGME49_270910_27490259,27490259,TGME49_270910,glycerol 3-phosphate acyltransferase ATS1,glycerol 3-phosphate acyltransferase ATS1,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_TGME49_265790_27594426,27594426,TGME49_265790,claudin-like apicomplexan microneme protein CLAMP,claudin-like apicomplexan microneme protein,1,Excellent,,development_set,1.0,1.0,1,development_set
+dev_Afu6g07980_27649508,27649508,Afu6g07980,cyclin-dependent serine/threonine kinase NimX,"Cyclin-dependent serine/threonine kinase, putative",1,Excellent,,development_set,0.9411764705882352,0.9336705207824707,1,development_set
+dev_Afu3g14150_27649508,27649508,Afu3g14150,F-box protein Fbx15,F-box protein 15,1,Excellent,,development_set,0.8125,0.9496356248855591,1,development_set
+dev_Afu3g09670_27649508,27649508,Afu3g09670,transcriptional regulator OefC,"C6 transcription factor, putative",1,Excellent,,development_set,0.679245283018868,0.8501571416854858,1,development_set
+dev_PF3D7_1301700_27653778,27653778,PF3D7_1301700,CX3CL1-binding protein CBP2,CX3CL1-binding protein 2,1,Excellent,,development_set,1.0,0.9519751071929932,1,development_set
+dev_TGME49_243200_27696623,27696623,TGME49_243200,inner membrane complex protein IMC29,inner membrane complex protein IMC29,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_TGME49_259630_27696623,27696623,TGME49_259630,inner membrane complex protein IMC27,inner membrane complex protein IMC27,1,Excellent,,development_set,1.0,0.9999998807907104,1,development_set
+dev_Tb927.5.1320_28034897,28034897,Tb927.5.1320,kinetochore-associated protein KKIP2,Kinetochore interacting protein 2,1,Excellent,,development_set,0.7540983606557377,0.9373811483383179,1,development_set
+dev_TGME49_226040_28475612,28475612,TGME49_226040,calmodulin CaM3,calmodulin CAM3,1,Excellent,,development_set,1.0,1.0000001192092896,1,development_set
+dev_PF3D7_0909200_28916755,28916755,PF3D7_0909200,protein O-fucosyltransferase POFUT2,GDP-fucose protein O-fucosyltransferase 2,1,Excellent,,development_set,0.8253968253968254,0.9524524807929993,1,development_set
+dev_Tb927.8.6370_29091964,29091964,Tb927.8.6370,flagellar pocket collar protein FPC4,Flagellar pocket collar protein 4,1,Excellent,,development_set,1.0,0.9707155227661133,1,development_set
+dev_Tb927.6.4330_29385523,29385523,Tb927.6.4330,telomere-associated protein,telomere-associated protein,1,Excellent,,development_set,1.0,1.0000001192092896,1,development_set
+dev_Afu6g11110_30044771,30044771,Afu6g11110,C6 zinc finger domain transcription factor SclB,Sclerotia-like,1,Excellent,,development_set,0.29508196721311475,0.8166253566741943,1,development_set
+dev_PF3D7_0209200_30235972,30235972,PF3D7_0209200,RNA exosome complex subunit MTR3,"exosome complex component MTR3, putative",1,Excellent,,development_set,0.6923076923076923,0.9352945685386658,1,development_set
+dev_Tb927.8.1530_30503212,30503212,Tb927.8.1530,oligopeptide transporter GPR89,"Golgi pH regulator, putative",1,Excellent,,development_set,0.4285714285714286,0.8997844457626343,1,development_set
+dev_PF3D7_1202000_30728406,30728406,PF3D7_1202000,DEAD box helicase PSH2,ATP-dependent DNA/RNA helicase PSH2,1,Excellent,,development_set,0.5531914893617021,0.9456947445869446,1,development_set
+dev_PF3D7_1344200_31087747,31087747,PF3D7_1344200,HSP110 family chaperone GRP170,endoplasmic reticulum chaperone GRP170,1,Excellent,,development_set,0.5555555555555556,0.9440531730651855,1,development_set
+dev_Afu6g06710_31131706,31131706,Afu6g06710,geranylgeranyltransferase type I subunit beta Cdc43,"Geranylgeranyltransferase type I beta subunit, putative",1,Excellent,,development_set,0.826086956521739,0.950508713722229,1,development_set
+dev_Afu5g14910_31548684,31548684,Afu5g14910,collagen-like protein CgnA,Collagen-like protein CgnA,1,Excellent,,development_set,1.0,0.9999998211860657,1,development_set
+dev_Tb927.10.4200_31795916,31795916,Tb927.10.4200,kinetochore protein KKT24,Kinetoplastid kinetochore protein 24,1,Excellent,,development_set,0.7307692307692308,0.9296165704727173,1,development_set
+dev_Tb927.9.13970_31795916,31795916,Tb927.9.13970,KOK complex component KKIP9,NUFIP body protein 2,1,Excellent,,development_set,0.36,0.9307640790939331,1,development_set
+dev_Tb927.9.6420_31795916,31795916,Tb927.9.6420,kinetochore protein KKT22,Kinetoplastid kinetochore protein 22,1,Excellent,,development_set,0.7307692307692308,0.92497318983078,1,development_set
+dev_Tb927.7.1360_32295845,32295845,Tb927.7.1360,PFR assembly factor 2,Paraflagellar rod (PFR) assembly factor 2,1,Excellent,,development_set,0.6785714285714286,0.9579282402992249,1,development_set
+dev_Tb927.7.4370_32518185,32518185,Tb927.7.4370,Spef1-associated factor 1,Spef1-associated factor 1,1,Excellent,,development_set,1.0,1.0,1,development_set
+1,17026746,LmjF.36.0460,VPS45,"vacuolar protein sorting-associated protein 45, putative",3,Acceptable,This is a gene symbol and not a product description,Poor,0.125,0.920235097,11.916667,bronze_rescore
+2,26639022,PKNH_1005500,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",2,Good,NA,Poor,0.328767123,0.935094595,11.916667,bronze_rescore
+3,31348803,PCHAS_0515500,protein phosphatase 1 regulatory subunit GEXP15,"protein GEXP15, putative",2,Good,NA,Poor,0.311111111,0.848665237,11.916667,bronze_rescore
+4,26525978,PRELSG_0305500,supraspliceosome complex component ZRANB2,"zinc finger Ran-binding domain-containing protein 2, putative",2,Good,NA,Poor,0.313253012,0.881397307,11.916667,bronze_rescore
+5,34943148,TGME49_304730,cell cycle regulator MOB1,MOB-like protein phocein,1,Excellent,NA,Poor,0.318181818,0.852032781,11.916667,bronze_rescore
+6,21245033,PocGH01_09030100,U4/U6 snRNP component SNU13,"13 kDa ribonucleoprotein-associated protein, putative",2,Good,NA,Poor,0.327868852,0.921100259,11.916667,bronze_rescore
+7,25299517,MGG_04933,no relevant gene info in this paper,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",5,Poor,Information is present in Table 1,Poor,0.282352941,0.817850351,11.916667,bronze_rescore
+8,33495622,PCHAS_1107800,rhoptry secretion complex protein Nd6,"ND6 protein, putative",2,Good,NA,Acceptable,0.35,0.905780911,50.300000,bronze_rescore
+9,21245033,PRCDC_1326700,nonsense-mediated decay pathway protein UPF3B,"regulator of nonsense transcripts 3B, putative",2,Good,NA,Acceptable,0.394366197,0.917731881,50.300000,bronze_rescore
+10,21245033,PVP01_1210900,pre-mRNA processing factor 4,"U4/U6 small nuclear ribonucleoprotein PRP4, putative",2,Good,NA,Acceptable,0.382352941,0.95348978,50.300000,bronze_rescore
+11,32019597,PY17X_0111300,SWIB domain-containing protein,"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin, putative",2,Good,NA,Acceptable,0.382978723,0.85905838,50.300000,bronze_rescore
+12,23962112,PRCDC_1451800,trans-Golgi network SNARE protein STX6,"syntaxin-6, putative",2,Good,NA,Poor,0.292682927,0.903547883,11.916667,bronze_rescore
+13,19165333,PF3D7_1320600,small GTPase Rab11A,ras-related protein Rab-11A,1,Excellent,NA,Poor,0.256410256,0.911041617,11.916667,bronze_rescore
+14,21245033,PGAL8A_00392600,tri-snRNP complex component SART1,"U4/U6.U5 tri-snRNP-associated protein 1, putative",2,Good,NA,Acceptable,0.53125,0.917839944,50.300000,bronze_rescore
+15,31348803,PRCDC_1030900,protein phosphatase 1 regulatory subunit GEXP15,"protein GEXP15, putative",2,Good,NA,Poor,0.311111111,0.848665237,11.916667,bronze_rescore
+16,32117098,AN4694,"hypothetical protein, conserved","Transcriptional regulator CtiF, putative",5,Poor,NA,Acceptable,0.338983051,0.879451394,50.300000,bronze_rescore
+17,25011111,PCHAS_1211800,FCP phosphatase family protein NIF4,"NLI interacting factor-like phosphatase, putative",2,Good,NA,Acceptable,0.424242424,0.925548911,50.300000,bronze_rescore
+18,26639022,PBANKA_1242000,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",2,Good,NA,Poor,0.328767123,0.935094595,11.916667,bronze_rescore
+19,20195509,PRELSG_1144200,ApiAP2 family transcription factor SIP2,"SPE2-interacting protein, putative",2,Good,NA,Acceptable,0.428571429,0.947106004,50.300000,bronze_rescore
+20,23336032,PF3D7_0527000,minichromosome maintenance protein MCM3,"DNA replication licensing factor MCM3, putative",2,Good,NA,Acceptable,0.333333333,0.89966464,50.300000,bronze_rescore
+21,35862778,PGAL8A_00488700,hemoglobin uptake regulator CDC50C,"cell division control protein CDC50C, putative",2,Good,NA,Poor,0.321428571,0.90636462,11.916667,bronze_rescore
+22,25299517,MGG_09676,Zn2Cys6 family protein FZC52,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",2,Good,NA,Acceptable,0.359550562,0.893425643,50.300000,bronze_rescore
+23,26525978,PRCDC_0503400,ribosome biogenesis protein DDX27,"ATP-dependent RNA helicase DDX27, putative",2,Good,NA,Poor,0.301886792,0.900384188,11.916667,bronze_rescore
+24,26526684,PRCDC_0608500,zygote to ookinete development factor DHHC2,"palmitoyltransferase DHHC2, putative",2,Good,NA,Poor,0.222222222,0.907144964,11.916667,bronze_rescore
+25,36898988,PVP01_1105000,SCF ubiquitin ligase complex component SKP1,"suppressor of kinetochore protein 1, putative",2,Good,NA,Acceptable,0.382352941,0.897866011,50.300000,bronze_rescore
+26,28481199,PBANKA_0720200,DNA replication regulator SOC1,protein SOC1,2,Good,NA,Poor,0.25,0.852068305,11.916667,bronze_rescore
+27,37628837,PF3D7_1031600,protein phosphatase 1 regulatory subunit GEXP15,protein GEXP15,2,Good,NA,Poor,0.311111111,0.867890716,11.916667,bronze_rescore
+28,36972314,TGME49_209820,Qa SNARE protein STX1,syntaxin 1,2,Good,NA,Acceptable,0.416666667,0.900340676,50.300000,bronze_rescore
+29,25644834,CNAG_03378,capsule size variability regulator CLR2,"DNA binding protein, putative",1,Excellent,NA,Poor,0.275862069,0.880680919,11.916667,bronze_rescore
+30,30703164,PocGH01_10022100,deadenylase CCR4-1,"CCR4 domain-containing protein 1, putative",1,Excellent,NA,Poor,0.243902439,0.880441904,11.916667,bronze_rescore
+31,20584882,PBANKA_0205800,eIF2Î± kinase IK2,eukaryotic translation initiation factor 2-alpha kinase 2,1,Excellent,NA,Acceptable,0.410958904,0.945779026,50.300000,bronze_rescore
+32,17026746,LmjF.34.0540,Î³-SNAP,"Gamma-soluble NSF attachment protein (SNAP-gamma) (N-ethylmaleimide-sensitive factor attachment protein, gamma), putative",3,Acceptable,This is a gene symbol and not a product description,Poor,0.172413793,0.933691323,11.916667,bronze_rescore
+33,26639022,PY17X_1245200,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",2,Good,NA,Poor,0.328767123,0.935094595,11.916667,bronze_rescore
+34,33791240,PF3D7_0814600,protein important for malaria transmission PIMMS22,"PIMMS22 protein, putative",2,Good,NA,Poor,0.262295082,0.936077476,11.916667,bronze_rescore
+35,23144823,PBANKA_0214400,liver stage development regulator AP2-L,AP2 domain transcription factor AP2-L,2,Good,NA,Acceptable,0.375,0.806476831,50.300000,bronze_rescore
+36,18803869,NCU09520,two-component phosphorelay system protein,"Putative histidine kinase, two-component system",1,Excellent,NA,Acceptable,0.512820513,0.927541673,50.300000,bronze_rescore
+37,35862778,PBANKA_0513400,hemoglobin uptake regulator CDC50C,"cell division control protein CDC50C, putative",2,Good,NA,Poor,0.321428571,0.90636462,11.916667,bronze_rescore
+38,31283102,PGAL8A_00253700,pellicle-associated motor protein MyoA,"myosin A, putative",2,Good,NA,Poor,0.205128205,0.913695693,11.916667,bronze_rescore
+39,26525978,PGAL8A_00409100,18S rRNA processing factor DDX47,"ATP-dependent RNA helicase DDX47, putative",2,Good,NA,Acceptable,0.333333333,0.914312959,50.300000,bronze_rescore
+40,28472331,PRCDC_0306800,SKA complex subunit 2,"spindle and kinetochore-associated protein 2, putative",1,Excellent,NA,Poor,0.315789474,0.948873043,11.916667,bronze_rescore
+41,26639022,PCHAS_1242400,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",1,Excellent,NA,Poor,0.328767123,0.935094595,11.916667,bronze_rescore
+42,28481199,PVP01_0527500,pre-replicative complex loading factor SOC1,"protein SOC1, putative",2,Good,NA,Poor,0.266666667,0.8394382,11.916667,bronze_rescore
+43,28790316,PocGH01_05014800,parasite growth rate regulator HEUL,"HECT-like E3 ubiquitin ligase, putative",2,Good,NA,Poor,0.305084746,0.821711481,11.916667,bronze_rescore
+44,16042788,PF3D7_0522200,TATA-box binding protein associated factor TAF10,"transcription initiation factor TFIID subunit 10, putative",2,Good,NA,Acceptable,0.436781609,0.942576647,50.300000,bronze_rescore
+45,21245033,PKNH_1316300,snRNP core protein SMX2,"small nuclear ribonucleoprotein G, putative",2,Good,NA,Acceptable,0.5,0.925626099,50.300000,bronze_rescore
+46,24086721,PF3D7_1323800,GARP complex subunit VPS52,"vacuolar protein sorting-associated protein 52, putative",2,Good,NA,Poor,0.317460317,0.93012768,11.916667,bronze_rescore
+47,26525978,PVP01_0307600,supraspliceosome complex component ZRANB2,"zinc finger Ran-binding domain-containing protein 2, putative",2,Good,NA,Poor,0.313253012,0.881397307,11.916667,bronze_rescore
+48,25011111,PBANKA_0910200,gametocyte development regulator PPM2,protein phosphatase PPM2,2,Good,NA,Poor,0.31372549,0.851771653,11.916667,bronze_rescore
+49,25475193,PRELSG_0106700,alveolin IMC1d,"inner membrane complex protein 1d, putative",2,Good,NA,Poor,0.292682927,0.846240342,11.916667,bronze_rescore
+50,27324377,PRCDC_1365000,cytoskeleton-associated protein DIP13,"DIP13 homolog, putative",2,Good,NA,Poor,0.157894737,0.804541349,11.916667,bronze_rescore
+51,25299517,MGG_08974,no relevant gene info in this paper,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",5,Poor,Information is present in Table 1,Poor,0.282352941,0.817850351,11.916667,bronze_rescore
+52,27348424,PKNH_1019300,small GTPase involved in rhoptry biogenesis,"ras-related protein Rab-1A, putative",2,Good,NA,Acceptable,0.338461538,0.914652944,50.300000,bronze_rescore
+53,20227415,PocGH01_08037000,"sporozoite salivary gland invasion factor, putative","kinase-related protein PKRP, putative",2,Good,NA,Poor,0.317460317,0.871054649,11.916667,bronze_rescore
+54,31149349,LmjF.36.6540,LmjHYD36,putative dienelactone hydrolase,3,Acceptable,This is a gene symbol and not a product description,Poor,0.266666667,0.91085422,11.916667,bronze_rescore
+55,23720757,Tb927.11.11670,N-glycosylation pathway protein RFT1,"dolichyl-lipid chaperone, putative",2,Good,NA,Acceptable,0.436363636,0.921005249,50.300000,bronze_rescore
+56,35210361,PRELSG_0101700,NSUN family protein NSUN1,"RNA cytosine C(5)-methyltransferase, putative",2,Good,NA,Poor,0.31372549,0.882695436,11.916667,bronze_rescore
+57,29420579,NCU02193,indole-3-pyruvate decarboxylase CFP,cellular filamentous protein,2,Good,NA,Poor,0.295081967,0.847808301,11.916667,bronze_rescore
+58,19536257,PF3D7_1116800,PTEX complex component HSP101,chaperone protein ClpB2,2,Good,NA,Acceptable,0.4,0.91055429,50.300000,bronze_rescore
+59,34407985,Tb927.3.2140,transcription termination region-associated protein PHD4,PHD finger domain protein 4,2,Good,NA,Acceptable,0.447368421,0.934127569,50.300000,bronze_rescore
+60,26796412,PF3D7_1421900,sporozoite transmission factor CTR2,"copper transporter, putative",2,Good,NA,Acceptable,0.458333333,0.843371928,50.300000,bronze_rescore
+61,23962112,PBANKA_1316200,trans-Golgi network protein STX6,"syntaxin-6, putative",2,Good,NA,Poor,0.285714286,0.888409972,11.916667,bronze_rescore
+62,24086721,PBANKA_1408200,HOPS/CORVET complex subunit VPS18,"vacuolar protein sorting-associated protein 18, putative",2,Good,NA,Poor,0.314285714,0.87097472,11.916667,bronze_rescore
+63,34673764,PVP01_0904600,gametocyte development regulator NOT1-G,"CCR4-NOT transcription complex subunit NOT1-G, putative",2,Good,NA,Poor,0.303030303,0.896991968,11.916667,bronze_rescore
+64,25011111,PRELSG_0810600,FCP phosphatase family protein NIF4,"NLI interacting factor-like phosphatase, putative",2,Good,NA,Acceptable,0.424242424,0.925548911,50.300000,bronze_rescore
+65,28481199,PRCDC_1439900,axoneme-associated protein SOC3,"protein SOC3, putative",2,Good,NA,Acceptable,0.424242424,0.868876815,50.300000,bronze_rescore
+66,26018192,PGAL8A_00081300,inner membrane complex-associated protein IAAP,"IMC-associated apicomplexan protein, putative",2,Good,NA,Acceptable,0.543209877,0.942200541,50.300000,bronze_rescore
+67,32179747,PKNH_0410600,rhoptry-associated protein RASP2,"protein CERLI1, putative",2,Good,NA,Acceptable,0.358974359,0.869431257,50.300000,bronze_rescore
+68,23638681,PBANKA_1419700,DHHC family protein DHHC8,"palmitoyltransferase DHHC8, putative",2,Good,NA,Poor,0.307692308,0.904360771,11.916667,bronze_rescore
+69,21245033,PGAL8A_00111000,tri-snRNP component SNRNP27,"U4/U6.U5 small nuclear ribonucleoprotein, putative",2,Good,NA,Acceptable,0.372881356,0.917509258,50.300000,bronze_rescore
+70,24086721,PKNH_0510900,TRAPPI complex component BET3,"trafficking protein particle complex subunit 3, putative",2,Good,NA,Acceptable,0.53125,0.918115675,50.300000,bronze_rescore
+71,29074774,PVP01_1319200,erythrocyte invasion factor PMIX,"plasmepsin IX, putative",2,Good,NA,Poor,0.25,0.912982523,11.916667,bronze_rescore
+72,31728527,PmUG01_14068300,TBP-associated factor 1 BDP5,"bromodomain protein 5, putative",2,Good,NA,Poor,0.25,0.903499007,11.916667,bronze_rescore
+73,33762339,PF3D7_1231400,invasion and egress regulator ICM1,membrane protein ICM1,1,Excellent,NA,Poor,0.292682927,0.881033838,11.916667,bronze_rescore
+74,33168716,TcCLB.509161.50,DEAD-box RNA helicase mt-LAF2,"Mitochondrial small ribosomal subunit mS64, putative",5,Poor,Supplementary table 2 lists this gene as mS64,Poor,0.272727273,0.849555552,11.916667,bronze_rescore
+75,26796412,PKNH_1336100,channel protein CTR2,"copper transporter, putative",2,Good,NA,Acceptable,0.424242424,0.905245245,50.300000,bronze_rescore
+76,27348424,PRELSG_1018200,small GTPase Rab1A,"ras-related protein Rab-1A, putative",2,Good,NA,Poor,0.263157895,0.910785973,11.916667,bronze_rescore
+77,24040327,PBANKA_1210200,K-homology domain-containing transcription factor PREBP,"PRE-binding protein, putative",2,Good,NA,Poor,0.323529412,0.889667213,11.916667,bronze_rescore
+78,31348803,PmUG01_10042800,protein phosphatase 1 regulatory protein GEXP15,"protein GEXP15, putative",2,Good,NA,Poor,0.311111111,0.867093205,11.916667,bronze_rescore
+79,33168716,TcCLB.509979.230,pseudouridine synthase D family protein,"Mitochondrial small ribosomal subunit mS34, putative",5,Poor,Supplementary table 2 lists this gene as mS34,Poor,0.297297297,0.904641032,11.916667,bronze_rescore
+80,24086721,PBANKA_0836000,HOPS/CORVET complex subunit VPS33,"vacuolar protein sorting-associated protein 33, putative",2,Good,NA,Poor,0.314285714,0.873957038,11.916667,bronze_rescore
+81,37592911,PVP01_0931500,cohesin complex subunit SMC1,"structural maintenance of chromosomes protein 1, putative",2,Good,NA,Poor,0.3125,0.910001397,11.916667,bronze_rescore
+82,21245033,PocGH01_03016500,pre-mRNA processing factor 31,"U4/U6 small nuclear ribonucleoprotein PRP31, putative",2,Good,NA,Acceptable,0.376811594,0.95154953,50.300000,bronze_rescore
+83,19596809,Tb927.11.13970,PAN3 homologue,"Pab1p-dependent poly(A) ribonuclease subunit, putative",2,Good,NA,Poor,0.2,0.82949841,11.916667,bronze_rescore
+84,26639022,PVP01_1006600,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",2,Good,NA,Poor,0.328767123,0.935094595,11.916667,bronze_rescore
+85,25475193,PVP01_1213000,alveolin family protein IMC1k,"inner membrane complex protein 1k, putative",2,Good,NA,Acceptable,0.5,0.921893239,50.300000,bronze_rescore
+86,30026605,PF3D7_1362200,AAA+ family ATPase RUVBL3,RuvB-like helicase 3,2,Good,NA,Poor,0.279069767,0.95662117,11.916667,bronze_rescore
+87,19525551,Tb927.10.2900,karyopherin Kap95,"importin beta-1 subunit, putative",2,Good,NA,Poor,0.25,0.91607511,11.916667,bronze_rescore
+88,26796412,PRCDC_0607800,male gametocyte development protein ZIP1,"zinc transporter ZIP1, putative",2,Good,NA,Poor,0.274509804,0.907147408,11.916667,bronze_rescore
+89,33168716,TcCLB.506175.80,DEAD-box RNA helicase mt-LAF2,"Mitochondrial small ribosomal subunit bS21m, putative",5,Poor,Supplementary table 2 lists this gene as bS21m,Poor,0.272727273,0.849555552,11.916667,bronze_rescore
+90,27888074,TGME49_293470,myristoylated and palmitoylated membrane protein,immune mapped protein IMP1,3,Acceptable,NA,Acceptable,0.459016393,0.856761873,50.300000,bronze_rescore
+91,25011111,PCHAS_1405200,protein phosphatase NIF1,"NLI interacting factor-like phosphatase, putative",2,Good,NA,Acceptable,0.545454545,0.893684745,50.300000,bronze_rescore
+92,22654659,Tb927.10.10730,cytoplasmic RNAi cofactor RIF5,RNA Interference Factor 5,2,Good,NA,Acceptable,0.458333333,0.820498168,50.300000,bronze_rescore
+93,23336032,PRCDC_0413800,minichromosome maintenance protein MCM9,"DNA helicase MCM9, putative",2,Good,NA,Poor,0.260869565,0.865527451,11.916667,bronze_rescore
+94,33524071,PF3D7_0933600,mitochondrial processing peptidase MPP,"cytochrome b-c1 complex subunit 1, putative",2,Good,NA,Poor,0.31884058,0.857844353,11.916667,bronze_rescore
+95,31848371,PVP01_1014600,heme O synthase COX10,"protoheme IX farnesyltransferase, putative",2,Good,NA,Acceptable,0.488888889,0.921067536,50.300000,bronze_rescore
+96,22900071,PBANKA_1025400,"autophagy-related protein 4, putative","cysteine protease ATG4, putative",2,Good,NA,Acceptable,0.428571429,0.830480874,50.300000,bronze_rescore
+97,30279285,PRELSG_1225300,rhoptry secretion regulator FER2,"ferlin, putative",2,Good,NA,Poor,0.242424242,0.841809869,11.916667,bronze_rescore
+98,26525978,PRCDC_0207100,ribosome biogenesis protein KRR1,"KRR1 small subunit processome component, putative",2,Good,NA,Acceptable,0.459016393,0.925060213,50.300000,bronze_rescore
+99,24040327,PGAL8A_00388000,transcription factor PREBP,"PRE-binding protein, putative",2,Good,NA,Acceptable,0.358974359,0.898641884,50.300000,bronze_rescore
+100,29316140,PCHAS_1451300,male osmiophilic body formation protein MiGS,"microgamete surface protein MiGS, putative",2,Good,NA,Acceptable,0.454545455,0.926034927,50.300000,bronze_rescore

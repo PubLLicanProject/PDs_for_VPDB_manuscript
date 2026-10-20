@@ -1,0 +1,5 @@
+Stage,API calls,Median input tokens,Median output tokens,Median USD per call,Total USD,Share of spend,Median seconds
+1 Information extraction,"18,954","13,720","1,235",$0.0261,$659,41%,23.5
+2 Candidate generation,"18,385","2,568",284,$0.0121,$224,14%,5.3
+3 Verification and ranking,"22,320","24,833",375,$0.0153,$716,45%,7.8
+"All stages, per gene-paper pair","59,659",,,$0.0564,"$1,600",100%,32.7

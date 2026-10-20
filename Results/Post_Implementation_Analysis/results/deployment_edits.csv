@@ -1,0 +1,18 @@
+Gene,What the user did,Headline,Summary,Details,RPD,APDs,Evidence,Inferences
+PF3D7_0209100,Headline and summary rewritten; supporting sections and descriptions deleted,52/21,123/170,"2,099",364,285,"4,175","1,109"
+PF3D7_0501300,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,332,384,"2,914","1,087"
+PF3D7_0522600,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,590,340,"2,660","1,126"
+PF3D7_0710300,Suggested descriptions deleted; rest of the comment kept,–,–,–,311,688,–,–
+PF3D7_0827900,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,368,246,"2,460","1,122"
+PF3D7_1108600,Summary trimmed; supporting sections and descriptions deleted,–,38,"2,597",318,615,"4,762","1,629"
+PF3D7_1108600,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,352,360,"1,617",981
+PF3D7_1108700,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,345,636,"3,012","1,143"
+PF3D7_1134100,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,471,647,"2,468",825
+PF3D7_1323700,"Summary reworded; descriptions, evidence and inferences deleted",–,91/36,–,356,326,"2,495",992
+PF3D7_1344200,"Descriptions, evidence and inferences deleted; summary and details kept",–,–,–,661,351,"3,250","1,222"
+PF3D7_1432100,"Summary reworded; descriptions, evidence and inferences deleted",–,114/54,–,438,246,"2,558",862
+PF3D7_1468100,Summary kept verbatim; supporting sections and descriptions deleted,–,5/5,"2,576",634,552,"3,156","1,518"
+TGGT1_212780,Headline replaced with the recommended description; body unchanged,73/7,–,–,–,–,–,–
+TGGT1_284620,Headline replaced with the recommended description; body unchanged,47/5,–,–,–,–,–,–
+Tb927.10.5120,Summary reworded and kept; supporting sections and descriptions deleted,–,42/15,"2,742",332,296,"3,802","1,458"
+Tb927.5.670,"Details, evidence and one justification trimmed; both descriptions kept",–,–,650/5,81,–,635/13,–

@@ -1,0 +1,16 @@
+item,n,n_better,n_worse,n_tied,pct_better,pct_worse,median_delta,mean_delta,wilcoxon_p,block,noSUPP_pct,withSUPP_pct,gained,lost,mcnemar_p
+Levenshtein,2786,852,709,1225,30.581478822684854,25.448671931083993,0,0.024401910016230953,1.0301283385547233e-6,metric_delta,NA,NA,NA,NA,NA
+BioMedBERT,2786,946,849,991,33.955491744436465,30.473797559224696,0,0.0031860506286402004,1.9170754319373714e-4,metric_delta,NA,NA,NA,NA,NA
+Composite,2786,957,838,991,34.35032304379038,30.078966259870782,0,0.01379398032243558,1.4793565749955386e-6,metric_delta,NA,NA,NA,NA,NA
+Exact match,NA,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,NA,NA,359,221,1.2807357251223356e-8
+Exact or one-word-out,NA,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,NA,NA,374,264,1.5934927019870637e-5
+Bronze (acceptable or worse) -> Bronze (acceptable or worse),540,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Silver (good) -> Bronze (acceptable or worse),45,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Gold (excellent) -> Bronze (acceptable or worse),212,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Bronze (acceptable or worse) -> Silver (good),64,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Silver (good) -> Silver (good),158,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Gold (excellent) -> Silver (good),71,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Bronze (acceptable or worse) -> Gold (excellent),268,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Silver (good) -> Gold (excellent),102,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+Gold (excellent) -> Gold (excellent),1326,NA,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA
+improved/degraded,NA,434,328,NA,NA,NA,NA,NA,1.3931004587349898e-4,tier_sign_test,NA,NA,NA,NA,NA

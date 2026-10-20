@@ -1,0 +1,15 @@
+============================================================
+COMPLETE
+============================================================
+Total comments saved: 19914
+Output file: ./out/VPDB_UserComments_batch/User_Comment_Data_FromIDs/all_user_comments_with_pmid_fetched.tsv
+
+Summary:
+  Total comments: 19914
+  Databases: 12
+  Organisms: 96
+  Unique genes: 18379
+  Unique authors: 975
+
+⚠ Warning: 208 comment IDs from input CSV were not found:
+  ['100229040', '100163723', '100024043', '100045373', '100045433', '61263', '100038363', '100045053', '100057173', '34160']...

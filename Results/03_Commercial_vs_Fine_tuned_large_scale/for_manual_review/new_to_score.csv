@@ -1,0 +1,101 @@
+row_id,pmid,gene_ID,genus,species,LLM_product_description,curator_ground_truth,ground_truth_evidence_code,curated_is_putative,Assigned Category,Curator Notes
+1,17026746,LmjF.36.0460,Leishmania,L. major,VPS45,"vacuolar protein sorting-associated protein 45, putative",ISS,TRUE,NA,NA
+2,26639022,PKNH_1005500,Plasmodium,P. knowlesi,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",ISO,TRUE,NA,NA
+3,31348803,PCHAS_0515500,Plasmodium,P. chabaudi,protein phosphatase 1 regulatory subunit GEXP15,"protein GEXP15, putative",ISO,TRUE,NA,NA
+4,26525978,PRELSG_0305500,Plasmodium,P. relictum,supraspliceosome complex component ZRANB2,"zinc finger Ran-binding domain-containing protein 2, putative",ISS,TRUE,NA,NA
+5,34943148,TGME49_304730,Toxoplasma,T. gondii,cell cycle regulator MOB1,MOB-like protein phocein,IDA,FALSE,NA,NA
+6,21245033,PocGH01_09030100,Plasmodium,P. ovale,U4/U6 snRNP component SNU13,"13 kDa ribonucleoprotein-associated protein, putative",ISS,TRUE,NA,NA
+7,25299517,MGG_04933,Fungi,P. oryzae,no relevant gene info in this paper,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",ISS,TRUE,NA,NA
+8,33495622,PCHAS_1107800,Plasmodium,P. chabaudi,rhoptry secretion complex protein Nd6,"ND6 protein, putative",ISS,TRUE,NA,NA
+9,21245033,PRCDC_1326700,Plasmodium,P. reichenowi,nonsense-mediated decay pathway protein UPF3B,"regulator of nonsense transcripts 3B, putative",ISS,TRUE,NA,NA
+10,21245033,PVP01_1210900,Plasmodium,P. vivax,pre-mRNA processing factor 4,"U4/U6 small nuclear ribonucleoprotein PRP4, putative",ISS,TRUE,NA,NA
+11,32019597,PY17X_0111300,Plasmodium,P. yoelii,SWIB domain-containing protein,"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin, putative",ISO,TRUE,NA,NA
+12,23962112,PRCDC_1451800,Plasmodium,P. reichenowi,trans-Golgi network SNARE protein STX6,"syntaxin-6, putative",ISS,TRUE,NA,NA
+13,19165333,PF3D7_1320600,Plasmodium,P. falciparum,small GTPase Rab11A,ras-related protein Rab-11A,IDA,FALSE,NA,NA
+14,21245033,PGAL8A_00392600,Plasmodium,P. gallinaceum,tri-snRNP complex component SART1,"U4/U6.U5 tri-snRNP-associated protein 1, putative",ISS,TRUE,NA,NA
+15,31348803,PRCDC_1030900,Plasmodium,P. reichenowi,protein phosphatase 1 regulatory subunit GEXP15,"protein GEXP15, putative",ISO,TRUE,NA,NA
+16,32117098,AN4694,Other,Aspergillus nidulans FGSC A4,"hypothetical protein, conserved","Transcriptional regulator CtiF, putative",ISS,TRUE,NA,NA
+17,25011111,PCHAS_1211800,Plasmodium,P. chabaudi,FCP phosphatase family protein NIF4,"NLI interacting factor-like phosphatase, putative",ISO,TRUE,NA,NA
+18,26639022,PBANKA_1242000,Plasmodium,P. berghei,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",ISO,TRUE,NA,NA
+19,20195509,PRELSG_1144200,Plasmodium,P. relictum,ApiAP2 family transcription factor SIP2,"SPE2-interacting protein, putative",ISO,TRUE,NA,NA
+20,23336032,PF3D7_0527000,Plasmodium,P. falciparum,minichromosome maintenance protein MCM3,"DNA replication licensing factor MCM3, putative",ISS,TRUE,NA,NA
+21,35862778,PGAL8A_00488700,Plasmodium,P. gallinaceum,hemoglobin uptake regulator CDC50C,"cell division control protein CDC50C, putative",ISO,TRUE,NA,NA
+22,25299517,MGG_09676,Fungi,P. oryzae,Zn2Cys6 family protein FZC52,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",ISS,TRUE,NA,NA
+23,26525978,PRCDC_0503400,Plasmodium,P. reichenowi,ribosome biogenesis protein DDX27,"ATP-dependent RNA helicase DDX27, putative",ISS,TRUE,NA,NA
+24,26526684,PRCDC_0608500,Plasmodium,P. reichenowi,zygote to ookinete development factor DHHC2,"palmitoyltransferase DHHC2, putative",ISO,TRUE,NA,NA
+25,36898988,PVP01_1105000,Plasmodium,P. vivax,SCF ubiquitin ligase complex component SKP1,"suppressor of kinetochore protein 1, putative",ISO,TRUE,NA,NA
+26,28481199,PBANKA_0720200,Plasmodium,P. berghei,DNA replication regulator SOC1,protein SOC1,IDA,FALSE,NA,NA
+27,37628837,PF3D7_1031600,Plasmodium,P. falciparum,protein phosphatase 1 regulatory subunit GEXP15,protein GEXP15,IDA,FALSE,NA,NA
+28,36972314,TGME49_209820,Toxoplasma,T. gondii,Qa SNARE protein STX1,syntaxin 1,IDA,FALSE,NA,NA
+29,25644834,CNAG_03378,Fungi,C. neoformans,capsule size variability regulator CLR2,"DNA binding protein, putative",NA,TRUE,NA,NA
+30,30703164,PocGH01_10022100,Plasmodium,P. ovale,deadenylase CCR4-1,"CCR4 domain-containing protein 1, putative",ISO,TRUE,NA,NA
+31,20584882,PBANKA_0205800,Plasmodium,P. berghei,eIF2α kinase IK2,eukaryotic translation initiation factor 2-alpha kinase 2,IDA,FALSE,NA,NA
+32,17026746,LmjF.34.0540,Leishmania,L. major,γ-SNAP,"Gamma-soluble NSF attachment protein (SNAP-gamma) (N-ethylmaleimide-sensitive factor attachment protein, gamma), putative",ISS,TRUE,NA,NA
+33,26639022,PY17X_1245200,Plasmodium,P. yoelii,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",ISO,TRUE,NA,NA
+34,33791240,PF3D7_0814600,Plasmodium,P. falciparum,protein important for malaria transmission PIMMS22,"PIMMS22 protein, putative",ISO,TRUE,NA,NA
+35,23144823,PBANKA_0214400,Plasmodium,P. berghei,liver stage development regulator AP2-L,AP2 domain transcription factor AP2-L,IDA,FALSE,NA,NA
+36,18803869,NCU09520,Fungi,N. crassa,two-component phosphorelay system protein,"Putative histidine kinase, two-component system",ISA,TRUE,NA,NA
+37,35862778,PBANKA_0513400,Plasmodium,P. berghei,hemoglobin uptake regulator CDC50C,"cell division control protein CDC50C, putative",ISO,TRUE,NA,NA
+38,31283102,PGAL8A_00253700,Plasmodium,P. gallinaceum,pellicle-associated motor protein MyoA,"myosin A, putative",ISO,TRUE,NA,NA
+39,26525978,PGAL8A_00409100,Plasmodium,P. gallinaceum,18S rRNA processing factor DDX47,"ATP-dependent RNA helicase DDX47, putative",ISS,TRUE,NA,NA
+40,28472331,PRCDC_0306800,Plasmodium,P. reichenowi,SKA complex subunit 2,"spindle and kinetochore-associated protein 2, putative",ISM,TRUE,NA,NA
+41,26639022,PCHAS_1242400,Plasmodium,P. chabaudi,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",ISO,TRUE,NA,NA
+42,28481199,PVP01_0527500,Plasmodium,P. vivax,pre-replicative complex loading factor SOC1,"protein SOC1, putative",ISO,TRUE,NA,NA
+43,28790316,PocGH01_05014800,Plasmodium,P. ovale,parasite growth rate regulator HEUL,"HECT-like E3 ubiquitin ligase, putative",ISO,TRUE,NA,NA
+44,16042788,PF3D7_0522200,Plasmodium,P. falciparum,TATA-box binding protein associated factor TAF10,"transcription initiation factor TFIID subunit 10, putative",ISS,TRUE,NA,NA
+45,21245033,PKNH_1316300,Plasmodium,P. knowlesi,snRNP core protein SMX2,"small nuclear ribonucleoprotein G, putative",ISS,TRUE,NA,NA
+46,24086721,PF3D7_1323800,Plasmodium,P. falciparum,GARP complex subunit VPS52,"vacuolar protein sorting-associated protein 52, putative",ISS,TRUE,NA,NA
+47,26525978,PVP01_0307600,Plasmodium,P. vivax,supraspliceosome complex component ZRANB2,"zinc finger Ran-binding domain-containing protein 2, putative",ISS,TRUE,NA,NA
+48,25011111,PBANKA_0910200,Plasmodium,P. berghei,gametocyte development regulator PPM2,protein phosphatase PPM2,IDA,FALSE,NA,NA
+49,25475193,PRELSG_0106700,Plasmodium,P. relictum,alveolin IMC1d,"inner membrane complex protein 1d, putative",ISO,TRUE,NA,NA
+50,27324377,PRCDC_1365000,Plasmodium,P. reichenowi,cytoskeleton-associated protein DIP13,"DIP13 homolog, putative",ISS,TRUE,NA,NA
+51,25299517,MGG_08974,Fungi,P. oryzae,no relevant gene info in this paper,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",ISS,TRUE,NA,NA
+52,27348424,PKNH_1019300,Plasmodium,P. knowlesi,small GTPase involved in rhoptry biogenesis,"ras-related protein Rab-1A, putative",ISO,TRUE,NA,NA
+53,20227415,PocGH01_08037000,Plasmodium,P. ovale,"sporozoite salivary gland invasion factor, putative","kinase-related protein PKRP, putative",ISO,TRUE,NA,NA
+54,31149349,LmjF.36.6540,Leishmania,L. major,LmjHYD36,putative dienelactone hydrolase,ISM,TRUE,NA,NA
+55,23720757,Tb927.11.11670,Trypanosoma,T. brucei,N-glycosylation pathway protein RFT1,"dolichyl-lipid chaperone, putative",IMP,TRUE,NA,NA
+56,35210361,PRELSG_0101700,Plasmodium,P. relictum,NSUN family protein NSUN1,"RNA cytosine C(5)-methyltransferase, putative",ISS,TRUE,NA,NA
+57,29420579,NCU02193,Fungi,N. crassa,indole-3-pyruvate decarboxylase CFP,cellular filamentous protein,TAS,FALSE,NA,NA
+58,19536257,PF3D7_1116800,Plasmodium,P. falciparum,PTEX complex component HSP101,chaperone protein ClpB2,IDA,FALSE,NA,NA
+59,34407985,Tb927.3.2140,Trypanosoma,T. brucei,transcription termination region-associated protein PHD4,PHD finger domain protein 4,ISA,FALSE,NA,NA
+60,26796412,PF3D7_1421900,Plasmodium,P. falciparum,sporozoite transmission factor CTR2,"copper transporter, putative",ISM,TRUE,NA,NA
+61,23962112,PBANKA_1316200,Plasmodium,P. berghei,trans-Golgi network protein STX6,"syntaxin-6, putative",ISS,TRUE,NA,NA
+62,24086721,PBANKA_1408200,Plasmodium,P. berghei,HOPS/CORVET complex subunit VPS18,"vacuolar protein sorting-associated protein 18, putative",ISS,TRUE,NA,NA
+63,34673764,PVP01_0904600,Plasmodium,P. vivax,gametocyte development regulator NOT1-G,"CCR4-NOT transcription complex subunit NOT1-G, putative",ISO,TRUE,NA,NA
+64,25011111,PRELSG_0810600,Plasmodium,P. relictum,FCP phosphatase family protein NIF4,"NLI interacting factor-like phosphatase, putative",ISO,TRUE,NA,NA
+65,28481199,PRCDC_1439900,Plasmodium,P. reichenowi,axoneme-associated protein SOC3,"protein SOC3, putative",ISO,TRUE,NA,NA
+66,26018192,PGAL8A_00081300,Plasmodium,P. gallinaceum,inner membrane complex-associated protein IAAP,"IMC-associated apicomplexan protein, putative",ISO,TRUE,NA,NA
+67,32179747,PKNH_0410600,Plasmodium,P. knowlesi,rhoptry-associated protein RASP2,"protein CERLI1, putative",ISO,TRUE,NA,NA
+68,23638681,PBANKA_1419700,Plasmodium,P. berghei,DHHC family protein DHHC8,"palmitoyltransferase DHHC8, putative",ISS,TRUE,NA,NA
+69,21245033,PGAL8A_00111000,Plasmodium,P. gallinaceum,tri-snRNP component SNRNP27,"U4/U6.U5 small nuclear ribonucleoprotein, putative",ISS,TRUE,NA,NA
+70,24086721,PKNH_0510900,Plasmodium,P. knowlesi,TRAPPI complex component BET3,"trafficking protein particle complex subunit 3, putative",ISS,TRUE,NA,NA
+71,29074774,PVP01_1319200,Plasmodium,P. vivax,erythrocyte invasion factor PMIX,"plasmepsin IX, putative",ISO,TRUE,NA,NA
+72,31728527,PmUG01_14068300,Plasmodium,P. malariae,TBP-associated factor 1 BDP5,"bromodomain protein 5, putative",ISO,TRUE,NA,NA
+73,33762339,PF3D7_1231400,Plasmodium,P. falciparum,invasion and egress regulator ICM1,membrane protein ICM1,IDA,FALSE,NA,NA
+74,33168716,TcCLB.509161.50,Trypanosoma,T. cruzi,DEAD-box RNA helicase mt-LAF2,"Mitochondrial small ribosomal subunit mS64, putative",HDA,TRUE,NA,NA
+75,26796412,PKNH_1336100,Plasmodium,P. knowlesi,channel protein CTR2,"copper transporter, putative",ISM,TRUE,NA,NA
+76,27348424,PRELSG_1018200,Plasmodium,P. relictum,small GTPase Rab1A,"ras-related protein Rab-1A, putative",ISO,TRUE,NA,NA
+77,24040327,PBANKA_1210200,Plasmodium,P. berghei,K-homology domain-containing transcription factor PREBP,"PRE-binding protein, putative",ISO,TRUE,NA,NA
+78,31348803,PmUG01_10042800,Plasmodium,P. malariae,protein phosphatase 1 regulatory protein GEXP15,"protein GEXP15, putative",ISO,TRUE,NA,NA
+79,33168716,TcCLB.509979.230,Trypanosoma,T. cruzi,pseudouridine synthase D family protein,"Mitochondrial small ribosomal subunit mS34, putative",HDA,TRUE,NA,NA
+80,24086721,PBANKA_0836000,Plasmodium,P. berghei,HOPS/CORVET complex subunit VPS33,"vacuolar protein sorting-associated protein 33, putative",ISS,TRUE,NA,NA
+81,37592911,PVP01_0931500,Plasmodium,P. vivax,cohesin complex subunit SMC1,"structural maintenance of chromosomes protein 1, putative",ISO,TRUE,NA,NA
+82,21245033,PocGH01_03016500,Plasmodium,P. ovale,pre-mRNA processing factor 31,"U4/U6 small nuclear ribonucleoprotein PRP31, putative",ISS,TRUE,NA,NA
+83,19596809,Tb927.11.13970,Trypanosoma,T. brucei,PAN3 homologue,"Pab1p-dependent poly(A) ribonuclease subunit, putative",ISA,TRUE,NA,NA
+84,26639022,PVP01_1006600,Plasmodium,P. vivax,proteasome-associated deubiquitinase USP14,"ubiquitin carboxyl-terminal hydrolase 14, putative",ISO,TRUE,NA,NA
+85,25475193,PVP01_1213000,Plasmodium,P. vivax,alveolin family protein IMC1k,"inner membrane complex protein 1k, putative",ISM,TRUE,NA,NA
+86,30026605,PF3D7_1362200,Plasmodium,P. falciparum,AAA+ family ATPase RUVBL3,RuvB-like helicase 3,IDA,FALSE,NA,NA
+87,19525551,Tb927.10.2900,Trypanosoma,T. brucei,karyopherin Kap95,"importin beta-1 subunit, putative",ISS,TRUE,NA,NA
+88,26796412,PRCDC_0607800,Plasmodium,P. reichenowi,male gametocyte development protein ZIP1,"zinc transporter ZIP1, putative",ISO,TRUE,NA,NA
+89,33168716,TcCLB.506175.80,Trypanosoma,T. cruzi,DEAD-box RNA helicase mt-LAF2,"Mitochondrial small ribosomal subunit bS21m, putative",HDA,TRUE,NA,NA
+90,27888074,TGME49_293470,Toxoplasma,T. gondii,myristoylated and palmitoylated membrane protein,immune mapped protein IMP1,IDA,FALSE,NA,NA
+91,25011111,PCHAS_1405200,Plasmodium,P. chabaudi,protein phosphatase NIF1,"NLI interacting factor-like phosphatase, putative",ISO,TRUE,NA,NA
+92,22654659,Tb927.10.10730,Trypanosoma,T. brucei,cytoplasmic RNAi cofactor RIF5,RNA Interference Factor 5,IMP,FALSE,NA,NA
+93,23336032,PRCDC_0413800,Plasmodium,P. reichenowi,minichromosome maintenance protein MCM9,"DNA helicase MCM9, putative",ISS,TRUE,NA,NA
+94,33524071,PF3D7_0933600,Plasmodium,P. falciparum,mitochondrial processing peptidase MPP,"cytochrome b-c1 complex subunit 1, putative",ISO,TRUE,NA,NA
+95,31848371,PVP01_1014600,Plasmodium,P. vivax,heme O synthase COX10,"protoheme IX farnesyltransferase, putative",ISO,TRUE,NA,NA
+96,22900071,PBANKA_1025400,Plasmodium,P. berghei,"autophagy-related protein 4, putative","cysteine protease ATG4, putative",ISS,TRUE,NA,NA
+97,30279285,PRELSG_1225300,Plasmodium,P. relictum,rhoptry secretion regulator FER2,"ferlin, putative",ISO,TRUE,NA,NA
+98,26525978,PRCDC_0207100,Plasmodium,P. reichenowi,ribosome biogenesis protein KRR1,"KRR1 small subunit processome component, putative",ISS,TRUE,NA,NA
+99,24040327,PGAL8A_00388000,Plasmodium,P. gallinaceum,transcription factor PREBP,"PRE-binding protein, putative",ISO,TRUE,NA,NA
+100,29316140,PCHAS_1451300,Plasmodium,P. chabaudi,male osmiophilic body formation protein MiGS,"microgamete surface protein MiGS, putative",ISO,TRUE,NA,NA
