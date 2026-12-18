@@ -1,6 +1,6 @@
 # LLM-generated gene product descriptions: analysis and figures
 
-<!-- Zenodo DOI badge: paste the Markdown from the Zenodo record here after the first release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25384965.svg)](https://doi.org/10.5281/zenodo.25384965)
 
 Analysis code and figures for a study of large language model pipelines that draft
 **gene product descriptions** from the primary literature, benchmarked against
@@ -134,4 +134,5 @@ of the VEuPathDB team; please credit VEuPathDB as the source when reusing them.
 ## Citation
 
 If you use this repository, please cite the paper (citation to follow on publication)
-and the archived release on Zenodo (DOI to follow).
+and the archived release on Zenodo: version 1.0.0, https://doi.org/10.5281/zenodo.25384966
+(all versions: https://doi.org/10.5281/zenodo.25384965).
