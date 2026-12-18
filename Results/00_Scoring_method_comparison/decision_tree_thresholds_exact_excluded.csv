@@ -1,5 +1,5 @@
 tree,step,rule,metric,threshold,ci_low,ci_high,exact_excluded,n_fit,n_excellent_nonexact
 A,1,levenshtein_good_or_better,SemSim_RPD_levenshtein,0.5493230174081238,0.42264752791068577,0.5584415584415584,TRUE,55,40
-A,2,biomedbert_excellent,SemSim_RPD_embed1_cosine,0.9166175127029418,0.8606140315532684,0.9814327657222748,TRUE,55,40
-B,1,biomedbert_excellent_gate,SemSim_RPD_embed1_cosine,0.9166175127029418,0.8890921473503113,0.9421665668487549,TRUE,55,40
+A,2,biomedbert_excellent,SemSim_RPD_embed1_cosine,0.9166175127029418,0.8606139719486237,0.9814327657222748,TRUE,55,40
+B,1,biomedbert_excellent_gate,SemSim_RPD_embed1_cosine,0.9166175127029418,0.8890922665596008,0.9421665668487549,TRUE,55,40
 B,2,levenshtein_good_gate,SemSim_RPD_levenshtein,0.5727272727272728,0.4044289044289044,0.6298701298701299,TRUE,55,40

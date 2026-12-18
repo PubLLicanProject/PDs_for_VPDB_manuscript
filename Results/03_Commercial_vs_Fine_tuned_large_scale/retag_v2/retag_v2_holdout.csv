@@ -1,0 +1,9 @@
+triple_id,comparison,reason,n_pairs,v1_tag,curated,pd_arm_a,pd_arm_b
+FINE_008,fine_tuned,"example 2, identical text (UvrD)",1,other,"ATP-dependent DNA helicase UvrD, putative",DNA helicase UvrD,DNA helicase UvrD
+FINE_203,fine_tuned,"example 5, exchange (Lsm1)",1,nomenclature_style_swap,"U6 snRNA-associated Sm-like protein LSm1, putative",mRNA decapping component Lsm1,U4/U6.U5 tri-snRNP-associated protein LSm1
+FINE_238,fine_tuned,"example 6, different_entity (ERC/biP)",1,different_entity,"endoplasmic reticulum-resident calcium binding protein, putative",egress regulator ERC,endoplasmic reticulum chaperone biP
+SUPP_012,supplementary,"rule 3, symbol added (AP2-EXP2)",1,information_gain,"AP2 domain transcription factor AP2-EXP2, putative",ApiAP2 transcription factor,ApiAP2 transcription factor AP2-EXP2
+SUPP_063,supplementary,"example 7, refusal (DDX27)",1,pipeline_failure_meta_text,"ATP-dependent RNA helicase DDX27, putative",no relevant gene info in this paper,ATP-dependent RNA helicase DDX27
+SUPP_205,supplementary,"example 3, gain by added domain (OTUD1D)",1,information_gain,OTU domain-containing protein OTUD1D,deubiquitinase OTUD1D,OTU domain-containing deubiquitinase OTUD1D
+SUPP_417,supplementary,"example 1, none by expansion (ISP1)",1,symbol_abbreviation_identical,inner membrane complex sub-compartment protein 1,inner membrane complex sub-compartment protein ISP1,IMC sub-compartment protein ISP1
+SUPP_445,supplementary,"example 4, loss by dropped specificity (KKT13)",1,information_loss,kinetoplastid kinetochore protein 13,kinetoplastid kinetochore protein KKT13,kinetochore protein KKT13

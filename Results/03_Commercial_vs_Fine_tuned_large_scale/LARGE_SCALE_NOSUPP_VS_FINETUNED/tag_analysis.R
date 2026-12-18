@@ -50,7 +50,15 @@ changed <- pairs %>%
   filter(tier_change != "same tier") %>%
   left_join(tags, by = c("Official_Description", "RPD_commercial", "RPD_finetuned"))
 
-stopifnot(all(!is.na(changed$Tag)))
+# The changed set moved from 698 to 632 pairs when the BioMedBERT
+# reference-cleaning artefact was corrected (a stranded comma left by
+# gene-symbol and "putative" removal depressed the cosine on ~20% of curated
+# references). 628 pairs carry a v1 manual tag; 4 newly entered the set and
+# have none. Supplementary Figure 7B and Table S5 are built from the v2
+# classification, which covers all 632, so the v1 tags are kept for
+# provenance and comparison only.
+n_untagged <- sum(is.na(changed$Tag))
+stopifnot(nrow(changed) == 632)
 cat(sprintf("Changed pairs tagged: %d (%d fine-tuned better, %d commercial better)\n",
             nrow(changed), sum(changed$tier_change == "fine-tuned better"),
             sum(changed$tier_change == "commercial better")))

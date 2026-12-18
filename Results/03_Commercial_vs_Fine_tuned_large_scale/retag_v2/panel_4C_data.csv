@@ -1,0 +1,27 @@
+genus_group,class_key,class_label,class_order,n_pairs
+Amoebozoa,same_none,"Same protein, no information change",0,2
+Amoebozoa,same_exchange,"Same protein, information exchanged",1,5
+Amoebozoa,same_loss,"Same protein, noSUPP adds",3,1
+Fungi,same_exchange,"Same protein, information exchanged",1,31
+Fungi,same_gain,"Same protein, withSUPP adds",2,10
+Fungi,same_loss,"Same protein, noSUPP adds",3,3
+Fungi,different,Different protein named,4,24
+Fungi,refusal_gain,"Refusal, withSUPP has the content",5,3
+Leishmania,same_none,"Same protein, no information change",0,7
+Leishmania,same_exchange,"Same protein, information exchanged",1,7
+Leishmania,same_gain,"Same protein, withSUPP adds",2,3
+Plasmodium,same_none,"Same protein, no information change",0,59
+Plasmodium,same_exchange,"Same protein, information exchanged",1,196
+Plasmodium,same_gain,"Same protein, withSUPP adds",2,146
+Plasmodium,same_loss,"Same protein, noSUPP adds",3,65
+Plasmodium,different,Different protein named,4,5
+Plasmodium,refusal_gain,"Refusal, withSUPP has the content",5,4
+Plasmodium,refusal_loss,"Refusal, noSUPP has the content",6,7
+Toxoplasma,same_none,"Same protein, no information change",0,6
+Toxoplasma,same_exchange,"Same protein, information exchanged",1,13
+Toxoplasma,same_gain,"Same protein, withSUPP adds",2,8
+Toxoplasma,same_loss,"Same protein, noSUPP adds",3,5
+Trypanosoma,same_none,"Same protein, no information change",0,11
+Trypanosoma,same_exchange,"Same protein, information exchanged",1,37
+Trypanosoma,same_gain,"Same protein, withSUPP adds",2,21
+Trypanosoma,same_loss,"Same protein, noSUPP adds",3,10

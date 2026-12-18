@@ -160,8 +160,16 @@ p2c <- box_by_variation("SemSim_levenshtein",   "C  Levenshtein similarity", "p2
 # =========================================================================== #
 cal <- read_csv(file.path(BR, "calibration_set_combined.csv"), show_col_types = FALSE)
 
-grade_panel <- function(src, ttl, name, counts_in_labels) {
+grade_panel <- function(src, ttl, name, counts_in_labels, drop_exact = FALSE) {
   d <- cal %>% filter(source == src, curator_grade %in% GRADES)
+  # Figure 2D plots the 55 PDs the thresholds were actually fitted on. The
+  # 41 exact matches are Gold by rule and were excluded from the fit, so
+  # plotting them put the Good median (0.974) above Excellent (0.970) and
+  # hid the real ordering. On the 55 both metrics order the grades, and the
+  # weak Excellent/Good separation shows as box overlap rather than as a
+  # reversal. Bronze (3B) keeps all 100 rows.
+  if (drop_exact)
+    d <- d %>% filter(is.na(exact_clean) | exact_clean == 0)
   lab <- d %>% count(curator_grade)
   d <- d %>%
     mutate(grade = factor(curator_grade, levels = GRADES)) %>%
@@ -200,7 +208,8 @@ grade_panel <- function(src, ttl, name, counts_in_labels) {
   save_panel(p, name, 5.6)
   p
 }
-p2d <- grade_panel("development_set", "D  Metric by curator grade", "p2d_grade_dev", FALSE)
+p2d <- grade_panel("development_set", "D  Metric by curator grade", "p2d_grade_dev", FALSE,
+                   drop_exact = TRUE)
 p3b <- grade_panel("bronze_rescore",  "B  Metric by curator grade", "p3b_grade_bronze", TRUE)
 
 # =========================================================================== #

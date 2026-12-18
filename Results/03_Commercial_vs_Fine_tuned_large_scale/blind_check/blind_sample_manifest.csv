@@ -1,0 +1,15 @@
+comparison,llm_tag,stratum_N,sampled_n,design_weight,took_all,seed
+fine_tuned,different_entity,67,7,9.5714,no,20261021
+fine_tuned,information_gain,20,6,3.3333,no,20261021
+fine_tuned,information_loss,143,10,14.3,no,20261021
+fine_tuned,nomenclature_style_swap,136,9,15.1111,no,20261021
+fine_tuned,other,5,5,1.0,yes,20261021
+fine_tuned,pipeline_failure_meta_text,3,3,1.0,yes,20261021
+fine_tuned,symbol_abbreviation_identical,44,6,7.3333,no,20261021
+supplementary,different_entity,26,6,4.3333,no,20261021
+supplementary,information_gain,171,10,17.1,no,20261021
+supplementary,information_loss,67,7,9.5714,no,20261021
+supplementary,nomenclature_style_swap,271,13,20.8462,no,20261021
+supplementary,other,11,5,2.2,no,20261021
+supplementary,pipeline_failure_meta_text,15,6,2.5,no,20261021
+supplementary,symbol_abbreviation_identical,77,7,11.0,no,20261021

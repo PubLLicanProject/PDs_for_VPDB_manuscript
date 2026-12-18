@@ -1,0 +1,12 @@
+read ANTHROPIC_API_KEY from C:\Users\jtzve\Desktop\VPDB_AI_gene_paper_summary\.env
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+in_progress  processing=188 succeeded=0
+batch ended: succeeded=188 errored=0
+validated 188 of 188 -> retag_v2_rerun_tags.csv

@@ -1,0 +1,117 @@
+==============================================================================
+V2 RE-TAGGING: VALIDATION, MOVEMENT, AND THE REBUILT TABLE S5
+==============================================================================
+tagged 1048 of 1048 triples   model claude-opus-5   prompt RETAG_V2_PROMPT_asrun_2026-10-22.md
+de-blinded rows -> retag_v2_deblinded.csv
+refusal direction derived from the text on 17 triples, 18 pairs
+  of which 2 reverse, the refusal being correct and the other side naming the wrong protein
+     FINE_135  commercial  loses to the refusing arm
+     FINE_120  commercial  loses to the refusing arm
+
+------------------------------------------------------------------------------
+1. AGAINST JT'S 99 BLIND LABELS (held out; the v2 run never saw them)
+------------------------------------------------------------------------------
+  identity     82 of 91 agree  (90.1%)
+  information  23 of 70 agree  (32.9%), plus 22 partial where v2 said
+               exchange and the human had no exchange option
+               counting partial as agreement: 64.3%
+
+  NOTE: the human identity value is directly observed only for
+  different_entity, refusal and other; otherwise it is implied
+  same_entity by the v1 label, so the identity figure is a weak test.
+
+  identity disagreements (v2 -> human)
+    different_entity   -> same_entity          3
+    same_entity        -> other                3
+    same_entity        -> different_entity     2
+    refusal            -> other                1
+
+  information disagreements (v2 -> human)
+    exchange   -> none        15
+    loss       -> none         4
+    none       -> gain         2
+    loss       -> gain         2
+    none       -> loss         1
+    gain       -> none         1
+
+------------------------------------------------------------------------------
+2. WHAT THE REVISED RUBRIC MOVED, BY v1 CATEGORY
+------------------------------------------------------------------------------
+  v1 tag                             n  v2 information verdict
+  different_entity                  92  exchange 86, gain 3, loss 2, none 1
+  information_gain                 189  gain 115, exchange 70, none 4
+  information_loss                 209  loss 109, exchange 90, none 10
+  nomenclature_style_swap          406  exchange 249, none 54, loss 52, gain 51
+  other                             15  exchange 10, none 2, loss 2, gain 1
+  pipeline_failure_meta_text        17  loss 9, gain 8
+  symbol_abbreviation_identical    120  none 68, loss 38, gain 10, exchange 4
+
+  of the 526 triples v1 called no information change, v2 finds an
+  information difference in 404 (76.8%) and agrees on 122
+
+------------------------------------------------------------------------------
+2b. CORRECTNESS, BY ARM
+------------------------------------------------------------------------------
+  The tagger cannot consult the publication, so this is a doubt flag,
+  not a verification. It bounds how much of the gain column could be
+  confabulation rather than real added specificity.
+
+  supplementary   633 triples, 757 pairs
+    both_plausible    482 triples
+    cannot_tell        80 triples
+    pd1_doubtful       29 triples
+    pd2_doubtful       42 triples
+    doubt falls on noSUPP         49 triples,   58 pairs
+    doubt falls on withSUPP       22 triples,   25 pairs
+    of 166 gain triples, 5 carry a doubt against the arm holding the extra (3.0%)
+    of 84 loss triples, 6 carry a doubt against the arm holding the extra (7.1%)
+
+  fine_tuned   415 triples, 695 pairs
+    both_plausible    289 triples
+    cannot_tell        25 triples
+    pd1_doubtful       47 triples
+    pd2_doubtful       54 triples
+    doubt falls on finetuned      95 triples,  151 pairs
+    doubt falls on commercial      6 triples,    8 pairs
+    of 22 gain triples, 5 carry a doubt against the arm holding the extra (22.7%)
+    of 128 loss triples, 0 carry a doubt against the arm holding the extra (0.0%)
+
+------------------------------------------------------------------------------
+3. TABLE S5 REBUILT: identity x information
+------------------------------------------------------------------------------
+
+SUPPLEMENTARY   noSUPP -> withSUPP   633 triples, 757 pairs
+  gain means withSUPP holds the extra detail; loss means noSUPP does
+
+  identity           information                 triples      pairs
+  same_entity        none                             88        110
+  same_entity        gain                            159        204
+  same_entity        loss                             77        104
+  same_entity        exchange                        266        296
+  different_entity   exchange                         29         29
+  refusal            gain                              7          7
+  refusal            loss                              7          7
+  TOTAL                                              633        757
+
+  among same-entity pairs, gain:loss is 159:77 = 2.06:1 by triples
+  and 204:104 = 1.96:1 by pairs
+
+FINE_TUNED   commercial -> finetuned   415 triples, 695 pairs
+  gain means finetuned holds the extra detail; loss means commercial does
+
+  identity           information                 triples      pairs
+  same_entity        none                             51        106
+  same_entity        gain                             21         25
+  same_entity        loss                            126        246
+  same_entity        exchange                        173        239
+  different_entity   exchange                         41         75
+  refusal            gain                              1          2
+  refusal            loss                              2          2
+  TOTAL                                              415        695
+
+  among same-entity pairs, gain:loss is 21:126 = 0.17:1 by triples
+  and 25:246 = 0.10:1 by pairs
+
+------------------------------------------------------------------------------
+Compare the gain:loss ratios above with the v1 figures in
+blind_check/BLIND_CHECK_FINDINGS.md before quoting either.

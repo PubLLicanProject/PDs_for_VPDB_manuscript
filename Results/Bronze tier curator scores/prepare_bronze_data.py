@@ -102,6 +102,11 @@ def main():
 
     # --- stratum sizes in the corpus, so weights are measured not assumed -----
     large = read_csv_rows(LARGE)
+    # new_to_score_key.csv froze Levenshtein and BioMedBERT when the batch was
+    # drawn (August 2026), before the reference-cleaning fix. Take both from
+    # the current analysis set instead so the calibration file, and Figures 2D
+    # and 3B built from it, carry the corrected scores.
+    large_by_key = {(x['pmid'].strip(), x['gene_ID'].strip()): x for x in large}
     bronze = [x for x in large
               if x["tier_class"] == "Bronze (acceptable or worse)"
               and x["Levenshtein"] not in ("", "NA")]
@@ -121,6 +126,12 @@ def main():
 
     # --- assemble -------------------------------------------------------------
     out = []
+    def _cur(k, col):
+        """Current value from the analysis set, falling back to the frozen key."""
+        row = large_by_key.get((str(k.get('pmid','')).strip(),
+                                str(k.get('gene_ID','')).strip()))
+        return (row or k).get(col, k.get(col, ''))
+
     for r in scored:
         k = key[r["row_id"]]
         s = src.get(r["row_id"], {})
@@ -139,8 +150,8 @@ def main():
             "curator_grade": GRADE.get(code, ""),
             "curator_note": (r.get("Curator Notes") or "").strip(),
             "predicted_stratum": k["predicted_tier"],
-            "Levenshtein": k["Levenshtein"],
-            "BioMedBERT": k["BioMedBERT"],
+            "Levenshtein": _cur(k, "Levenshtein"),
+            "BioMedBERT": _cur(k, "BioMedBERT"),
             "deployed_tier": "Bronze",
             "design_weight": "%.6f" % weights[k["predicted_tier"]],
             "source": "bronze_rescore",
@@ -178,6 +189,9 @@ def main():
         sc = dev_scored.get((gene, pmid), {})
         lev = sc.get("SemSim_RPD_levenshtein", "")
         bb = sc.get("SemSim_RPD_embed1_cosine", "")
+        # Exact matches are Gold by rule and were excluded from the threshold
+        # fit, so Figure 2D needs to be able to drop them.
+        ex = sc.get("RPD_Exact_clean", "")
         if lev == "" or bb == "":
             missing += 1
             continue
@@ -189,7 +203,7 @@ def main():
             "grade_code": code, "curator_grade": GRADE.get(code, ""),
             "curator_note": dev_col(r, "curator notes"),
             "predicted_stratum": "development_set",
-            "Levenshtein": lev, "BioMedBERT": bb,
+            "Levenshtein": lev, "BioMedBERT": bb, "exact_clean": ex,
             "design_weight": "1", "source": "development_set",
         })
     if missing:
@@ -201,11 +215,12 @@ def main():
                          ["row_id", "pmid", "gene_ID", "LLM_PD", "curated_PD",
                           "grade_code", "curator_grade", "curator_note",
                           "predicted_stratum", "Levenshtein", "BioMedBERT",
-                          "design_weight", "source"]})
+                          "exact_clean", "design_weight", "source"]})
 
     cfields = ["row_id", "pmid", "gene_ID", "LLM_PD", "curated_PD", "grade_code",
                "curator_grade", "curator_note", "predicted_stratum",
-               "Levenshtein", "BioMedBERT", "design_weight", "source"]
+               "Levenshtein", "BioMedBERT", "exact_clean",
+               "design_weight", "source"]
     write_csv(os.path.join(HERE, "calibration_set_combined.csv"), combined, cfields)
     print("  combined by source:",
           dict(collections.Counter(r["source"] for r in combined)))

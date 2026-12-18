@@ -1,15 +1,15 @@
 arm,gene_bucket,n,pct_gold,pct_good_or_better,THRESHOLD_VERSION
-Commercial (noSUPP),1 (single),1,100,100,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),2-5,52,51.92307692307693,65.38461538461539,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),6-10,168,50.595238095238095,70.83333333333334,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),11-20,556,64.02877697841727,74.82014388489209,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),21-50,434,56.22119815668203,62.67281105990783,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),51-100,322,38.19875776397515,63.35403726708074,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Commercial (noSUPP),>100,307,44.62540716612378,67.75244299674267,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),1 (single),1,100,100,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),2-5,52,59.61538461538461,76.92307692307693,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),6-10,168,58.333333333333336,66.66666666666666,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),11-20,556,70.50359712230215,77.87769784172663,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),21-50,434,55.76036866359447,56.22119815668203,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),51-100,322,67.08074534161491,74.22360248447205,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Fine-tuned (Llama 3.1 8B),>100,307,68.07817589576547,73.61563517915309,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
+Commercial (noSUPP),1 (single),1,100,100,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),2-5,52,57.692307692307686,65.38461538461539,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),6-10,168,58.333333333333336,70.83333333333334,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),11-20,556,69.7841726618705,74.82014388489209,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),21-50,434,56.91244239631337,62.67281105990783,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),51-100,322,45.3416149068323,63.35403726708074,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Commercial (noSUPP),>100,307,44.62540716612378,67.75244299674267,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),1 (single),1,100,100,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),2-5,52,63.46153846153846,80.76923076923077,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),6-10,168,59.523809523809526,67.85714285714286,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),11-20,556,71.40287769784173,78.77697841726618,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),21-50,434,55.76036866359447,56.22119815668203,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),51-100,322,67.08074534161491,74.22360248447205,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Fine-tuned (Llama 3.1 8B),>100,307,68.07817589576547,73.61563517915309,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"

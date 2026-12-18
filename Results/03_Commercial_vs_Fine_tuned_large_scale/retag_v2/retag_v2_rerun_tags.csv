@@ -1,0 +1,189 @@
+case_id,identity,information,correctness_likely,note,model,prompt
+T0003,same_entity,exchange,both_plausible,"PD_1 states erythrocyte vesicle association, PD_2 states export instead",claude-opus-5,RETAG_V2_PROMPT.md
+T0004,different_entity,exchange,pd2_doubtful,"PD_2 names a DNA cytosine-5 methyltransferase instead of the curated 3-methyladenine DNA glycosylase, so identity fails; each states an activity the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0007,same_entity,none,both_plausible,component vs subunit is wording only,claude-opus-5,RETAG_V2_PROMPT.md
+T0010,different_entity,exchange,pd2_doubtful,"PD_2 drops the LSm1 symbol and names 'U4/U6.U5 tri-snRNP-associated protein 1', a distinct spliceosomal protein (SART1/Snu66), while PD_1 states the LSM domain and LSM1 identity.",claude-opus-5,RETAG_V2_PROMPT.md
+T0018,different_entity,exchange,pd1_doubtful,PD_1 misreads DOC2 as a doublecortin-domain protein (a distinct family) whereas the gene is a double C2-domain protein regulating microneme secretion; each states a feature the other lacks (domain vs secretion role).,claude-opus-5,RETAG_V2_PROMPT.md
+T0022,different_entity,exchange,pd1_doubtful,PD_1 names an Hsp70-like chaperone rather than the Fe-S cluster assembly factor HCF101 named by the curator and PD_2,claude-opus-5,RETAG_V2_PROMPT.md
+T0023,different_entity,exchange,pd2_doubtful,"BiP is a distinct ER chaperone, not the CREC-family ER calcium-binding protein ERC; PD_1 states family membership while PD_2 states ER localisation and chaperone activity",claude-opus-5,RETAG_V2_PROMPT.md
+T0048,same_entity,gain_pd2,both_plausible,PD_2 adds EPIC complex membership for EXP3,claude-opus-5,RETAG_V2_PROMPT.md
+T0052,same_entity,exchange,pd2_doubtful,"PD_1 states the site-2 protease family, PD_2 instead states sheddase activity; S2P is an intramembrane metalloprotease rather than an ectodomain sheddase, so PD_2's functional label looks misassigned.",claude-opus-5,RETAG_V2_PROMPT.md
+T0055,same_entity,loss_pd2,both_plausible,PD_2 drops the deadenylase activity and the CCR4-2 specifier.,claude-opus-5,RETAG_V2_PROMPT.md
+T0057,refusal,gain_pd2,both_plausible,PD_1 is a pipeline refusal stating nothing; PD_2 names the helicase matching the curated PD,claude-opus-5,RETAG_V2_PROMPT.md
+T0061,different_entity,exchange,pd1_doubtful,PD_1 names an unrelated ubiquitin-ribosomal/NIP7 protein instead of the NEDD8-activating E1 subunit; each states content the other lacks (PD_2 also mislabels the catalytic subunit as regulatory).,claude-opus-5,RETAG_V2_PROMPT.md
+T0066,same_entity,gain_pd2,both_plausible,PD_2 adds complex membership for NOT1,claude-opus-5,RETAG_V2_PROMPT.md
+T0067,same_entity,gain_pd2,both_plausible,PD_2 adds the specific Zn2Cys6 domain type and the gene symbol FZC79,claude-opus-5,RETAG_V2_PROMPT.md
+T0068,same_entity,loss_pd2,both_plausible,PD_2 only expands the PREBP acronym while dropping the transcription-factor role stated by PD_1.,claude-opus-5,RETAG_V2_PROMPT.md
+T0069,same_entity,loss_pd2,both_plausible,"PD_2 drops the NIF-like designation and the phosphatase activity, keeping only FCP family membership.",claude-opus-5,RETAG_V2_PROMPT.md
+T0071,same_entity,exchange,both_plausible,"PD_1 states a blood-stage development regulatory role, PD_2 states the ApiAP2 transcription factor family",claude-opus-5,RETAG_V2_PROMPT.md
+T0074,same_entity,loss_pd2,both_plausible,PD_2 drops the B-tubule microtubule inner protein detail.,claude-opus-5,RETAG_V2_PROMPT.md
+T0081,same_entity,exchange,cannot_tell,"PD_1 states gametocyte-specific expression, PD_2 states the RRM domain; neither states the other, and the stage-specificity claim cannot be checked against the generic curated PD.",claude-opus-5,RETAG_V2_PROMPT.md
+T0084,same_entity,exchange,both_plausible,"PD_1 states adhesive function, PD_2 states GPI anchoring; both name GAMA in micronemes",claude-opus-5,RETAG_V2_PROMPT.md
+T0089,different_entity,exchange,pd1_doubtful,PD_1 names a polyketide synthase while the curated entry and PD_2 describe a Zn(II)2Cys6 transcription factor; each states content the other lacks.,claude-opus-5,RETAG_V2_PROMPT.md
+T0100,same_entity,loss_pd2,both_plausible,PD_2 drops the Arp10/11 subunit specification.,claude-opus-5,RETAG_V2_PROMPT.md
+T0102,refusal,loss_pd2,both_plausible,"PD_2 is a refusal stating nothing, so PD_1's Zn(II)2Cys6 transcription factor content is lost",claude-opus-5,RETAG_V2_PROMPT.md
+T0107,same_entity,none,both_plausible,Same DMC1 named as recombinase versus recombination protein; wording only.,claude-opus-5,RETAG_V2_PROMPT.md
+T0108,same_entity,exchange,pd2_doubtful,"PD_1 names HapX specifically while PD_2 adds CCAAT-binding but omits the symbol; HapX is a bZIP factor that only associates with the CCAAT-binding complex, so labelling it a CCAAT-binding factor is questionable",claude-opus-5,RETAG_V2_PROMPT.md
+T0113,same_entity,exchange,both_plausible,PD_1 states pre-replicative complex membership only; PD_2 names CDC6 without the complex.,claude-opus-5,RETAG_V2_PROMPT.md
+T0114,different_entity,exchange,pd1_doubtful,"PD_1 names a homocysteine S-methyltransferase, a different enzyme from the curated adenosylhomocysteinase that PD_2 correctly names as SAH hydrolase; each states an activity the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0119,different_entity,exchange,pd1_doubtful,PD_1 names the polyketide synthase PkdA itself whereas the curated PD and PD_2 indicate a dehydrogenase within the pkdA cluster; each states content the other lacks (PKS activity vs cluster membership plus dehydrogenase activity).,claude-opus-5,RETAG_V2_PROMPT.md
+T0121,same_entity,exchange,both_plausible,"PD_1 states a female gametocyte development role, PD_2 states partnership with AP2-FG; neither states the other",claude-opus-5,RETAG_V2_PROMPT.md
+T0122,same_entity,gain_pd2,both_plausible,PD_2 adds TRAPPIII complex membership and the TRS85 symbol.,claude-opus-5,RETAG_V2_PROMPT.md
+T0129,same_entity,none,both_plausible,PD_2 abbreviates minichromosome maintenance to MCM; same name.,claude-opus-5,RETAG_V2_PROMPT.md
+T0130,same_entity,gain_pd2,both_plausible,PD_2 adds TRAPPII complex membership and the TRAPPC2L symbol.,claude-opus-5,RETAG_V2_PROMPT.md
+T0134,refusal,loss_pd2,both_plausible,"PD_2 is a refusal, so all content of PD_1 is lost",claude-opus-5,RETAG_V2_PROMPT.md
+T0137,refusal,gain_pd2,both_plausible,PD_1 is a refusal stating nothing; PD_2 supplies the ApiAP2 transcription factor family assignment.,claude-opus-5,RETAG_V2_PROMPT.md
+T0139,different_entity,exchange,pd2_doubtful,"PD_1 names TRAPPI subunit TRS23 (ortholog of TRAPPC4, matching curator); PD_2 names subunit 3 (Bet3/TRAPPC3), a different subunit, while dropping the TRAPPI-complex specificity.",claude-opus-5,RETAG_V2_PROMPT.md
+T0144,same_entity,none,both_plausible,Same apicoplast sigma factor; 'subunit' vs 'factor' is wording only.,claude-opus-5,RETAG_V2_PROMPT.md
+T0145,different_entity,exchange,pd1_doubtful,"PD_1 assigns the gene to the aspyridone biosynthetic cluster, which conflicts with the curated protease inhibitor assignment; PD_2 states inhibitor function instead.",claude-opus-5,RETAG_V2_PROMPT.md
+T0150,same_entity,none,both_plausible,"PD_2 appends the symbol SRP68, which merely abbreviates the same name already stated",claude-opus-5,RETAG_V2_PROMPT.md
+T0152,different_entity,exchange,pd1_doubtful,PD_1 names a ubiquitin-ribosomal protein fusion rather than the NEDD8-conjugating enzyme UBC12 curated here; each states content the other lacks.,claude-opus-5,RETAG_V2_PROMPT.md
+T0155,different_entity,exchange,pd2_doubtful,"PD_2 names ubiquitin-ribosomal protein L40, a different protein from the NEDD8-activating E1 subunit curated; PD_1 also mislabels UBA3 as regulatory rather than catalytic, and each PD states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0162,same_entity,exchange,cannot_tell,"PD_1 states mismatch repair function; PD_2 states MutSalpha complex membership instead, which cannot be verified from the curated PD.",claude-opus-5,RETAG_V2_PROMPT.md
+T0168,same_entity,none,both_plausible,Same name with only a wording difference (associated vs not).,claude-opus-5,RETAG_V2_PROMPT.md
+T0169,same_entity,exchange,both_plausible,PD_1 states apicoplast localisation and Fe-S cluster assembly; PD_2 states the NifU-like family/scaffold role and the NFUapi symbol.,claude-opus-5,RETAG_V2_PROMPT.md
+T0171,different_entity,exchange,pd1_doubtful,"PD_1 names a DNA cytosine-5 methyltransferase whereas the curated protein is a DNA-3-methyladenine glycosylase, as in PD_2; each states an activity the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0172,same_entity,gain_pd2,both_plausible,PD_2 adds N-myristoylation and small GTPase class,claude-opus-5,RETAG_V2_PROMPT.md
+T0187,different_entity,exchange,pd1_doubtful,PD_1 names an endonuclease III-like (NTH1) protein rather than the curated 3-methyladenine DNA glycosylase named by PD_2; each states a distinct family/activity.,claude-opus-5,RETAG_V2_PROMPT.md
+T0190,refusal,gain_pd2,both_plausible,PD_1 is a refusal stating nothing; PD_2 names the ApiAP2 family transcription factor consistent with the curated PD,claude-opus-5,RETAG_V2_PROMPT.md
+T0197,same_entity,exchange,both_plausible,PD_1 states apicoplast localisation and assembly role; PD_2 states NifU-like family and transfer role,claude-opus-5,RETAG_V2_PROMPT.md
+T0202,same_entity,exchange,both_plausible,"PD_1 states the gamete-fusion context, PD_2 states membrane fusogen activity without the gamete context.",claude-opus-5,RETAG_V2_PROMPT.md
+T0204,refusal,loss_pd2,both_plausible,"PD_2 is a refusal, losing PD_1's ApiAP2 transcription factor assignment.",claude-opus-5,RETAG_V2_PROMPT.md
+T0214,refusal,loss_pd2,both_plausible,"PD_2 is a refusal, so the Zn(II)2Cys6 transcription factor identity stated by PD_1 is lost",claude-opus-5,RETAG_V2_PROMPT.md
+T0219,same_entity,loss_pd2,both_plausible,"PD_2 drops the TRAPP I subcomplex specification, keeping only the generic TRAPP complex name",claude-opus-5,RETAG_V2_PROMPT.md
+T0221,different_entity,exchange,pd2_doubtful,"PD_2 renames the protein as 'schizogony-specific protein 2' rather than the SPE2-interacting/binding protein SIP2, asserting a stage-specificity claim instead of the SPE2 interaction.",claude-opus-5,RETAG_V2_PROMPT.md
+T0226,same_entity,none,both_plausible,PD_2 only expands the TFIIA abbreviation,claude-opus-5,RETAG_V2_PROMPT.md
+T0235,same_entity,loss_pd2,cannot_tell,PD_2 drops the FG-repeat descriptor stated by PD_1; FG status not verifiable from the generic curated PD,claude-opus-5,RETAG_V2_PROMPT.md
+T0244,same_entity,loss_pd2,both_plausible,PD_2 drops the peroxisomal membrane anchor role stated by PD_1,claude-opus-5,RETAG_V2_PROMPT.md
+T0248,same_entity,gain_pd2,both_plausible,PD_2 adds FACT complex membership and the SPT16 subunit identity.,claude-opus-5,RETAG_V2_PROMPT.md
+T0250,different_entity,exchange,pd1_doubtful,PD_1 calls it an FAD-dependent monooxygenase while the curated entry and PD_2 identify a methyltransferase TpcH; each states an activity the other does not.,claude-opus-5,RETAG_V2_PROMPT.md
+T0251,refusal,gain_pd2,both_plausible,PD_1 is a refusal stating nothing; PD_2 supplies the full identification AP2-EXP2,claude-opus-5,RETAG_V2_PROMPT.md
+T0253,different_entity,exchange,pd1_doubtful,"PD_1 names a ubiquitin-ribosomal protein fusion, not the NEDD8-activating E1 catalytic subunit UBA3 given by PD_2 and the curator; each states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0254,different_entity,exchange,pd1_doubtful,PD_1 assigns a CCCH zinc finger family whereas the curated and PD_2 name a tripartite motif (RING/B-box) protein; each states a domain the other does not.,claude-opus-5,RETAG_V2_PROMPT.md
+T0256,same_entity,gain_pd2,both_plausible,"PD_2 specifies the inner dynein arm, which PD_1 leaves generic.",claude-opus-5,RETAG_V2_PROMPT.md
+T0262,same_entity,exchange,cannot_tell,PD_1 states penicillin gene-cluster membership but no molecular function; PD_2 states transmembrane transport but no cluster context.,claude-opus-5,RETAG_V2_PROMPT.md
+T0267,same_entity,loss_pd2,both_plausible,PD_2 drops the trans-Golgi network localisation stated by PD_1,claude-opus-5,RETAG_V2_PROMPT.md
+T0271,different_entity,exchange,pd2_doubtful,PD_2 calls it a PKS/NRPS whereas the curated and PD_1 descriptions indicate a Zn(II)2Cys6 transcription factor; each states content the other lacks (TF family/symbol vs synthase activity).,claude-opus-5,RETAG_V2_PROMPT.md
+T0275,same_entity,gain_pd2,cannot_tell,PD_2 adds an EF-hand domain claim that cannot be verified from the curated PD.,claude-opus-5,RETAG_V2_PROMPT.md
+T0293,different_entity,exchange,pd1_doubtful,PD_1 names a TBP-associated factor TAF1 rather than the curated bromodomain protein 5; PD_1 states TBP-complex association while PD_2 states the bromodomain and the BDP5 identifier.,claude-opus-5,RETAG_V2_PROMPT.md
+T0309,different_entity,exchange,pd2_doubtful,"BiP is a distinct ER chaperone, not the CREC-family ER calcium-binding protein ERC; PD_1 states family membership, PD_2 states ER chaperone function",claude-opus-5,RETAG_V2_PROMPT.md
+T0319,different_entity,exchange,pd2_doubtful,"PD_2 names an Hsp70-like chaperone rather than the Fe-S cluster assembly factor HCF101 curated here, while PD_1 adds Fe-S assembly function and mitochondrial localisation.",claude-opus-5,RETAG_V2_PROMPT.md
+T0320,same_entity,exchange,cannot_tell,"PD_1 states a regulatory role, PD_2 states chromatin-binding activity; neither claim is checkable against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT.md
+T0327,different_entity,exchange,pd2_doubtful,"PD_2 names WDR1, a distinct WD-repeat protein, rather than the curated periodic tryptophan protein 2 (PWP2); PD_1 states the PWP2 homology, PD_2 states WD repeats.",claude-opus-5,RETAG_V2_PROMPT.md
+T0336,same_entity,exchange,cannot_tell,"PD_1 states the ESAG9-1 regulatory role, PD_2 states RNA-binding activity instead; the RNA-binding claim cannot be checked from the curated PD.",claude-opus-5,RETAG_V2_PROMPT.md
+T0345,different_entity,exchange,pd2_doubtful,"PD_2 names the splicing factor CWC2 rather than the curated polyadenylation factor subunit 2, each stating a different pathway role",claude-opus-5,RETAG_V2_PROMPT.md
+T0348,same_entity,none,both_plausible,"Same SRP68 subunit, only naming format differs.",claude-opus-5,RETAG_V2_PROMPT.md
+T0374,same_entity,loss_pd2,both_plausible,PD_2 drops the peroxisomal localisation stated in PD_1,claude-opus-5,RETAG_V2_PROMPT.md
+T0382,different_entity,exchange,pd1_doubtful,PD_1 asserts a true MDM2 E3 ubiquitin ligase (absent in Plasmodium) while PD_2 states only the SWIB/MDM2 domain; each states what the other does not.,claude-opus-5,RETAG_V2_PROMPT.md
+T0384,refusal,loss_pd2,both_plausible,"PD_2 is a refusal, so all of PD_1's content is lost",claude-opus-5,RETAG_V2_PROMPT.md
+T0391,same_entity,loss_pd2,both_plausible,PD_2 only expands the SKA acronym but drops the stated SKA complex membership,claude-opus-5,RETAG_V2_PROMPT.md
+T0396,same_entity,gain_pd2,both_plausible,"PD_2 states the kelch domain explicitly and adds the symbol PPKL, which PD_1 only hints at as 'K-L'",claude-opus-5,RETAG_V2_PROMPT.md
+T0409,same_entity,loss_pd2,both_plausible,PD_2 keeps only the symbol and drops the stated tail-anchored protein insertion role.,claude-opus-5,RETAG_V2_PROMPT.md
+T0411,same_entity,none,both_plausible,"PPM and PP2C are the same phosphatase family, so only wording differs.",claude-opus-5,RETAG_V2_PROMPT.md
+T0414,same_entity,exchange,both_plausible,"PD_1 states the periodic tryptophan protein family name, PD_2 states the pre-rRNA-processing role instead.",claude-opus-5,RETAG_V2_PROMPT.md
+T0418,refusal,loss_pd2,both_plausible,"PD_2 is a refusal, so the helicase identification in PD_1 is lost.",claude-opus-5,RETAG_V2_PROMPT.md
+T0425,different_entity,exchange,pd2_doubtful,"PD_2 names a DNA methyltransferase rather than the curated 3-methyladenine DNA glycosylase, so each states an activity the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0429,different_entity,exchange,pd2_doubtful,"PD_2 assigns a generic secondary-metabolite biosynthetic role instead of the sterol-pathway oxidosqualene cyclase, while PD_1 states the specific cyclase activity",claude-opus-5,RETAG_V2_PROMPT.md
+T0432,different_entity,exchange,pd2_doubtful,PD_2 names the XptB prenyltransferase itself rather than the curated putative oxidoreductase of the xpt cluster; PD_1 states cluster-associated oxidoreductase activity while PD_2 states prenyltransferase activity and the XptB symbol.,claude-opus-5,RETAG_V2_PROMPT.md
+T0433,refusal,gain_pd2,pd1_doubtful,"PD_2 refuses, but PD_1 names CWC2 splicing factor rather than the curated Golgi-to-ER traffic protein GET4, so the wrong name counts against PD_1.",claude-opus-5,RETAG_V2_PROMPT.md
+T0435,same_entity,gain_pd2,both_plausible,PD_2 adds the CorA-like family and Mg2+ substrate.,claude-opus-5,RETAG_V2_PROMPT.md
+T0439,same_entity,exchange,both_plausible,PD_1 names the specific member FZC22; PD_2 states the fungal-specific nature of the Zn(II)2Cys6 family instead.,claude-opus-5,RETAG_V2_PROMPT.md
+T0466,same_entity,exchange,cannot_tell,"PD_1 states RNA-binding/RRM domain, PD_2 states CELF family membership but not the RRM domain or RNA-binding activity explicitly; family assignment uncheckable against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT.md
+T0474,different_entity,exchange,pd2_doubtful,"PD_2 names a fucosyltransferase enzyme rather than the GDP-fucose:GMP antiporter transporter curated, each stating an activity the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0477,same_entity,exchange,pd1_doubtful,PD_1 states a pre-mRNA-splicing role (misassigned; CPSF73 is the 3'-end cleavage endonuclease) while PD_2 states the cleavage and polyadenylation specificity factor complex membership.,claude-opus-5,RETAG_V2_PROMPT.md
+T0488,different_entity,exchange,pd1_doubtful,"PD_1 assigns a prenyltransferase complex, whereas the protein is the TRAPP complex subunit BET5/TRAPPC1 named by PD_2; each states a complex the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0489,same_entity,loss_pd2,both_plausible,PD_2 drops the specific symbol FZC77,claude-opus-5,RETAG_V2_PROMPT.md
+T0492,refusal,gain_pd2,both_plausible,"PD_1 is pipeline commentary rather than a product description, so all content in PD_2 is a gain.",claude-opus-5,RETAG_V2_PROMPT.md
+T0496,different_entity,exchange,pd2_doubtful,"PD_1 gives a serine/threonine phosphatase (though as PP1 rather than CPPED1) while PD_2 names an unrelated, apparently invented 'S-transactivated protein 1' domain protein.",claude-opus-5,RETAG_V2_PROMPT.md
+T0505,same_entity,loss_pd2,both_plausible,PD_2 drops the lapatinib-binding property; Tb prefix is not information,claude-opus-5,RETAG_V2_PROMPT.md
+T0511,same_entity,gain_pd2,both_plausible,"PD_2 adds Maurer's cleft localisation, consistent with SEMP1.",claude-opus-5,RETAG_V2_PROMPT.md
+T0512,same_entity,none,both_plausible,PD_2 merely expands IMC and renders the member number as the symbol ISC3,claude-opus-5,RETAG_V2_PROMPT.md
+T0516,different_entity,exchange,pd1_doubtful,"PD_1 assigns an aromatic amino acid biosynthetic role, whereas the protein is a kynurenine formamidase acting in tryptophan catabolism; each states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0531,same_entity,exchange,both_plausible,PD_1 states the fungal-specific family restriction; PD_2 instead gives the specific symbol FZC87,claude-opus-5,RETAG_V2_PROMPT.md
+T0532,different_entity,exchange,pd2_doubtful,"PD_1 names a dipeptide transporter as curated, while PD_2 asserts unrelated membership in the microperfuranone biosynthetic cluster, each stating what the other omits",claude-opus-5,RETAG_V2_PROMPT.md
+T0537,same_entity,exchange,cannot_tell,"PD_1 states palmitoyltransferase activity, PD_2 instead states a role in zygote development, which cannot be checked against the generic curated PD.",claude-opus-5,RETAG_V2_PROMPT.md
+T0541,same_entity,exchange,pd2_doubtful,"PD_1 states the Zn2Cys6 domain and symbol TRA1, PD_2 states only a generic regulator with the symbol 'a1', which looks misassigned (a1 is a mating-type homeodomain designation).",claude-opus-5,RETAG_V2_PROMPT.md
+T0545,refusal,loss_pd2,both_plausible,"PD_2 is a refusal stating nothing, so PD_1's AP2-G5 transcription factor identification is lost",claude-opus-5,RETAG_V2_PROMPT.md
+T0546,same_entity,none,both_plausible,m6A writer complex subunit and N6-adenosine-methyltransferase subunit are equivalent paraphrases of the same role,claude-opus-5,RETAG_V2_PROMPT.md
+T0560,different_entity,exchange,pd1_doubtful,PD_1 names a polyketide synthase whereas the curated protein is a 5'-nucleotidase as in PD_2; each states an activity the other does not,claude-opus-5,RETAG_V2_PROMPT.md
+T0564,different_entity,exchange,pd1_doubtful,PD_1 names an ATP-dependent RNA helicase whereas the curated entry and PD_2 indicate the mRNA-decapping subunit DCP1; each states activity the other lacks.,claude-opus-5,RETAG_V2_PROMPT.md
+T0566,same_entity,exchange,both_plausible,"PD_1 states microtubule-severing activity, PD_2 states AAA ATPase family membership",claude-opus-5,RETAG_V2_PROMPT.md
+T0570,same_entity,exchange,cannot_tell,PD_2 adds the specific symbol FZC51 but drops the fungal-specific qualifier stated by PD_1,claude-opus-5,RETAG_V2_PROMPT.md
+T0575,same_entity,gain_pd2,both_plausible,PD_2 adds the specific symbol UTP15,claude-opus-5,RETAG_V2_PROMPT.md
+T0590,same_entity,none,both_plausible,"CBWD1 is just the abbreviation of COBW domain-containing protein 1, so no added information",claude-opus-5,RETAG_V2_PROMPT.md
+T0595,same_entity,exchange,both_plausible,PD_1 states EPIC complex membership; PD_2 states parasitophorous vacuolar localisation.,claude-opus-5,RETAG_V2_PROMPT.md
+T0606,different_entity,exchange,pd1_doubtful,"PD_1 names adenylosuccinate lyase, a different purine-pathway enzyme than the curated AIR carboxylase named by PD_2; each states an activity the other does not",claude-opus-5,RETAG_V2_PROMPT.md
+T0608,different_entity,exchange,pd2_doubtful,"PD_2 names BiP, a distinct ER chaperone, not the ER-resident calcium binding protein ERC; PD_1 states CREC family membership while PD_2 states ER localisation and chaperone activity",claude-opus-5,RETAG_V2_PROMPT.md
+T0611,same_entity,exchange,both_plausible,"PD_1 states ATP-dependent RNA helicase activity, PD_2 states a ribosome biogenesis role.",claude-opus-5,RETAG_V2_PROMPT.md
+T0628,same_entity,exchange,pd2_doubtful,"PD_1 states the SWIB/MDM2 domain, PD_2 states E3 ubiquitin-protein ligase activity; the parasite protein is only a SWIB/MDM2 domain protein and unlikely to be a genuine MDM2 E3 ligase.",claude-opus-5,RETAG_V2_PROMPT.md
+T0634,same_entity,exchange,both_plausible,"PD_1 states transcription initiation factor role, PD_2 states TFIID complex membership",claude-opus-5,RETAG_V2_PROMPT.md
+T0637,different_entity,exchange,pd2_doubtful,"PD_2 names a DNA cytosine-5 methyltransferase rather than the curated DNA-3-methyladenine glycosylase, so each states an enzyme activity the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0646,same_entity,loss_pd2,cannot_tell,PD_2 drops the transmembrane domain detail stated by PD_1; that domain claim cannot be verified from the curated PD,claude-opus-5,RETAG_V2_PROMPT.md
+T0651,same_entity,loss_pd2,both_plausible,PD_2 drops the explicit kinetochore descriptor,claude-opus-5,RETAG_V2_PROMPT.md
+T0656,same_entity,exchange,cannot_tell,"PD_1 states the enzyme family (farnesyltransferase), PD_2 instead states a secondary-metabolite biosynthetic role without naming the activity.",claude-opus-5,RETAG_V2_PROMPT.md
+T0657,same_entity,exchange,both_plausible,"PD_1 states ARF guanine-nucleotide exchange activity, PD_2 states the Sec7 domain; neither states the other",claude-opus-5,RETAG_V2_PROMPT.md
+T0679,different_entity,exchange,pd1_doubtful,"PD_1 asserts a secondary metabolite cluster role instead of the DnaJ domain identity given by the curator, while PD_2 states the domain.",claude-opus-5,RETAG_V2_PROMPT.md
+T0682,refusal,gain_pd2,both_plausible,PD_1 is a pipeline refusal stating nothing; PD_2 names the histone H3 variant,claude-opus-5,RETAG_V2_PROMPT.md
+T0685,same_entity,none,both_plausible,"Same kinase; PD_2 merely expands the abbreviation, and the '1' designator is present in both.",claude-opus-5,RETAG_V2_PROMPT.md
+T0686,different_entity,exchange,pd2_doubtful,PD_2 names cysteine synthase rather than the curated homoserine O-acetyltransferase; PD_1 adds bifunctional serine acetyltransferase activity while PD_2 states a different catalytic activity.,claude-opus-5,RETAG_V2_PROMPT.md
+T0693,same_entity,gain_pd2,both_plausible,PD_2 adds flagellar surface localisation; PD_1 only states family membership,claude-opus-5,RETAG_V2_PROMPT.md
+T0695,different_entity,exchange,pd2_doubtful,"PD_1 states ATP-dependent helicase activity while PD_2 instead asserts membership of the asperthecin biosynthetic cluster, which conflicts with the curated helicase assignment.",claude-opus-5,RETAG_V2_PROMPT.md
+T0697,same_entity,loss_pd2,both_plausible,"PD_2 drops the HOPS/CORVET tethering complex membership, retaining only the expanded name.",claude-opus-5,RETAG_V2_PROMPT.md
+T0701,refusal,loss_pd2,pd2_doubtful,"PD_1 is a refusal; PD_2 asserts a C2H2 zinc finger, whereas the curated protein is a fungal Zn(2)-Cys(6) cluster transcription factor, so the misassignment counts against PD_2.",claude-opus-5,RETAG_V2_PROMPT.md
+T0712,different_entity,exchange,pd2_doubtful,"PD_1 names the curated Golgi protein 1 (Golgi localisation), while PD_2 assigns it to the unrelated PRP2 splicing-helicase family.",claude-opus-5,RETAG_V2_PROMPT.md
+T0713,different_entity,exchange,pd1_doubtful,"PD_1 names IF2, a different initiation factor, while PD_2 correctly states the TFIIF beta subunit.",claude-opus-5,RETAG_V2_PROMPT.md
+T0714,same_entity,loss_pd2,both_plausible,"PD_2 drops the CMGC/CDK family classification, keeping only the equivalent cdc2-related designation",claude-opus-5,RETAG_V2_PROMPT.md
+T0717,different_entity,exchange,pd2_doubtful,"PD_2 names a polyketide synthase rather than the curated Zn(II)2Cys6 transcription factor, each stating a distinct family/activity.",claude-opus-5,RETAG_V2_PROMPT.md
+T0734,same_entity,exchange,cannot_tell,"PD_1 states the bromodomain, PD_2 states chromatin remodeling complex membership; the complex claim cannot be checked against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT.md
+T0757,different_entity,exchange,pd2_doubtful,"PD_2 names CWC2, a pre-mRNA splicing factor, not the periodic tryptophan protein 2 (PWP2) the curator names; each states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0758,same_entity,exchange,cannot_tell,"PD_1 states tripartite attachment complex association, PD_2 states kDNA association; neither states the other, and the TAC claim cannot be checked against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT.md
+T0774,different_entity,exchange,pd2_doubtful,"PD_2 names the splicing factor CWC2 instead of the CPSF subunit 3 the curator names; PD_1 states CPSF complex membership, PD_2 states a pre-mRNA splicing role.",claude-opus-5,RETAG_V2_PROMPT.md
+T0776,different_entity,exchange,pd1_doubtful,"PD_1 names CWC2, a distinct splicing factor, while the curated protein is periodic tryptophan protein 1 (PWP1) as in PD_2; each states content the other lacks (splicing role vs PWP1 family identity).",claude-opus-5,RETAG_V2_PROMPT.md
+T0777,different_entity,exchange,pd2_doubtful,"PD_2 names a serine repeat antigen rather than the site-2 metalloprotease S2P, so identity fails; each states a family the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0783,same_entity,loss_pd2,both_plausible,PD_2 drops the HOPS/CORVET complex membership stated by PD_1,claude-opus-5,RETAG_V2_PROMPT.md
+T0792,same_entity,loss_pd2,both_plausible,PD_2 only expands the MSH6 symbol and drops the stated DNA mismatch repair function.,claude-opus-5,RETAG_V2_PROMPT.md
+T0795,same_entity,exchange,both_plausible,"PD_1 states an H2A.Z deposition role, PD_2 states the actin-related protein family; neither states the other.",claude-opus-5,RETAG_V2_PROMPT.md
+T0796,different_entity,exchange,pd1_doubtful,"PD_1 names a TOR-related rapamycin target with nuclear/cytoplasmic localisation, not the trailer hitch homolog CITH named by PD_2 and the curator.",claude-opus-5,RETAG_V2_PROMPT.md
+T0797,different_entity,exchange,pd1_doubtful,"PD_1 names adenylosuccinate synthetase, a different purine-pathway enzyme than the curated phosphoribosylformylglycinamidine synthase given by PD_2",claude-opus-5,RETAG_V2_PROMPT.md
+T0808,different_entity,exchange,pd2_doubtful,"PD_2 names CWC2, a distinct splicing factor, rather than the polyadenylation factor subunit 2 the curator names; each PD states a process the other does not.",claude-opus-5,RETAG_V2_PROMPT.md
+T0824,same_entity,none,both_plausible,Same kinetochore protein AKiT4; 'associated' is wording only.,claude-opus-5,RETAG_V2_PROMPT.md
+T0825,same_entity,none,both_plausible,"E2 is synonymous with ubiquitin-conjugating enzyme, so no added information",claude-opus-5,RETAG_V2_PROMPT.md
+T0830,different_entity,exchange,pd1_doubtful,"PD_1 names a spindle assembly checkpoint protein MAD1 rather than the apicomplexan kinetochore protein AKiT7 the curator names; PD_1 states checkpoint function, PD_2 states kinetochore identity and family number.",claude-opus-5,RETAG_V2_PROMPT.md
+T0832,different_entity,exchange,pd2_doubtful,"PD_1's ABC transporter CDR1B matches the curated azole transporter, while PD_2 names an unrelated phosphatidylinositol transfer protein; each states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0842,same_entity,none,both_plausible,"Same name; PD_2 only adds the abbreviation and the word 'family', which is reformatting rather than information.",claude-opus-5,RETAG_V2_PROMPT.md
+T0844,same_entity,loss_pd2,both_plausible,"PD_2 drops the ubiquitin-like modifier descriptor, giving only a 'NEDD8-like' name.",claude-opus-5,RETAG_V2_PROMPT.md
+T0847,same_entity,exchange,both_plausible,"PD_1 states the acyltransferase activity and substrate, PD_2 states a phospholipid biosynthesis role but drops the enzymatic specificity",claude-opus-5,RETAG_V2_PROMPT.md
+T0848,different_entity,exchange,pd1_doubtful,PD_1 names an MDM2-binding protein (MDM2 has no Plasmodium counterpart) while PD_2 names a lissencephaly-1-like (LIS1/LisH) protein matching the curated description; each states something the other does not.,claude-opus-5,RETAG_V2_PROMPT.md
+T0849,same_entity,gain_pd2,both_plausible,PD_2 adds the alveolate-specific qualifier.,claude-opus-5,RETAG_V2_PROMPT.md
+T0854,same_entity,gain_pd2,both_plausible,PD_2 adds nuclear matrix constituent protein characterisation,claude-opus-5,RETAG_V2_PROMPT.md
+T0858,different_entity,exchange,pd2_doubtful,"PD_2 names an alcohol dehydrogenase rather than the curated succinate dehydrogenase, each stating a different substrate/activity",claude-opus-5,RETAG_V2_PROMPT.md
+T0861,different_entity,exchange,pd1_doubtful,PD_1 names an autophagy protein whereas the curated entry and PD_2 describe a zinc finger transcription factor; each states content the other lacks (autophagy role vs zinc finger/TF plus ASG101 symbol).,claude-opus-5,RETAG_V2_PROMPT.md
+T0862,same_entity,exchange,both_plausible,"PD_1 states the fungal-specific nature of the domain, PD_2 adds the specific gene symbol FZC40",claude-opus-5,RETAG_V2_PROMPT.md
+T0864,different_entity,exchange,pd1_doubtful,PD_1 names the splicing factor CWC2 whereas the curated product is CPSF subunit 5 as in PD_2; each states a different complex/function.,claude-opus-5,RETAG_V2_PROMPT.md
+T0873,same_entity,exchange,both_plausible,"PD_1 states U3 snoRNA association (UTP1 naming), PD_2 gives the periodic tryptophan protein 2 identity instead.",claude-opus-5,RETAG_V2_PROMPT.md
+T0874,different_entity,exchange,pd2_doubtful,PD_2 names a polyketide synthase PkgA whereas the curator calls it a UDP-N-acetylmuramate dehydrogenase; each states activity the other lacks,claude-opus-5,RETAG_V2_PROMPT.md
+T0896,different_entity,exchange,pd2_doubtful,PD_2 replaces the glucuronidase assignment with a generic secondary-metabolite biosynthesis role not supported by the curated PD,claude-opus-5,RETAG_V2_PROMPT.md
+T0919,same_entity,gain_pd2,both_plausible,PD_2 adds ribosome biogenesis role; NOL10 is the same name abbreviated.,claude-opus-5,RETAG_V2_PROMPT.md
+T0921,refusal,loss_pd2,both_plausible,PD_2 is a refusal stating nothing about the protein,claude-opus-5,RETAG_V2_PROMPT.md
+T0922,same_entity,exchange,cannot_tell,PD_1 states transcription factor activity and cAMP dependence; PD_2 states conidiation regulation plus the CNF3 symbol but drops the transcription factor role,claude-opus-5,RETAG_V2_PROMPT.md
+T0926,same_entity,gain_pd2,both_plausible,PD_2 specifies the Zn2Cys6 class and the gene symbol FZC27 (which itself encodes 'fungal Zn2Cys6').,claude-opus-5,RETAG_V2_PROMPT.md
+T0930,same_entity,none,both_plausible,Both name KKIP2 as a kinetochore protein; association wording is not information.,claude-opus-5,RETAG_V2_PROMPT.md
+T0939,same_entity,exchange,cannot_tell,"PD_1 states the apicomplexan kinetochore assignment, PD_2 instead states MIS12/NANO complex membership; the complex claim cannot be checked against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT.md
+T0947,different_entity,exchange,pd2_doubtful,PD_2 names an ATP synthase subunit instead of the eIF3 subunit H curated for this gene; each states a distinct complex membership.,claude-opus-5,RETAG_V2_PROMPT.md
+T0951,different_entity,exchange,pd2_doubtful,"PD_1 states a CSTP1 (CPPED1-related) domain while PD_2 names protein phosphatase 3 (calcineurin), a different phosphatase from the curated CPPED1",claude-opus-5,RETAG_V2_PROMPT.md
+T0953,same_entity,none,both_plausible,ApiAP2 family naming vs AP2 domain wording conveys the same content,claude-opus-5,RETAG_V2_PROMPT.md
+T0958,different_entity,exchange,pd2_doubtful,"PD_2 names U4/U6.U5 tri-snRNP-associated protein 1 (SART1/Snu66-type), not the Sm-like LSm1 the curator identifies; PD_1 states mRNA decay role, PD_2 states tri-snRNP association.",claude-opus-5,RETAG_V2_PROMPT.md
+T0962,different_entity,exchange,pd2_doubtful,"PD_2 names adenylosuccinate lyase, a different purine-pathway enzyme than the SAICAR synthase the curator assigns; each states an activity the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0968,different_entity,exchange,pd2_doubtful,"PD_2 renames SIP2 as a subtelomeric silencing protein, contradicting the curated SPE2-interacting protein assignment; PD_1 states the SPE2 interaction, PD_2 a silencing role.",claude-opus-5,RETAG_V2_PROMPT.md
+T0970,same_entity,none,both_plausible,"Same name, trivial wording difference.",claude-opus-5,RETAG_V2_PROMPT.md
+T0975,different_entity,exchange,pd2_doubtful,"PD_1 gives the α-KG cofactor dependence and the HxnY symbol while PD_2 asserts an L-tyrosine substrate, an activity inconsistent with the curated α-ketoglutarate-dependent dioxygenase assignment",claude-opus-5,RETAG_V2_PROMPT.md
+T0976,different_entity,exchange,pd1_doubtful,"PD_1 asserts penicillin cluster membership whereas curated and PD_2 name a reverse transcriptase, so PD_1 misassigns the protein; each states content the other lacks.",claude-opus-5,RETAG_V2_PROMPT.md
+T0978,refusal,gain_pd2,cannot_tell,"PD_1 is a refusal stating nothing; PD_2 names fatty acid synthase FasA, which sits oddly with the curated fatty acyl-CoA synthase but cannot be checked.",claude-opus-5,RETAG_V2_PROMPT.md
+T0982,different_entity,exchange,pd1_doubtful,PD_1 names an RNA helicase DDX27 rather than the decapping subunit DCP1 named by the curator; each states content the other lacks (helicase activity vs decapping complex membership).,claude-opus-5,RETAG_V2_PROMPT.md
+T0986,different_entity,exchange,pd1_doubtful,PD_1 names a polyketide synthase PkbA whereas the curated protein is a dipeptidyl-peptidase as in PD_2; each states activity the other does not.,claude-opus-5,RETAG_V2_PROMPT.md
+T0993,same_entity,exchange,both_plausible,PD_1 states deadenylase activity; PD_2 states the CCR4 domain and the specific member CCR4-2.,claude-opus-5,RETAG_V2_PROMPT.md
+T0996,different_entity,exchange,pd2_doubtful,"PD_1 states a transcription factor role (AusR), consistent with the curated Myb-like transcription factor; PD_2 names a different cluster member (AusL) and states only generic biosynthesis involvement.",claude-opus-5,RETAG_V2_PROMPT.md
+T1012,same_entity,gain_pd2,both_plausible,PD_2 adds the specific member symbol CCR4-2,claude-opus-5,RETAG_V2_PROMPT.md
+T1029,same_entity,gain_pd2,both_plausible,PD_2 adds the DNA replication licensing role for Cdc6.,claude-opus-5,RETAG_V2_PROMPT.md
+T1041,different_entity,exchange,pd1_doubtful,"PD_1 calls it a biosynthetic enzyme whereas the curated entry is a Zn(II)2Cys6 transcription factor, so each states content the other lacks and PD_1 misassigns the protein class",claude-opus-5,RETAG_V2_PROMPT.md
+T1044,same_entity,loss_pd2,both_plausible,"PD_2 drops the tyrosine recombinase family designation and the INT symbol, giving only a generic integrase name.",claude-opus-5,RETAG_V2_PROMPT.md

@@ -1,0 +1,1049 @@
+case_id,gene,organism,curated_PD,PD_1,PD_2
+T0001,PF3D7_1124400,P. falciparum,"U6 snRNA-associated Sm-like protein LSm1, putative",mRNA decapping component Lsm1,U6 snRNA-associated Sm-like protein LSM1
+T0002,PBANKA_0919700,P. berghei,"Fe-S cluster assembly factor HCF101, putative",HCF101 protein,iron-sulfur cluster assembly protein HCF101
+T0003,PmUG01_03020000,P. malariae,"erythrocyte vesicle protein 1, putative, pseudogene",erythrocyte vesicle protein EVP1,exported protein (EVP1)
+T0004,PmUG01_12049800,P. malariae,"DNA-3-methyladenine glycosylase, putative",3-methyladenine glycosylase MAG,DNA (cytosine-5) -methyltransferase
+T0005,PRELSG_0608500,P. relictum,"exported protein 3, putative",exported protein 3,exported protein-interacting complex component EXP3
+T0006,PCHAS_1102600,P. chabaudi,"cell division control protein 6, putative",cell division control protein 6 CDC6,pre-replicative complex component CDC6
+T0007,Tb927.3.1820,T. brucei,mitochondrial RNA binding complex 1 subunit,MRB1 complex component MRB1820,MRB1 complex subunit MRB1820
+T0008,PF3D7_0527200,P. falciparum,ubiquitin carboxyl-terminal hydrolase 14,proteasome-associated deubiquitinase USP14,ubiquitin carboxyl-terminal hydrolase 14
+T0009,MGG_09676,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family protein FZC52,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0010,PRCDC_1122800,P. reichenowi,"U6 snRNA-associated Sm-like protein LSm1, putative",LSM domain-containing protein LSM1,U4/U6.U5 tri-snRNP-associated protein 1
+T0011,PGAL8A_00358100,P. gallinaceum,"structural maintenance of chromosomes protein 1, putative",cohesin complex subunit SMC1,structural maintenance of chromosomes protein 1
+T0012,MGG_08185,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC45
+T0013,TGME49_200385,T. gondii,bradyzoite-formation deficient protein BFD1,bradyzoite differentiation factor BFD1,bradyzoite formation regulator BFD1
+T0014,Tb927.8.3820,T. brucei,Stress granule protein,ZC3H30-interacting protein,stress granule protein
+T0015,PRELSG_1432400,P. relictum,"signal recognition particle subunit SRP19, putative",signal recognition particle 19 kDa protein SRP19,signal recognition particle subunit SRP19
+T0016,PmUG01_12078400,P. malariae,"Golgi to ER traffic protein 4, putative",guided entry of tail-anchored proteins complex subunit GET4,guided entry of tail-anchored proteins 4 GET4
+T0017,PCHAS_1457700,P. chabaudi,"sulfhydryl oxidase, putative",quiescin sulfhydryl oxidase QSOX,thioredoxin-like protein
+T0018,PCHAS_1459500,P. chabaudi,"double C2-like domain-containing protein, putative",doublecortin domain-containing protein 2.1,microneme secretion regulator DOC2
+T0019,PBANKA_0407400,P. berghei,aurora-related kinase ARK2,Aurora kinase ARK2,spindle pole-associated Aurora kinase ARK2
+T0020,PY17X_1444800,P. yoelii,"kinetochore protein SPC24, putative",NDC80 complex subunit SPC24,NDC80 kinetochore complex component SPC24
+T0021,PRELSG_0115600,P. relictum,"periodic tryptophan protein 2, putative",U3 small nucleolar RNA-associated protein,periodic tryptophan protein 2 homolog PWP2
+T0022,PKNH_0926600,P. knowlesi,"Fe-S cluster assembly factor HCF101, putative",Hsp70-like protein,iron-sulfur cluster assembly protein mHCF101
+T0023,PBANKA_0938400,P. berghei,"endoplasmic reticulum-resident calcium binding protein, putative",CREC family protein ERC,endoplasmic reticulum chaperone biP
+T0024,PBANKA_0707100,P. berghei,inner membrane complex protein 1i,subpellicular network protein IMC1i,inner membrane complex protein IMC1i
+T0025,PBANKA_0614100,P. berghei,"transcription initiation factor IIA subunit 1, putative",transcription factor II-A large subunit,TFIIA large subunit
+T0026,PocGH01_10019000,P. ovale,"iron-sulfur cluster assembly protein SufA, putative",iron-sulfur cluster transfer protein SufA,iron-sulfur cluster assembly protein SufA
+T0027,PVP01_1221100,P. vivax,"U3 small nucleolar RNA-associated protein 4, putative",rRNA processing protein UTP4,U3 small nucleolar RNA-associated protein 4
+T0028,PVP01_1405700,P. vivax,"NLI interacting factor-like phosphatase, putative",NIF-like phosphatase family protein NIF1,FCP family phosphatase NIF1
+T0029,PF3D7_1013100,P. falciparum,"U3 small nucleolar RNA-associated protein 13, putative",transducin beta-like protein 3 UTP13,U3 small nucleolar RNA-associated protein 13
+T0030,MGG_17060,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 domain-containing protein FZC24
+T0031,PF3D7_1475300,P. falciparum,"cytochrome c oxidase assembly protein COX11, putative",copper metallochaperone Cox11,cytochrome c oxidase subunit 11
+T0032,PGAL8A_00106300,P. gallinaceum,"bromodomain protein 3, putative",TAF1/BDP5 complex component BDP3,bromodomain protein BDP3
+T0033,TGME49_266500,T. gondii,OTU domain-containing protein OTU9,Lys48-specific deubiquitinase TgOTU9,UBA domain-containing deubiquitinase TgOTU9
+T0034,PmUG01_10033800,P. malariae,"kelch protein K10, putative",kelch protein,artemisinin resistance modifier protein Kelch10
+T0035,PKNH_1019300,P. knowlesi,"ras-related protein Rab-1A, putative",small GTPase involved in rhoptry biogenesis,ras-related protein Rab-1A
+T0036,PGAL8A_00222400,P. gallinaceum,"mediator of RNA polymerase II transcription subunit 20, putative",Mediator complex Head module subunit Med20,Mediator complex subunit MED20
+T0037,PF3D7_0218400,P. falciparum,"ATP-dependent RNA helicase DDX47, putative",18S rRNA processing helicase,ATP-dependent RNA helicase DDX47
+T0038,Tb927.9.6560,T. brucei,pseudokinase NRP1,pseudokinase NRP1,transferrin endocytosis regulator NRP1
+T0039,PCHAS_0403600,P. chabaudi,"inner membrane complex protein 1e, putative",inner membrane complex protein 1e,alveolin IMC1e
+T0040,MGG_04326,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family protein FZC70
+T0041,PRCDC_0501300,P. reichenowi,"vacuolar protein sorting-associated protein 11, putative",VPS11 core subunit of HOPS and CORVET complexes,vacuolar protein sorting-associated protein 11
+T0042,PY17X_1039100,P. yoelii,"COBW domain-containing protein 1, putative",COBW domain-containing protein 1 ortholog,COBW domain-containing protein 1
+T0043,PRELSG_1317700,P. relictum,"PHD finger protein PHD2, putative",SAGA-like complex subunit PHD2,PHD-finger containing protein PHD2
+T0044,MGG_13385,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 zinc finger domain containing protein FZC58,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0045,Tb927.11.2400,T. brucei,Flabarin-like protein,flagellar BAR domain-like protein FlabarinL,flagellar protein FlabarinL
+T0046,PmUG01_07019000,P. malariae,"ATP-dependent protease ATPase subunit ClpY, putative",AAA+ family ATPase ClpY,ATP-dependent protease ClpY
+T0047,PBANKA_1407300,P. berghei,"tyrosine recombinase, putative",tyrosine recombinase family integrase,tyrosine recombinase INT
+T0048,PGAL8A_00484100,P. gallinaceum,"exported protein 3, putative",exported protein-3 EXP3,exported protein-interacting complex component EXP3
+T0049,Tb927.11.2610,T. brucei,Cytoskeleton-associated protein 50 kDa,cytoskeleton-associated protein CAP50,cytokinesis regulator CAP50
+T0050,PF3D7_0109000,P. falciparum,photosensitized INA-labeled protein PHIL1,photosensitized INA-labeled protein PhIL1,Inner Membrane Complex component PhIL1
+T0051,PBANKA_MIT00900,P. berghei,ribosomal RNA fragment RNA15,ribosomal RNA 15,small mitochondrial RNA RNA15
+T0052,PBANKA_1404100,P. berghei,site-2 protease S2P,site-2 protease S2P,sheddase S2P
+T0053,Tb927.7.6570,T. brucei,Enriched in surface-labeled proteome protein 17,Fam10 family surface-associated protein ESP17,Fam10 family protein
+T0054,PRCDC_0209500,P. reichenowi,"rhoptry apical surface protein RASP2, putative",rhoptry-associated sorting protein 2,rhoptry-associated protein RASP2
+T0055,PF3D7_1363500,P. falciparum,"CCR4 domain-containing protein 2, putative",CCR4 family deadenylase CCR4-2,CCR4 domain-containing protein
+T0056,TGME49_217350,T. gondii,N6-adenosine-methyltransferase subunit METTL3,m6A writer complex catalytic subunit METTL3,N6-adenosine-methyltransferase subunit METTL3
+T0057,PY17X_1239700,P. yoelii,"ATP-dependent RNA helicase DDX1, putative",no relevant gene info in this paper,"ATP-dependent RNA helicase DDX1, putative"
+T0058,PF3D7_1329100,P. falciparum,"myosin F, putative",Class XXII myosin MyoF,myosin F
+T0059,PBANKA_1418100,P. berghei,female development protein FD3,ACDC domain-containing protein FD3,female development protein FD3
+T0060,MGG_07534,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 transcription factor FZC41
+T0061,PVP01_0518300,P. vivax,"NEDD8-activating enzyme E1 catalytic subunit, putative",ubiquitin-60S ribosomal protein NIP7,NEDD8-activating enzyme E1 regulatory subunit UBA3
+T0062,PBANKA_1326600,P. berghei,"mediator of RNA polymerase II transcription subunit 20, putative",Mediator complex subunit Med20,Mediator complex Head module subunit MED20
+T0063,PCHAS_1113100,P. chabaudi,"ras-related protein Rab-1A, putative",small GTPase involved in secretory organelle trafficking,ras-related protein Rab-1A
+T0064,PCHAS_0818000,P. chabaudi,"RNA-binding protein musashi, putative",RNA-binding protein HoMu,homolog of Musashi
+T0065,PVP01_1269800,P. vivax,"trailer hitch homolog, putative",mRNA stability and translational repression factor CITH,CAR-I/Trailer Hitch homolog CITH
+T0066,PCHAS_1026300,P. chabaudi,"CCR4-NOT transcription complex subunit NOT1, putative",NOT1 protein,CCR4-associated factor 1 complex component NOT1
+T0067,MGG_07636,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Cysteine-rich zinc finger transcription factor,Zn2Cys6 transcription factor FZC79
+T0068,PF3D7_1011800,P. falciparum,PRE-binding protein,transcription factor PREBP,PRE-binding protein PREBP
+T0069,PGAL8A_00500900,P. gallinaceum,"NLI interacting factor-like phosphatase, putative",NIF-like (FCP) phosphatase NIF1,FCP family protein NIF1
+T0070,MGG_08777,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC18
+T0071,PBANKA_0939100,P. berghei,"AP2 domain transcription factor AP2-P, putative",blood-stage development regulator AP2-P,ApiAP2 transcription factor AP2-P
+T0072,PCHAS_0809200,P. chabaudi,"ATP-dependent protease ATPase subunit ClpY, putative",ATP-dependent Clp protease ATP-binding subunit ClpY,AAA+ family ATPase ClpY
+T0073,PGAL8A_00150700,P. gallinaceum,"tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase, putative",tRNA methylthiotransferase MiaB,tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase MiaB
+T0074,Tb927.11.4880,T. brucei,flagella associated protein FAP106,B-tubule microtubule inner protein FAP106,flagellar associated protein FAP106
+T0075,PCHAS_0618500,P. chabaudi,"actin-related protein ARP6, putative",nuclear actin-related protein ARP6,actin-related protein ARP6
+T0076,NCU06207,N. crassa,C-5 sterol desaturase,ergosterol biosynthetic enzyme ERG-3,C-5 sterol desaturase ERG-3
+T0077,PocGH01_03027300,P. ovale,"apicomplexan kinetochore protein 1, putative",inner kinetochore protein AKiT1,kinetochore component AKiT1
+T0078,PKNH_1226200,P. knowlesi,"ferlin, putative",ferlin family protein FER2,ferlin 2
+T0079,ACA1_141980,Other Amoebozoa,"Peroxisomal biogenesis factor 10, putative",peroxisomal biogenesis factor 10,RING ubiquitin ligase PEX10
+T0080,Tb927.7.6630,T. brucei,Kinetochore interacting protein 5,kinetochore-associated protein KKIP5,kinetochore protein KKIP5
+T0081,PF3D7_0205700,P. falciparum,"RNA-binding protein, putative",gametocyte-specific protein,RNA recognition motif-containing protein
+T0082,Tb927.4.5310,T. brucei,Repressor of differentiation kinase 2,repressor of differentiation kinase RDK2,differentiation repressor kinase RDK2
+T0083,PF3D7_0909900,P. falciparum,"helicase SKI2W, putative",RNA helicase,helicase with zinc finger motif
+T0084,TGME49_243930,T. gondii,GPI-anchored micronemal antigen GAMA,microneme adhesive protein GAMA,GPI-anchored micronemal antigen GAMA
+T0085,PF3D7_0816000,P. falciparum,"ribosome assembly protein RRB1, putative",ribosome assembly protein RRB1,glutamate-rich WD repeat-containing protein 1
+T0086,CNA01450,C. neoformans,Putative zinc finger transcription factor,Calcineurin-dependent transcription factor,calcineurin-responsive transcription factor CRZ1
+T0087,PCHAS_1424000,P. chabaudi,"cation diffusion facilitator family protein, putative",heavy metal ion transporter CDF,cation diffusion facilitator family protein CDF
+T0088,PY17X_1123200,P. yoelii,AP2 domain transcription factor AP2-SP3,sporozoite maturation factor AP2-SP3,ApiAP2 transcription factor AP2-SP3
+T0089,AN0533,A. nidulans,Putative Zn(II)2Cys6 transcription factor,polyketide synthase PkdA,Zn(II)2Cys6 transcription factor
+T0090,PF3D7_MIT00900,P. falciparum,large subunit ribosomal RNA fragment G,large subunit ribosomal RNA LSUG,large subunit ribosomal RNA fragment G
+T0091,PBANKA_1217700,P. berghei,ATP-dependent RNA helicase DDX6,DEAD-box RNA helicase DOZI,mRNA-binding protein DOZI
+T0092,PF3D7_1025800,P. falciparum,respiratory chain complex 4 associated protein 2,respiratory chain complex 4 associated protein C4AP2,cytochrome c oxidase component C4AP2
+T0093,Tb927.8.1150,T. brucei,kinetoplastid kinetochore protein 9,kinetochore protein KKT9,kinetoplastid kinetochore protein KKT9
+T0094,PBANKA_1355700,P. berghei,myosin A,pellicle-associated motor protein MyoA,myosin A
+T0095,PCHAS_1304500,P. chabaudi,"trailer hitch homolog, putative",mRNA stability and translational repression regulator CITH,cytoplasmic and trailer hitch protein
+T0096,PF3D7_0723800,P. falciparum,"apicomplexan kinetochore protein 1, putative",apicomplexan kinetochore protein 1,inner kinetochore protein AKiT1
+T0097,PocGH01_03018300,P. ovale,"apicomplexan kinetochore protein 7, putative",kinetochore protein AKiT7,spindle assembly checkpoint protein AKiT7
+T0098,LmxM.22.0900,Other Leishmania,"Component of motile flagella 10, putative",flagellar protein CMF10,component of motile flagella 10
+T0099,PGAL8A_00092000,P. gallinaceum,"trafficking protein particle complex subunit 3, putative",beta-3 subunit of the TRAPPI complex,TRAPPI complex subunit BET3
+T0100,PF3D7_0728200,P. falciparum,"actin-like protein, putative","dynactin complex Arp10/11 subunit ALP3, putative",dynactin complex component ALP3
+T0101,Tb927.10.7120,T. brucei,microtubule inner protein MC3,flagellar microtubule inner protein MC3,kinetoplastid-specific axonemal protein MC3
+T0102,MGG_04933,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Putative Zn (II) 2Cys6 transcription factor,no relevant gene info in this paper
+T0103,AN10325,A. nidulans,"Protein tyrosine kinase, putative","tyrosine kinase, putative","hypothetical protein, conserved"
+T0104,PBANKA_0307500,P. berghei,"rhoptry apical surface protein RASP2, putative",rhoptry-associated secretory protein RASP2,rhoptry-associated sorting protein 2
+T0105,PF3D7_1322800,P. falciparum,respiratory chain complex 2 associated protein 2,respiratory chain complex 2 associated protein C2AP2,"succinate dehydrogenase subunit, putative"
+T0106,LmjF.25.1460,L. major,"cAMP response protein, putative",cAMP response protein CARP4,DM10 domain-containing protein CARP4
+T0107,PCHAS_0723100,P. chabaudi,"meiotic recombination protein DMC1, putative",meiotic recombinase DMC1,meiotic recombination protein DMC1
+T0108,Afu5g03920,Other Fungi,bZIP transcription factor HapX,transcription factor HapX,CCAAT-binding transcription factor
+T0109,PRCDC_1312000,P. reichenowi,"ubiquitin-like protein Nedd8, putative",ubiquitin-like protein NEDD8,ubiquitin-like protein modifier NEDD8
+T0110,PCHAS_0804600,P. chabaudi,"DNA mismatch repair protein MSH2, putative",DNA mismatch repair protein MSH2-2,MutS family protein MSH2-2
+T0111,PVP01_1332800,P. vivax,"protein SEY1, putative",ER-shaping protein SEY1,endoplasmic reticulum morphology protein SEY1
+T0112,PF3D7_0309500,P. falciparum,"asparagine synthetase [glutamine-hydrolyzing], putative",asparagine synthetase,asparagine synthetase
+T0113,PBANKA_1102900,P. berghei,"cell division control protein 6, putative",pre-replicative complex component,cell division control protein 6
+T0114,AN1263,A. nidulans,Putative adenosylhomocysteinase,homocysteine S-methyltransferase,S-adenosyl-L-homocysteine hydrolase
+T0115,PRELSG_0308100,P. relictum,"apicomplexan kinetochore protein 7, putative",kinetochore-associated protein AKiT7,spindle assembly checkpoint protein AKiT7
+T0116,PRELSG_0827900,P. relictum,"apicomplexan kinetochore protein 10, putative",kinetochore protein AKiT10,CENP-C paralog AKIT10
+T0117,Tb927.7.3210,T. brucei,"Pseudokinase, putative",Pseudo-Orphan family pseudokinase,pseudokinase
+T0118,PF3D7_0810600,P. falciparum,"ATP-dependent RNA helicase DBP1, putative",DEAD-box ATP-dependent RNA helicase DBP1,ATP-dependent RNA helicase DBP1
+T0119,AN0520,A. nidulans,"UDP-N-acetylmuramate dehydrogenase, putative",polyketide synthase PkdA,pkdA cluster dehydrogenase
+T0120,PocGH01_11047600,P. ovale,"nucleoporin NUP637, putative",FG-repeat containing nucleoporin NUP637,nucleoporin NUP637
+T0121,PBANKA_0902300,P. berghei,female gametocyte-specific transcription factor PFG,female gametocyte development protein PFG,partner of AP2-FG PFG
+T0122,PY17X_1105800,P. yoelii,"trafficking protein particle complex subunit 8, putative",trafficking protein S85,TRAPPIII complex subunit TRS85
+T0123,PF3D7_0816800,P. falciparum,"meiotic recombination protein DMC1, putative",meiotic recombinase DMC1,meiotic recombination protein DMC1
+T0124,PCHAS_1316700,P. chabaudi,"exosome complex exonuclease RRP6, putative",exosome complex component RRP6,heterochromatin silencing regulator RRP6
+T0125,PF3D7_1221500,P. falciparum,"heptatricopeptide repeat-containing protein, putative",heptatricopeptide repeat protein,heptatricopeptide repeat protein HPR
+T0126,TGME49_310770,T. gondii,apicoplast-associated thioredoxin family protein Atrx2,periplastid compartment thioredoxin ATrx2,apicoplast gene expression regulator ATrx2
+T0127,PRELSG_1406600,P. relictum,"tyrosine recombinase, putative",integrase family protein,tyrosine recombinase
+T0128,PGAL8A_00288800,P. gallinaceum,"CCR4-NOT transcription complex subunit NOT1, putative",CCR4-NOT complex subunit NOT1,CAF1/CCR4/NOT complex scaffold protein
+T0129,Tb927.7.1770,T. brucei,Mini-chromosome maintenance complex-binding protein,minichromosome maintenance complex binding protein,MCM-binding protein
+T0130,PCHAS_0723200,P. chabaudi,"trafficking protein particle complex subunit 2-like protein, putative",trafficking protein particle complex 2-like,TRAPPII complex subunit TRAPPC2L
+T0131,PF3D7_1146000,P. falciparum,"ribosome assembly protein 4, putative",notchless protein homolog NLE1,ribosome assembly protein RSA4
+T0132,PocGH01_08040600,P. ovale,"apicomplexan kinetochore protein 10, putative",kinetochore-associated protein AKiT10,CENP-C family protein AKiT10
+T0133,PGAL8A_00066900,P. gallinaceum,"CCR4 domain-containing protein 1, putative",male gametocyte development regulator CCR4-1,CCR4 domain-containing deadenylase CCR4-1
+T0134,PGAL8A_00335100,P. gallinaceum,"AP2 domain transcription factor AP2-P, putative",AP2 domain-containing transcription factor AP2-P,no relevant gene info in this paper
+T0135,PBANKA_1324300,P. berghei,inner membrane complex sub-compartment protein 3,inner membrane complex sub-compartment protein ISP3,IMC sub-compartment protein ISP3
+T0136,TGME49_290310,T. gondii,conserved oligomeric Golgi complex subunit 1,COG complex subunit COG1,conserved oligomeric Golgi complex subunit COG1
+T0137,PocGH01_10024800,P. ovale,"AP2 domain transcription factor AP2-O2, putative",no relevant gene info in this paper,ApiAP2 family transcription factor
+T0138,PF3D7_1339400,P. falciparum,"cytochrome c oxidase subunit ApiCOX14, putative",cytochrome c oxidase assembly factor ApiCOX14,cytochrome c oxidase subunit ApiCox14
+T0139,PF3D7_0310700,P. falciparum,"trafficking protein particle complex subunit 4, putative",TRAPPI complex subunit TRS23,trafficking protein particle complex subunit 3
+T0140,PF3D7_1013100,P. falciparum,"U3 small nucleolar RNA-associated protein 13, putative",U3 small nucleolar RNA-associated protein 13 (UTP13),transducin beta-like protein 3 UTP13
+T0141,PBANKA_0109500,P. berghei,"AP2 domain transcription factor AP2-EXP2, putative",ApiAP2 transcription factor,ApiAP2 domain transcription factor AP2-EXP2
+T0142,CNAG_05535,C. neoformans,"Pre-rRNA-processing protein FHL1, putative",transcriptional regulator FHL1,ribosomal RNA processing regulator FHL1
+T0143,PocGH01_11032700,P. ovale,"ISWI chromatin-remodeling complex ATPase, putative",ATP-dependent chromatin remodeler ISWI,chromatin remodeling ATPase ISWI
+T0144,PF3D7_0621000,P. falciparum,RNA polymerase subunit sigma apSIG,apicoplast sigma subunit ApSigma,apicoplast sigma factor ApSigma
+T0145,AN8404,A. nidulans,"Protease inhibitor, putative",aspyridone biosynthetic gene cluster protein,protease inhibitor
+T0146,ACA1_028650,Other Amoebozoa,"Peroxisomal biogenesis factor 19, putative",peroxisomal biogenesis factor 19,peroxin PEX19
+T0147,PRCDC_0101500,P. reichenowi,"ATP-dependent DNA/RNA helicase PSH1, putative",ATP-dependent DNA/RNA helicase PSH1,parasite specific helicase 1
+T0148,PBANKA_1013000,P. berghei,"inner membrane complex suture component, putative",inner membrane complex suture component ISC3,IMC suture component ISC3
+T0149,TGME49_318580,Other Toxoplasma,phosphoglucomutase PGM2,phosphoglucomutase 2,microneme secretion regulator PGM2
+T0150,PBANKA_1120800,P. berghei,"signal recognition particle subunit SRP68, putative",signal recognition particle 68 kDa protein,signal recognition particle 68 kDa protein SRP68
+T0151,PRELSG_1214400,P. relictum,"AP2 domain transcription factor AP2-EXP, putative",AP2 domain-containing transcriptional regulator AP2-exp,transcriptional repressor of clonally variant gene families AP2-exp
+T0152,PmUG01_14078500,P. malariae,"NEDD8-conjugating enzyme UBC12, putative",ubiquitin-60S ribosomal protein L40,NEDD8-conjugating enzyme UBC12
+T0153,PGAL8A_00195700,P. gallinaceum,"bromodomain protein 4, putative",bromodomain-containing protein BDP4,epigenetic complex component BDP4
+T0154,PBANKA_1015500,P. berghei,AP2 domain transcription factor AP2-FG2,female gametocyte development regulator AP2-FG2,ApiAP2 transcription factor AP2-FG2
+T0155,PF3D7_0817000,P. falciparum,"NEDD8-activating enzyme E1 catalytic subunit, putative",NEDD8-activating enzyme E1 regulatory subunit UBA3,ubiquitin-60S ribosomal protein L40
+T0156,PF3D7_1222400,P. falciparum,AP2 domain transcription factor,ApiAP2 transcription factor,ApiAP2 transcription factor PFL1075w
+T0157,PBANKA_1001800,P. berghei,AP2 domain transcription factor AP2-SP2,sporogony regulator AP2-SP2,ApiAP2 transcription factor AP2-SP2
+T0158,MGG_08361,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family protein FZC80
+T0159,Tb927.9.12900,T. brucei,"RNA polymerase-associated protein LEO1, putative","polymerase-associated factor 1 complex subunit Leo1, putative",LEO1 domain-containing protein
+T0160,PRCDC_0513200,P. reichenowi,"ATP-dependent DNA helicase UvrD, putative",ATP-dependent DNA helicase UvrD,DNA replication and recombination protein UDR
+T0161,PocGH01_10040800,P. ovale,"anaphase-promoting complex subunit 3, putative",microgametogenesis regulator APC3,anaphase promoting complex subunit 3
+T0162,PBANKA_1017100,P. berghei,"DNA mismatch repair protein MSH2, putative",mismatch repair protein MSH2-1,MutSα complex subunit MSH2-1
+T0163,PBANKA_1420600,P. berghei,"histone H2B variant, putative",histone H2B.Z,histone H2B variant H2B.Z
+T0164,LmjF.21.0560,L. major,"Qc-SNARE protein, putative",Qc-SNARE protein,Qc SNARE
+T0165,PY17X_0907300,P. yoelii,AP2 domain transcription factor AP2-O,ookinete development regulator AP2-O,ApiAP2 domain transcription factor AP2-O
+T0166,PVP01_0715100,P. vivax,"RNA-binding protein musashi, putative",Musashi homolog HoMu,mRNA-binding protein Musashi
+T0167,MGG_12424,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC21,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0168,LmxM.17.0430,Other Leishmania,"Kinetochore interacting protein 5, putative",kinetochore-associated protein KKIP5,kinetochore protein KKIP5
+T0169,PocGH01_07028800,P. ovale,"NifU-like scaffold protein, putative",apicoplast iron-sulfur cluster assembly protein NFU,NifU-like scaffold protein NFUapi
+T0170,PVP01_0409400,P. malariae,"Golgi to ER traffic protein 2, putative",guided entry of tail-anchored proteins 2 GET2,conserved protein Get2
+T0171,PF3D7_1467100,P. falciparum,DNA-3-methyladenine glycosylase,DNA (cytosine-5) -methyltransferase,DNA-3-methyladenine glycosylase
+T0172,PVP01_1411600,P. vivax,"ras-related protein Rab-5B, putative",Ras-related protein Rab-5B,N-myristoylated small GTPase Rab5b
+T0173,MGG_13350,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC57,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0174,PF3D7_0515900,P. falciparum,"NLI interacting factor-like phosphatase, putative",FCP family protein phosphatase NIF2,NIF-like phosphatase NIF2
+T0175,PGAL8A_00275600,P. gallinaceum,"nuclear formin-like protein MISFIT, putative",male-inherited sporulation factor important for transmission MISFIT,formin-related protein MISFIT
+T0176,PGAL8A_00026700,P. gallinaceum,"DNA mismatch repair protein MSH6, putative",MutSα complex subunit MSH6,DNA mismatch repair protein MSH6
+T0177,PRELSG_1408500,P. relictum,"ras-related protein Rab-5B, putative",Ras-related protein Rab-5B,small GTPase RAB5b
+T0178,PGAL8A_00151100,P. gallinaceum,"cytochrome b-c1 complex subunit 9, putative",QCR9 family protein,cytochrome bc1 complex subunit 9
+T0179,PRELSG_0307800,P. ovale,"armadillo-type repeat protein ATRP, putative",armadillo repeat-containing protein ATRP,armadillo repeat protein
+T0180,PY17X_1124000,P. yoelii,"ATP-dependent RNA helicase SUV3, putative","hypothetical protein, conserved","ATP-dependent RNA helicase SUV3, putative"
+T0181,PCHAS_0510700,P. chabaudi,"cell division cycle protein 20 homolog, putative",anaphase-promoting complex activator CDC20,cell division cycle protein 20 CDC20
+T0182,AN2396,A. nidulans,"oxidoreductase, putative","secondary metabolite biosynthetic enzyme, putative",oxidoreductase
+T0183,PF3D7_1121400,P. falciparum,"WD repeat-containing protein, putative",WD repeat-containing protein,gametocyte/sporozoite/merozoite-specific protein
+T0184,PocGH01_06020200,P. ovale,"ribosomal protein RSM22, putative",mitochondrial ribosome assembly factor RSM22,mitochondrial ribosome assembly protein RSM22
+T0185,PBANKA_1346500,P. berghei,3-hydroxyacyl-CoA dehydratase DEH,3-hydroxyacyl-CoA dehydratase DEH,protein DEH
+T0186,PY17X_1437200,P. yoelii,"phospholipid-transporting ATPase 2, putative",P4-type ATPase ATP2,phospholipid-translocating P-type ATPase ATP2
+T0187,PRELSG_1213700,P. relictum,"DNA-3-methyladenine glycosylase, putative",endonuclease III-like protein 1,methyladenine DNA glycosylase MAG
+T0188,PBANKA_0208400,P. berghei,"apicomplexan amino acid transporter ApiAT9, putative",apicomplexan amino acid transporter ApiAT9,ApiAT9
+T0189,AN8395,A. nidulans,Putative peroxidase,austinol biosynthetic gene cluster protein,peroxidase
+T0190,PocGH01_12012300,P. ovale,"AP2 domain transcription factor AP2-O4, putative",no relevant gene info in this paper,ApiAP2 family transcription factor
+T0191,MGG_06243,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 zinc finger transcription factor FZC76,Zinc finger (C2H2) family protein
+T0192,PF3D7_1350900,P. falciparum,"AP2 domain transcription factor AP2-O4, putative",ApiAP2 transcription factor AP2-O4,ApiAP2 transcription factor
+T0193,PBANKA_1455400,P. berghei,sulfhydryl oxidase,quiescin sulfhydryl oxidase QSOX,thioredoxin-like protein
+T0194,PCHAS_0904200,P. chabaudi,"pseudo-tyrosine kinase-like protein, putative",tyrosine kinase-like pseudokinase pTKL,pseudokinase pTKL
+T0195,PF3D7_0208900,P. falciparum,male gametocyte protein P230p,male gametocyte surface protein P230p,red blood cell attachment protein P230p
+T0196,PY17X_1317600,P. yoelii,"signal recognition particle subunit SRP54, putative",signal recognition particle subunit SRP54,signal recognition particle 54 kDa protein SRP54
+T0197,PBANKA_0822300,P. berghei,NifU-like scaffold protein,apicoplast iron-sulfur cluster assembly protein NFU,NifU-like [Fe-S] cluster transfer protein NFU
+T0198,PVP01_1108500,P. vivax,"CCR4 domain-containing protein 2, putative",CCR4 domain-containing protein,"CCR4 deadenylase, putative"
+T0199,PRCDC_0308800,P. reichenowi,"asparagine synthetase [glutamine-hydrolyzing], putative",asparagine synthetase,asparagine synthetase AS
+T0200,LmjF.32.3760,L. major,"enolase, putative",enolase,enolase ENO
+T0201,PRCDC_0608500,P. reichenowi,"palmitoyltransferase DHHC2, putative",palmitoyltransferase DHHC2,zygote to ookinete development factor DHHC2
+T0202,PocGH01_05024600,P. ovale,"male gamete fusion factor HAP2P, putative",gamete fusion protein HAP2P,membrane fusogen HAP2P
+T0203,MGG_14816,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative","hypothetical protein, conserved",Fungal zygote formation protein FZC84
+T0204,PRELSG_0936800,P. relictum,"AP2 domain transcription factor AP2-G5, putative",ApiAP2 transcription factor,no relevant gene info in this paper
+T0205,PF3D7_1304200,P. falciparum,"CorA-like Mg2+ transporter protein, putative",channel protein MIT2,CorA family magnesium transporter MIT2
+T0206,PocGH01_13042600,P. ovale,"CCR4-NOT transcription complex subunit NOT1, putative",CAF1/CCR4/NOT complex scaffold protein NOT1,CCR4-NOT complex subunit NOT1
+T0207,PocGH01_07014900,P. ovale,"ATP-dependent protease ATPase subunit ClpY, putative",ATP-dependent protease regulatory subunit ClpY,AAA+ family ATPase ClpY
+T0208,PGAL8A_00024900,P. gallinaceum,"myosin B, putative",myosin B,class XIV myosin MyoB
+T0209,PRELSG_0942000,P. relictum,"transcription initiation factor IIF subunit beta, putative",transcription initiation factor IIF subunit beta,TFIIF β-subunit
+T0210,LmxM.09.1260,Other Leishmania,Bromodomain factor 5,bromodomain-containing transcription factor BDF5,bromodomain-containing transcription regulator BDF5
+T0211,TGME49_235130,Other Toxoplasma,rhoptry apical surface protein RASP1,rhoptry-associated sorting protein 1,rhoptry apical surface protein RASP1
+T0212,MGG_13629,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC59,Cysteine-rich zinc finger transcription factor
+T0213,TGME49_315160,Other Toxoplasma,rhoptry apical surface protein RASP2,rhoptry secretion regulator RASP2,rhoptry-associated sorting protein RASP2
+T0214,AN2553,A. nidulans,Putative Zn(II)2Cys6 transcription factor,Zn(II)2Cys6 transcription factor,no relevant gene info in this paper
+T0215,AN9177,Other Fungi,Putative NADH:flavin oxidoreductase,FAD-dependent monooxygenase hxnT,flavin oxidoreductase HxnT
+T0216,AN0599,A. nidulans,"oxidoreductase, putative",oxidoreductase,"siderophore biosynthesis associated protein, putative"
+T0217,PGAL8A_00164100,P. gallinaceum,"U3 small nucleolar RNA-associated protein 21, putative",WD repeat-containing protein UTP21,U3 small nucleolar RNA-associated protein
+T0218,PCHAS_1016300,P. chabaudi,"AP2 domain transcription factor AP2-O3, putative",ookinete development regulator AP2-O3,ApiAP2 transcription factor AP2-O3
+T0219,PBANKA_0408700,P. berghei,"trafficking protein particle complex subunit 4, putative",TRAPPI complex subunit TRS23,trafficking protein particle complex subunit 23
+T0220,TGME49_319340,T. gondii,dense granule protein GRA52,cyst matrix and wall protein CST5/GRA49,cyst wall protein CST5
+T0221,PCHAS_0103600,P. chabaudi,"SPE2-interacting protein, putative",SPE2-binding protein SIP2,schizogony-specific protein 2
+T0222,PGAL8A_00046800,P. gallinaceum,"DNA mismatch repair protein MSH2, putative",DNA mismatch repair protein MSH2-2,MutS family protein MSH2-2
+T0223,MGG_02879,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC8
+T0224,PVP01_0518600,P. vivax,"trafficking protein particle complex subunit 2-like protein, putative",TRAPPII complex subunit TRAPPC2L,trafficking protein complex-associated protein 2L
+T0225,PBANKA_1101800,P. berghei,"vacuolar protein sorting-associated protein 11, putative",vacuolar protein sorting-associated protein 11,VPS11 protein
+T0226,PBANKA_1463600,P. berghei,"transcription initiation factor IIA subunit 2, putative",TFIIA small subunit,transcription factor II-A small subunit
+T0227,PGAL8A_00152200,P. gallinaceum,"ATP-dependent RNA helicase SUV3, putative",RNA helicase SUV3,ATP-dependent RNA helicase SUV3
+T0228,Tb927.11.10520,T. brucei,kinetoplastid kinetochore protein 2,kinetoplastid kinetochore protein KKT2,kinetochore protein KKT2
+T0229,PF3D7_0103600,P. falciparum,ATP-dependent DNA/RNA helicase PSH1,parasite specific helicase 1,DEAD-box helicase PSH1
+T0230,PF3D7_0505100,P. falciparum,"trafficking protein particle complex subunit 8, putative",TRAPPIII complex subunit TRS85,trafficking protein particle complex subunit 85
+T0231,PF3D7_0805600,P. falciparum,phosphatidic acid phosphatase 2,phosphatidic acid phosphatase PAP2,acid phosphatase PAP2
+T0232,PRELSG_1015100,P. relictum,"AP2 domain transcription factor AP2-O2, putative",ApiAP2 transcription factor,ApiAP2 transcription factor AP2-O3
+T0233,MGG_17012,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC86,Fungal specific zinc finger C2C2 domain-containing protein
+T0234,AN10430,A. nidulans,"Polyketide synthase, putative",polyketide synthase,"secondary metabolite biosynthesis backbone enzyme, putative"
+T0235,PCHAS_1313600,P. chabaudi,"nucleoporin NUP313, putative",FG-nucleoporin NUP313,nucleoporin NUP313
+T0236,PCHAS_1317100,P. chabaudi,"signal recognition particle subunit SRP54, putative",signal recognition particle 54 kDa protein,signal recognition particle 54 kDa protein SRP54
+T0237,NCU02978,N. crassa,cytoskeleton assembly control protein SLA1p,hyphal branching regulator SLA1,actin cytoskeleton assembly protein SLA1
+T0238,LmjF.15.1200,L. major,"STE group serine/threonine-protein kinase, putative",STE kinase,STE11-like serine/threonine protein kinase
+T0239,TGME49_268690,T. gondii,OTU domain-containing protein OTU10,OTU family deubiquitinase TgOTU10,apicoplast OTU domain-containing protein TgOTU10
+T0240,PCHAS_1146800,P. chabaudi,"apicomplexan amino acid transporter ApiAT8, putative",ApiAT family protein ApiAT8,parasite plasma membrane protein ApiAT8
+T0241,PF3D7_1125100,P. falciparum,"ATP synthase F0 subunit b-like protein, putative",divergent b subunit of the mitochondrial ATP synthase,ATP synthase stator b subunit ICAP2
+T0242,TGME49_264050,T. gondii,fused toes protein homolog FTS,FTS/HOOK/FHIP complex component FTS,Fused Toes ortholog FTS
+T0243,Tb927.4.4120,T. brucei,"Cleavage stimulating factor 64, putative","hypothetical protein, conserved","cleavage stimulation factor 64 kDa subunit, putative"
+T0244,PocGH01_09053900,P. ovale,"peroxisome assembly protein 22, putative",peroxisomal membrane anchor protein PEX22,"peroxin PEX22, putative"
+T0245,PRCDC_1307800,P. reichenowi,"tyrosine recombinase, putative",tyrosine recombinase,integrase
+T0246,PGAL8A_00138400,P. gallinaceum,"palmitoyltransferase DHHC2, putative",protein required for ookinete development,palmitoyltransferase DHHC2
+T0247,PGAL8A_00196400,P. gallinaceum,"trailer hitch homolog, putative",CAR-I/Trailer Hitch Homolog CITH,maternal mRNA stabilization factor CITH
+T0248,PBANKA_1232200,P. berghei,FACT complex subunit SPT16,chromatin remodeling factor FACT-L,facilitates chromatin transcription complex subunit SPT16 FACT-L
+T0249,PY17X_1332700,P. yoelii,"serine/threonine protein phosphatase UIS2, putative",eukaryotic translation initiation factor 2-alpha phosphatase UIS2,eIF2α-P phosphatase UIS2
+T0250,Afu4g14510,Other Fungi,Methyltransferase tpcH,FAD-dependent monooxygenase,methyltransferase TpcH
+T0251,PocGH01_11045700,P. ovale,"AP2 domain transcription factor AP2-EXP2, putative",no relevant gene info in this paper,ApiAP2 transcription factor AP2-EXP2
+T0252,PF3D7_1448000,P. falciparum,"U3 small nucleolar RNA-associated protein 12, putative",U3 snoRNA-associated small subunit rRNA processing protein UTP12,U3 small nucleolar RNA-associated protein UTP12
+T0253,PBANKA_0713800,P. berghei,"NEDD8-activating enzyme E1 catalytic subunit, putative",ubiquitin-60S ribosomal protein L40,NEDD8-activating enzyme UBA3
+T0254,PF3D7_1307900,P. falciparum,"tripartite motif protein, putative",CCCH zinc finger protein,"tripartite motif protein, putative"
+T0255,PBANKA_1458900,P. berghei,"epsin-like protein, putative",epsin-like protein,ENTH domain-containing protein EpsL
+T0256,LmxM.27.1630,Other Leishmania,"inner dynein arm I1 intermediate chain, axonemal",intermediate chain dynein component IC140,inner dynein arm intermediate chain IC140
+T0257,PF3D7_1139300,P. falciparum,AP2 domain transcription factor AP2-G5,transcriptional regulator AP2-G5,gametocytogenesis regulator AP2-G5
+T0258,TGME49_311240,T. gondii,DnaJ family chaperone J1,DNAJ family protein TgJ1,heat shock protein Hsp40 homolog TgJ1
+T0259,PKNH_1268300,P. knowlesi,"trafficking protein particle complex subunit 2, putative",transport protein R-SNARE TRS20,TRAPPI complex subunit TRS20
+T0260,PF3D7_0609800,P. falciparum,"palmitoyltransferase DHHC2, putative",palmitoyl-S-acyltransferase DHHC2,palmitoyltransferase DHHC2
+T0261,PocGH01_10012500,P. ovale,"thioredoxin-like protein, putative",thioredoxin-like protein ATrx2,thioredoxin ATrx2
+T0262,AN2625,A. nidulans,Putative transmembrane transporter,penicillin biosynthetic gene cluster protein,transmembrane transporter
+T0263,PCHAS_1118700,P. chabaudi,"secreted ookinete protein 25, putative",ookinete surface protein PSOP25,6-cysteine protein PSOP25
+T0264,PKNH_1354200,P. knowlesi,"serine/threonine protein phosphatase CPPED1, putative",CSTP1 domain-containing protein,serine/threonine protein phosphatase 1
+T0265,PF3D7_1016600,P. falciparum,"Plasmodium exported protein (PHISTc), unknown function","Plasmodium exported protein (PHISTc) , unknown function",PHISTc protein
+T0266,PF3D7_1251500,P. falciparum,"ATP-dependent RNA helicase DRS1, putative",ATP-dependent RNA helicase DDX27,ribosome biogenesis RNA helicase DDX27
+T0267,PocGH01_12062400,P. ovale,"syntaxin-6, putative",trans-Golgi network protein STX6,syntaxin-6
+T0268,PKNH_0719400,P. knowlesi,"NifU-like scaffold protein, putative",NifU-like iron-sulfur cluster scaffold protein NFUapi,iron-sulfur cluster assembly protein NFU
+T0269,Afu4g14580,Other Fungi,O-methyltransferase tpcA,FAD-dependent monooxygenase tpcA,methyltransferase TpcA
+T0270,PCHAS_0211500,P. chabaudi,"signal recognition particle subunit SRP9, putative",signal recognition particle subunit SRP9,signal recognition particle 9 kDa protein
+T0271,AN3911,A. nidulans,Putative Zn(II)2Cys6 transcription factor,Zn(II)2Cys6 transcription factor SndA,"polyketide synthase or nonribosomal peptide synthetase, putative"
+T0272,MGG_00021,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC62,Fungal specific zinc finger C2H2 domain-containing protein
+T0273,PGAL8A_00039400,P. gallinaceum,"AP2 domain transcription factor, putative",AP2-Q transcription factor,ApiAP2 transcription factor AP2-Q
+T0274,PY17X_1231400,P. yoelii,"periodic tryptophan protein 2, putative",U3 small nucleolar RNA-associated protein 1,periodic tryptophan protein 2 homolog UTP1
+T0275,Tb927.10.12390,T. brucei,cAMP response protein 6,cAMP response protein 6,EF-hand domain-containing protein CARP6
+T0276,TGME49_214180,Other Toxoplasma,epsin-like protein EPSL,Epsin-like protein EpsL,ENTH domain-containing protein EpsL
+T0277,PY17X_1140900,P. yoelii,"CCR4 domain-containing protein 2, putative","CCR4 family protein, putative",carbon catabolite repressor 4 homolog 2
+T0278,NCU08280,N. crassa,"squalene monooxygenase, putative",ergosterol biosynthesis protein ERG-1,squalene epoxidase ERG-1
+T0279,CNJ02920,C. neoformans,iron-responsive gata-type transcription factor,iron regulator CIR1,iron homeostasis transcriptional regulator
+T0280,PCHAS_0916400,P. chabaudi,"CorA-like Mg2+ transporter protein, putative",metal ion transporter MIT1,channel protein MIT1
+T0281,PF3D7_0522200,P. falciparum,"transcription initiation factor TFIID subunit 10, putative",TATA-box binding protein associated factor TAF10,transcription initiation factor TAF10
+T0282,PBANKA_0938300,P. berghei,heat shock protein HspJ62,heat shock protein J62,Type II HSP40 chaperone protein HspJ62
+T0283,PVP01_1406500,P. malariae,"site-2 protease S2P, putative",M50 family metalloprotease S2P,site-2 protease
+T0284,PRELSG_1233000,P. malariae,"U3 small nucleolar RNA-associated protein 12, putative",U3 small nucleolar RNA-associated protein,U3 snoRNA-associated small subunit rRNA processing protein UTP12
+T0285,PBANKA_1119200,P. berghei,PIMMS43 protein,ookinete surface protein PIMMS43,PIMMS43 protein
+T0286,CNI01980,C. neoformans,Putative zinc finger transcription factor,Zinc finger DNA-binding protein,zinc finger DNA-binding regulator ZAP103
+T0287,CNAG_03138,C. neoformans,"Cullin-3, putative",cullin subunit of SCF-like ubiquitin ligase CUL3,cullin-3
+T0288,PF3D7_1120300,P. falciparum,"CorA-like Mg2+ transporter protein, putative",metal ion transporter MIT1,sporozoite salivary gland colonization protein MIT1
+T0289,PF3D7_0707600,P. falciparum,"mediator of RNA polymerase II transcription subunit 10, putative",Mediator complex Middle module scaffold protein MED10,Mediator complex subunit MED10
+T0290,PF3D7_1243900,P. falciparum,double C2-like domain-containing protein,doublecortin domain-containing protein 2.1,microneme secretion protein DOC2.1
+T0291,PCHAS_0110500,P. chabaudi,"basal complex transmembrane protein 1, putative",basal complex transmembrane protein BTP1,basal complex protein BTP1
+T0292,PRCDC_1105200,P. reichenowi,"DNA replication ATP-dependent helicase/nuclease DNA2, putative",DNA replication and repair protein DNA2,R3H domain-containing protein DNA2
+T0293,PY17X_1451200,P. yoelii,"bromodomain protein 5, putative",TBP-associated factor TAF1,bromodomain-containing protein BDP5
+T0294,TGME49_248880,T. gondii,ras-related protein RAB7,late endosome-associated protein Rab7,late endosome-associated GTPase RAB7
+T0295,PRELSG_1344400,P. relictum,"pentatricopeptide repeat-containing protein 1, putative",apicoplast RNA-binding protein PPR1,pentatricopeptide repeat protein PPR1
+T0296,PRELSG_1016000,P. relictum,"NLI interacting factor-like phosphatase, putative",FCP-like phosphatase NIF2,NIF-like phosphatase NIF2
+T0297,TGGT1_292020,T. gondii,cysteine repeat modular protein CRMPB,cysteine repeat modular protein B,rhoptry secretion regulator CRMPB
+T0298,PRELSG_1009600,P. relictum,"transcription initiation factor TFIID subunit 10, putative",transcription associated factor TAF10,transcription initiation factor TAF10
+T0299,AN7896,A. nidulans,Putative Zn(II)2Cys6 transcription factor,derivative of benzaldehyde biosynthetic gene cluster backbone enzyme DbaA,Zn(II)2Cys6 transcription factor dbaA
+T0300,PRELSG_1435300,P. relictum,"phospholipid-transporting ATPase 2, putative",aminophospholipid transporter ATP2,P4-type ATPase ATP2
+T0301,PF3D7_1022600,P. falciparum,kelch protein K10,kelch protein Kelch10,"artemisinin resistance modulator, putative"
+T0302,Tb927.11.15140,T. brucei,Cytoskeleton-associated protein 62 kDa,hook complex protein CAP62,hook complex-associated protein CAP62
+T0303,PCHAS_1003000,P. chabaudi,"6-cysteine protein P36, putative",parasitophorous vacuole membrane formation protein P36,micronemal protein P36
+T0304,PGAL8A_00085500,P. gallinaceum,"trafficking protein particle complex subunit 2-like protein, putative",trafficking protein particle complex subunit TRAPPC2L,TRAPPII complex subunit TRAPPC2L
+T0305,PRELSG_0205300,P. ovale,"TatD-like deoxyribonuclease, putative",TatD-like DNase,deoxyribonuclease TatD
+T0306,PBANKA_1223500,P. berghei,"parasite specific helicase 3, putative",parasite specific helicase PSH3,parasite specific helicase 3
+T0307,PY17X_0308100,P. ovale,"rhoptry apical surface protein RASP2, putative",rhoptry apical surface protein RASP2,rhoptry-associated secretory protein 2
+T0308,PKNH_0318000,P. knowlesi,"U3 small nucleolar RNA-associated protein 7, putative",WD repeat-containing protein 46,U3 small nucleolar RNA-associated protein 7
+T0309,PCHAS_0905900,P. chabaudi,"endoplasmic reticulum-resident calcium binding protein, putative",CREC family protein ERC,endoplasmic reticulum chaperone BiP
+T0310,PBANKA_1442300,P. berghei,"kinetochore protein SPC24, putative",NDC80 complex subunit SPC24,kinetochore protein SPC24
+T0311,PF3D7_0624600,P. falciparum,ISWI chromatin-remodeling complex ATPase,chromatin remodeling ATPase ISWI,ATP-dependent chromatin remodeler ISWI
+T0312,PBANKA_1204800,P. berghei,phosducin-like protein 3,thioredoxin domain-containing protein 9,thioredoxin-like protein PhLP3
+T0313,AN0015,A. nidulans,Predicted transmembrane transporter,secondary metabolite biosynthetic gene cluster protein,transmembrane transporter
+T0314,PRELSG_1443200,P. relictum,"kinetochore protein SPC24, putative",NDC80 kinetochore complex component SPC24,kinetochore protein SPC24
+T0315,Tb927.5.3020,T. brucei,"pre-mRNA-splicing factor SLU7, putative",step 2 splicing factor SLU7,step 2 factor SLU7
+T0316,MGG_03463,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Fungal-specific Zn2Cys6 transcription factor FZC10
+T0317,PKNH_0912900,P. knowlesi,knowpain-3,knowpain-3,papain-like cysteine protease 3
+T0318,PocGH01_11052500,P. ovale,"SPE2-interacting protein, putative",SPE2 motif-binding protein SIP2,subtelomere binding protein SIP2
+T0319,PmUG01_09037800,P. malariae,"Fe-S cluster assembly factor HCF101, putative",mitochondrial FeS cluster assembly protein mHCF101,Hsp70-like protein
+T0320,PF3D7_1225200,P. falciparum,"DNA-binding protein, putative",chromatin regulator,chromatin-binding protein
+T0321,PKNH_1028500,P. knowlesi,"trafficking protein particle complex subunit 8, putative",trafficking protein particle complex 8,TRAPPIII complex component Trs85
+T0322,PCHAS_1210100,P. chabaudi,"inner membrane complex sub-compartment protein 1, putative",IMC sub-compartment protein ISP1,inner membrane complex sub-compartment protein ISP1
+T0323,PCHAS_0317200,P. chabaudi,"ATP-dependent RNA helicase DDX47, putative",ATP-dependent RNA helicase DDX47,DExD/H-box helicase family protein
+T0324,PF3D7_0913500,P. falciparum,apicoplast-minus IPP-rescued 4,apicoplast-minus IPP-rescued 4 (AMR4),apicoplast biogenesis protein AMR4
+T0325,PKNH_0116600,P. knowlesi,"periodic tryptophan protein 2, putative",U3 small nucleolar RNA-associated protein 1,periodic tryptophan protein 2 homolog PWP2
+T0326,ACA1_068800,Other Amoebozoa,"Peroxisomal biogenesis factor 6, putative",AAA-type ATPase PEX6,peroxisomal biogenesis protein PEX6
+T0327,PF3D7_0802300,P. falciparum,"periodic tryptophan protein 2, putative",periodic tryptophan protein 2 homolog PWP2,WD repeat-containing protein WDR1
+T0328,PF3D7_0811000,P. falciparum,cullin-1,cullin-1,SCF ubiquitin ligase complex subunit cullin-1
+T0329,PCHAS_1121300,P. chabaudi,"AP2 domain transcription factor AP2-SP3, putative",sporozoite maturation regulator AP2-SP3,sporozoite maturation factor AP2-SP3
+T0330,Afu4g14540,Other Fungi,Trypacidin cluster transcription factor,Trypacidin cluster transcription factor E,trypacidin biosynthesis transcription factor TpcE
+T0331,PCHAS_1337600,P. chabaudi,"mediator of RNA polymerase II transcription subunit 22, putative",Mediator complex Head module component Med22,Mediator complex subunit MED22
+T0332,ACA1_297780,Other Amoebozoa,"Peroxisomal biogenesis factor 11b, putative",peroxisome division factor PEX11b,peroxisome proliferation protein PEX11b
+T0333,PY17X_1304900,P. malariae,"trailer hitch homolog, putative",mRNA stability regulator CITH,CAR-I/Trailer Hitch homolog CITH
+T0334,Tb927.8.7110,T. brucei,"Serine/threonine-protein kinase NEK12.1, putative",NIMA-related protein kinase NEK12.1,NIMA-related kinase NEK12.1
+T0335,PCHAS_1017900,P. chabaudi,"DNA mismatch repair protein MSH2, putative",MutS family protein MSH2-1,mismatch repair protein MSH2-1
+T0336,Tb927.11.14220,T. brucei,Regulator of ESAG9-1,regulator of ESAG9-1 (REG9.1),RNA-binding protein REG9.1
+T0337,PY17X_1235000,P. yoelii,AP2 domain transcription factor AP2-O2,oocyst development regulator AP2-O2,ApiAP2 transcription factor AP2-O2
+T0338,PCHAS_1428300,P. chabaudi,"cullin-1, putative",cullin-1 CUL1,SCF ubiquitin ligase complex subunit CUL1
+T0339,PRELSG_1146000,P. relictum,"liver merozoite formation protein, putative",apicoplast protein important for liver merozoite formation PALM,apicoplast-localized protein involved in liver-stage merozoite formation PALM
+T0340,PF3D7_1230600,P. falciparum,"RNA cytosine C(5)-methyltransferase, putative",RNA cytosine-5 methyltransferase NSUN4,sun-family protein NSUN4
+T0341,CNK01880,C. neoformans,C2H2 type zinc finger transcription factor,zinc finger transcription factor ZNF3,Zinc finger protein ZNF3
+T0342,PF3D7_1315200,P. falciparum,"heptatricopeptide repeat-containing protein, putative",HPR family protein,heptatricopeptide repeat protein HPR
+T0343,PKNH_1140400,P. knowlesi,"palmitoyltransferase DHHC2, putative",palmitoyltransferase DHHC2,protein essential for zygote to ookinete transformation
+T0344,PVP01_1259000,P. vivax,"U3 small nucleolar RNA-associated protein 12, putative",U3 snoRNA-associated small subunit rRNA processing protein UTP12,U3 small nuclear ribonucleoprotein-associated protein
+T0345,PF3D7_1241100,P. falciparum,"polyadenylation factor subunit 2, putative",polyadenylation factor subunit 2,pre-mRNA-splicing factor CWC2
+T0346,PCHAS_0418800,P. chabaudi,"nucleoporin NUP138, putative",nucleoporin NUP138,FG-nucleoporin NUP138
+T0347,PF3D7_1001300,P. falciparum,"Plasmodium exported protein (PHISTa), unknown function","Plasmodium exported protein (PHISTa) , unknown function",PHISTa protein
+T0348,PF3D7_0621900,P. falciparum,"signal recognition particle subunit SRP68, putative",signal recognition particle 68 kDa protein SRP68,signal recognition particle subunit 68
+T0349,ACA1_293850,Other Amoebozoa,"Peroxisomal biogenesis factor 22, putative",Pex4 membrane anchor protein PEX22,peroxisomal biogenesis protein PEX22
+T0350,PF3D7_MIT00900,P. falciparum,large subunit ribosomal RNA fragment G,large subunit ribosomal RNA LSUG,large subunit ribosomal RNA fragment LSUG
+T0351,PGAL8A_00069000,P. gallinaceum,"ATP-dependent RNA helicase DDX1, putative",ATP-dependent RNA helicase DDX1,DEAD box helicase family protein
+T0352,PGAL8A_00335900,P. gallinaceum,"endoplasmic reticulum-resident calcium binding protein, putative",endoplasmic reticulum chaperone,CREC family protein ERC
+T0353,Tb927.10.14750,T. brucei,Fibrillarin 2,fibrillarin2,Cajal body protein fibrillarin2
+T0354,PF3D7_1205200,P. falciparum,"HAD domain ookinete protein, putative",haloacid dehalogenase domain ookinete protein HADO,haloacid dehalogenase domain-containing protein HADO
+T0355,MGG_01887,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC30,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0356,PF3D7_0516800,P. falciparum,"AP2 domain transcription factor AP2-O2, putative",ApiAP2 transcription factor AP2-O2,ApiAP2 transcription factor
+T0357,Tb927.9.8740,T. brucei,Double RNA binding domain protein 3,mRNA stability regulator DRBD3,RNA-binding protein DRBD3
+T0358,PF3D7_1303400,P. falciparum,"LisH domain-containing protein, putative",Lissencephaly type-1-like protein,LisH domain-containing protein
+T0359,PF3D7_1438600,P. falciparum,Golgi to ER traffic protein 4,guided entry of tail-anchored proteins 4 GET4,protein transport protein GET4
+T0360,PF3D7_1138500,P. falciparum,protein phosphatase PPM2,gametocyte development regulator PPM2,PP2C family protein phosphatase PPM2
+T0361,AN0029,A. nidulans,Putative transmembrane transporter,"hypothetical protein, conserved",transmembrane transporter
+T0362,Afu4g14480,Other Fungi,emodin anthrone oxidase,Anthrone oxidase,anthrone oxidase TpcL
+T0363,Tb927.2.5280,T. brucei,Enriched in surface-labeled proteome protein 1,flagellar pocket membrane protein ESP1,flagellar pocket protein ESP1
+T0364,PmUG01_11043600,P. malariae,"secreted ookinete protein 25, putative",ookinete surface protein PSOP25,ookinete maturation factor PSOP25
+T0365,PBANKA_0305300,P. berghei,"KRR1 small subunit processome component, putative",ribosome biogenesis factor KRR1,small subunit processome component KRR1
+T0366,PBANKA_1134000,P. berghei,"U3 small nucleolar RNA-associated protein 21, putative",U3 snoRNA-associated small subunit rRNA processing protein UTP21,U3 small nucleolar RNA-associated protein 21
+T0367,PF3D7_1024800,P. falciparum,exported protein 3,exported protein-interacting complex component EXP3,exported protein EXP3
+T0368,PCHAS_1139600,P. chabaudi,"nucleoporin NUP205, putative",nucleoporin NUP205,FG-nucleoporin NUP205
+T0369,PKNH_1225800,Other Plasmodium,"AP2 domain transcription factor AP2-HC, putative",heterochromatin-associated protein AP2-HC,AP2 domain transcription factor AP2-HC
+T0370,PY17X_1321000,P. yoelii,"NAD(P) transhydrogenase, putative",proton-translocating nicotinamide nucleotide transhydrogenase NTH,nicotinamide nucleotide transhydrogenase NTH
+T0371,PRCDC_1362400,P. reichenowi,"CCR4 domain-containing protein 2, putative",CCR4-EEP domain-containing protein CCR4-2,carbon catabolite repressor 4 homolog 2
+T0372,CNAG_03894,C. neoformans,Putative Zn2-Cys6 zinc-finger transcription factor,Putative zinc finger transcription factor,binuclear cluster DNA-binding regulator PDR802
+T0373,MGG_11764,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC55,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0374,ACA1_276870,Other Amoebozoa,"Peroxisomal biogenesis factor 4, putative",peroxisomal ubiquitin-conjugating enzyme PEX4,ubiquitin-conjugating enzyme PEX4
+T0375,PF3D7_1141900,P. falciparum,"inner membrane complex protein 1b, putative",inner membrane complex protein IMC1b,ookinete pellicle protein IMC1b
+T0376,PRCDC_1304600,P. reichenowi,"site-2 protease S2P, putative",site-2 protease S2P,sheddase 2P
+T0377,PBANKA_1300900,P. berghei,"cytochrome c oxidase assembly protein COX11, putative",cytochrome c oxidase subunit 11,copper metallochaperone COX11
+T0378,CNAG_02161,C. neoformans,Inositol heptakisphosphate kinase,IP7 kinase ASP1,inositol hexakisphosphate kinase ASP1
+T0379,PF3D7_0623700,P. falciparum,"ATP-dependent RNA helicase SUV3, putative",mitochondrial degradosome helicase SUV3,RNA helicase SUV3
+T0380,PKNH_1472300,P. knowlesi,reticulocyte binding protein,reticulocyte binding protein homologue alpha,reticulocyte binding-like protein NBPXa
+T0381,PGAL8A_00334000,P. gallinaceum,"DNA replication ATP-dependent helicase/nuclease DNA2, putative",DNA replication helicase/nuclease DNA2,exonuclease DNA2
+T0382,PBANKA_1233000,P. berghei,"SWIB/MDM2 domain-containing protein, putative",E3 ubiquitin-protein ligase MDM2,SWIB/MDM2 domain-containing protein
+T0383,PF3D7_0320900,P. falciparum,histone H2A.Z,histone H2A variant H2A.Z,histone H2A.Z
+T0384,PY17X_0315600,P. yoelii,"ATP-dependent RNA helicase DDX47, putative",ATP-dependent RNA helicase DDX47,no relevant gene info in this paper
+T0385,PVP01_1326200,P. vivax,"actin-related protein ARP4, putative",actin-related protein 4,H2A.Z histone variant deposition factor ARP4
+T0386,TGME49_318180,T. gondii,"peroxisomal membrane protein PEX16, putative",peroxisomal membrane protein Pex16,peroxisome biogenesis factor PEX16
+T0387,Tb927.4.5360,T. brucei,Cilia- and flagella-associated protein 44,component of motile flagella 7,cilia and flagella associated protein CFAP44
+T0388,PCHAS_0704300,P. chabaudi,"ribosome assembly protein 4, putative",ribosome assembly protein 4,notchless protein homolog 1
+T0389,PCHAS_1409200,P. chabaudi,"tyrosine recombinase, putative",integrase,tyrosine recombinase family integrase
+T0390,AN1453,A. nidulans,"Transcriptional regulatory protein DepA, putative",RpdA-interacting protein DepA,histone deacetylase complex component DepA
+T0391,TGME49_289790,T. gondii,spindle and kinetochore-associated protein SKA3,SKA complex component SKA3,spindle and kinetochore-associated protein SKA3
+T0392,AN11197,Other Fungi,Cys2/His2 zinc finger regulator HxnR,Nitrogen source-inducible transcription factor hxnR,nicotinate utilization regulator HxnR
+T0393,PY17X_0804600,P. yoelii,"RNA cytosine C(5)-methyltransferase, putative",NSUN family protein NSUN1,RNA (cytosine-5)-methyltransferase NSUN1
+T0394,PmUG01_05033000,P. malariae,"14-3-3 protein, putative",14-3-3 protein I,histone mark reader protein 14-3-3I
+T0395,PBANKA_1415700,P. berghei,"AP2 domain transcription factor AP2-G3, putative",AP2 domain transcription factor AP2-G3,gametocytogenesis regulator PyAP2-G3
+T0396,PBANKA_1329500,P. berghei,protein phosphatase containing kelch-like domains,protein phosphatase K-L,kelch domain-containing phosphatase PPKL
+T0397,Tb927.11.8920,T. brucei,"Centrosomal protein of 120 kDa, putative",centrosomal protein CEP120B,basal body protein CEP120B
+T0398,PF3D7_1474900,P. falciparum,"trailer hitch homolog, putative",CAR-I/Trailer Hitch homolog CITH,translational repressor CITH
+T0399,Tb927.3.3200,T. brucei,microtubule inner protein MC15,motility-associated protein MC15,kinetoplastid-specific flagellar protein MC15
+T0400,PCHAS_1228800,P. chabaudi,"AP2 domain transcription factor AP2-LT, putative",AP2 domain transcription factor AP2-SP2,AP2-domain transcription factor
+T0401,Tb927.5.800,T. brucei,Lapatinib-binding protein kinase 2,protein kinase TbLBPK2,casein kinase 1 delta-like protein kinase TbLBPK2
+T0402,ACA1_053960,Other Amoebozoa,"Peroxisomal biogenesis factor 11a, putative",peroxisomal membrane protein PEX11a,peroxisome division protein PEX11a
+T0403,PRELSG_0407600,P. relictum,"nucleoporin NUP390, putative",transmembrane domain-containing nucleoporin NUP390,nucleoporin NUP390
+T0404,PCHAS_1456600,P. chabaudi,"vacuolar protein sorting-associated protein 16, putative",VPS16 core subunit of HOPS and CORVET complexes,vacuolar protein sorting-associated protein 16
+T0405,PGAL8A_00506800,P. gallinaceum,"ras-related protein Rab-5B, putative",Ras-related protein Rab5B,small GTPase Rab5B
+T0406,PmUG01_10027900,P. malariae,"AP2 domain transcription factor AP2-O2, putative",macrogametocyte-associated ApiAP2 transcription factor,ApiAP2 domain-containing protein
+T0407,PCHAS_0805100,P. chabaudi,"mediator of RNA polymerase II transcription subunit 10, putative",Mediator complex Middle module scaffold protein Med10,Mediator complex subunit MED10
+T0408,PBANKA_0205600,P. berghei,double-strand break repair protein MRE11,transcriptional regulator MRE11,DNA repair protein MRE11
+T0409,PRCDC_0214500,P. reichenowi,"Golgi to ER traffic protein 2, putative",guided entry of tail-anchored proteins 2 GET2,protein GET2
+T0410,LmxM.13.0430,Other Leishmania,Flagellar radial spoke protein 4/6,radial spoke protein RSP4/6,axonemal protein RSP4/6
+T0411,PF3D7_1309200,P. falciparum,"protein phosphatase PPM6, putative",protein phosphatase M family protein PPM6,PP2C family protein phosphatase PPM6
+T0412,MGG_07800,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC15,Cysteine-rich zinc finger transcription factor
+T0413,PmUG01_12078400,P. malariae,"Golgi to ER traffic protein 4, putative",guided entry of tail-anchored proteins 4 GET4,protein transport protein GET4
+T0414,PGAL8A_00459300,P. gallinaceum,"periodic tryptophan protein 1, putative",periodic tryptophan protein 1 homolog PWP1,pre-rRNA-processing protein PWP1
+T0415,PY17X_1220800,P. yoelii,"histone H2A.Z, putative",histone H2A variant H2A.Z,histone H2A.Z
+T0416,Tb927.8.7540,T. brucei,Flagella connector protein 3,flagella connector protein FCP3,old flagellum zone protein FCP3
+T0417,PY17X_0210200,P. yoelii,ubiquitin carboxyl-terminal hydrolase 1,ubiquitin carboxyl-terminal hydrolase UBP1,de-ubiquitinase UBP1
+T0418,PY17X_0704000,P. yoelii,"ATP-dependent RNA helicase DBP10, putative",ATP-dependent RNA helicase DBP10,no relevant gene info in this paper
+T0419,PGAL8A_00104000,P. gallinaceum,"double-strand break repair protein MRE11, putative",double-strand break repair protein MRE11,DNA double-strand break repair nuclease MRE11
+T0420,PBANKA_1236900,P. berghei,"transcription initiation factor TFIID subunit 10, putative",TFIID TAF10 subunit,transcription initiation factor TFIID subunit 10
+T0421,PCHAS_0729600,P. chabaudi,"trafficking protein particle complex subunit 3, putative",TRAPPI complex subunit BET3,TRAPPI complex component BET3
+T0422,PF3D7_1012700,P. falciparum,"NLI interacting factor-like phosphatase, putative",RNA polymerase II C-terminal domain phosphatase NIF4,NIF-like phosphatase NIF4
+T0423,PY17X_1405800,P. yoelii,"site-2 protease S2P, putative",site-2 protease,sheddase 2P
+T0424,PCHAS_1212000,P. chabaudi,"autophagy-related protein 18, putative",autophagy-related protein ATG18,phosphatidylinositol 3-phosphate binding protein ATG18
+T0425,PRCDC_1466300,P. reichenowi,"DNA-3-methyladenine glycosylase, putative",3-methyladenine DNA glycosylase MAG,DNA (cytosine-5) -methyltransferase
+T0426,PGAL8A_00116700,P. gallinaceum,"inner membrane complex protein 1i, putative",subpellicular network protein IMC1i,inner membrane complex protein IMC1i
+T0427,CNAG_01551,C. neoformans,GATA family transcription factor,GATA-type transcription factor,GATA family DNA-binding transcriptional regulator GAT201
+T0428,AN11197,A. nidulans,Cys2/His2 zinc finger regulator HxnR,nicotinate utilization transcription factor HxnR,nicotinate utilization regulator HxnR
+T0429,AN11065,A. nidulans,"Oxidosqualene-lanosterol cyclase, putative",oxidosqualene-lanosterol cyclase,"secondary metabolite biosynthetic enzyme, putative"
+T0430,PY17X_0943900,P. yoelii,"centrin-4, putative",centrin 4,alveolate-specific centrin CEN-4
+T0431,PY17X_1369400,P. yoelii,AP2 domain transcription factor AP2-O4,AP2 domain transcription factor AP2-O4,oocyst development regulator AP2-O4
+T0432,AN7999,A. nidulans,"oxidoreductase, putative",xptB cluster oxidoreductase,prenyltransferase XptB
+T0433,PVP01_1268400,P. vivax,"Golgi to ER traffic protein 4, putative",pre-mRNA-splicing factor CWC2,no relevant gene info in this paper
+T0434,PCHAS_0723600,P. chabaudi,"male gamete fusion factor HAP2P, putative",gamete fusogen HAP2P,gamete fusion protein HAP2P
+T0435,PRELSG_1401900,P. relictum,"CorA-like Mg2+ transporter protein, putative",channel MIT2,CorA-like Mg2+ transporter protein MIT2
+T0436,Tb927.11.14030,T. brucei,cyclin 9,transcriptional cyclin CYC9,cyclin CYC9
+T0437,TvY486_0706450,Other Trypanosoma,"Kinetochore interacting protein 5, putative",kinetochore protein KKIP5,kinetochore-associated protein KKIP5
+T0438,PRCDC_0815300,P. reichenowi,"ribosome assembly protein RRB1, putative",ribosome assembly protein RRB1,pre-rRNA-processing protein RRB1
+T0439,MGG_16444,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC22,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0440,PY17X_0407900,P. yoelii,"end-binding protein 1, putative",microtubule plus-end tracking protein EB1,end-binding protein 1
+T0441,PRELSG_1128400,P. relictum,"secreted ookinete protein 25, putative",protein PSOP25,ookinete surface protein PSOP25
+T0442,CNAG_00156,C. neoformans,Putative zinc finger transcription factor,calcineurin-regulated transcription factor CRZ1,Calcineurin-dependent transcription factor
+T0443,PCHAS_0211500,P. chabaudi,"signal recognition particle subunit SRP9, putative",signal recognition particle 9 kDa protein,signal recognition particle 9
+T0444,PCHAS_1427100,P. chabaudi,"serine protease HTRA2, putative",mitochondrial serine protease HTRA2,serine protease HtrA2
+T0445,PY17X_0102700,P. yoelii,"liver merozoite formation protein, putative",apicoplast protein important for liver merozoite formation PALM,Plasmodium apicoplast protein important for liver merozoite formation PALM
+T0446,Afu2g03280,Other Fungi,Calcium-responsive regulator ZipD,Zinc finger C2H2-type protein ZIPD,calcium-responsive regulator ZipD
+T0447,PGAL8A_00025400,P. gallinaceum,"ATP-dependent RNA helicase DDX27, putative",60S ribosomal subunit biogenesis protein DDX27,ATP-dependent RNA helicase DDX27
+T0448,CNAG_03153,C. neoformans,phosphatidylinositol/phosphatidylcholine transfer protein,phosphatidylinositol transfer protein SEC14-1,phosphatidylinositol transfer protein
+T0449,PocGH01_12051800,P. ovale,"mediator of RNA polymerase II transcription subunit 20, putative",Mediator complex Head module subunit Med20,mediator complex subunit MED20
+T0450,PY17X_1109800,P. yoelii,"structural maintenance of chromosomes protein 4, putative",structural maintenance of chromosomes protein 4,condensin complex subunit SMC4
+T0451,PBANKA_1454800,P. berghei,female development protein FD1,putative RNA helicase FD1,female development protein 1
+T0452,MGG_15139,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Cysteine-rich zinc finger transcription factor,Zn2Cys6 transcription factor FZC85
+T0453,PGAL8A_00229300,P. gallinaceum,"mediator of RNA polymerase II transcription subunit 22, putative",Mediator complex Head module subunit MED22,Mediator complex subunit MED22
+T0454,Tb927.8.4580,T. brucei,flagella associated protein FAP45,flagellar associated protein FAP45,B-tubule microtubule inner protein FAP45
+T0455,Tb927.10.6860,T. brucei,endonuclease v,inosine-specific ribonuclease,inosine-specific endonuclease V
+T0456,Tb927.7.6220,T. brucei,"calcium/calmodulin-dependent protein kinase, putative",CAMK family protein kinase,cytokinesis regulator CAMK
+T0457,MGG_17669,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,conidiation regulatory factor FZC25
+T0458,AN3217,A. nidulans,Putative Zn(II)2Cys6 transcription factor,Zn(II)2Cys6 transcription factor,"hypothetical protein, conserved"
+T0459,PY17X_1444200,P. yoelii,"parasitophorous vacuolar protein 2, putative",parasitophorous vacuolar protein-2 PV2,exported protein-interacting complex component PV2
+T0460,PRELSG_1333900,P. relictum,"CCR4-NOT transcription complex subunit NOT1, putative",CCR4-NOT transcription complex subunit 1,CCR4-associated factor 1 NOT1
+T0461,PF3D7_0424700,P. falciparum,"serine/threonine protein kinase, FIKK family",exported serine/threonine kinase FIKK4.2,FIKK kinase FIKK4.2
+T0462,PGAL8A_00085900,P. gallinaceum,"male gamete fusion factor HAP2P, putative",gamete membrane fusion protein HAP2P,gamete fusion protein HAP2P
+T0463,Tb927.11.7050,T. brucei,Enriched in surface-labeled proteome protein 7,"GPI-anchored surface protein ESP7, putative",hypothetical protein
+T0464,PGAL8A_00220000,P. gallinaceum,"inner membrane complex sub-compartment protein 3, putative",inner membrane complex sub-compartment protein ISP3,IMC sub-compartment protein ISP3
+T0465,PGAL8A_00275600,P. gallinaceum,"nuclear formin-like protein MISFIT, putative",formin-related protein MISFIT,formin-like protein
+T0466,PF3D7_0823200,P. falciparum,RNA-binding protein,RNA-binding protein RRM domain-containing,CUGBP Elav-like family protein
+T0467,PRELSG_1228500,P. relictum,"syntaxin-6, putative",syntaxin-6,trans-Golgi network SNARE protein STX6
+T0468,PocGH01_09017300,P. ovale,"RNA cytosine C(5)-methyltransferase NSUN2, putative",m5C methyltransferase NSUN2,RNA methyltransferase NSUN2
+T0469,PBANKA_0408400,P. berghei,"phosphoglycerate mutase, putative",maternal mRNA storage complex component,phosphoglycerate mutase
+T0470,PF3D7_0722600,P. falciparum,"U3 small nucleolar RNA-associated protein 7, putative",U3 small nucleolar RNA-associated protein 7,WD repeat containing protein 46
+T0471,PBANKA_1457200,P. berghei,"double C2-like domain-containing protein, putative",doublecortin domain-containing protein 2.1,microneme secretion protein DOC2
+T0472,PRCDC_1144400,P. malariae,"ribosome assembly protein 4, putative",ribosome assembly protein RSA4,notchless protein homolog 1
+T0473,PGAL8A_00141300,P. gallinaceum,"6-cysteine protein P12p, putative",6-cysteine domain protein P12p,6-cys protein family protein P12p
+T0474,PF3D7_0212000,P. falciparum,"GDP-fructose:GMP antiporter, putative",GDP-fucose:GMP antiporter,GDP-fucose protein O-fucosyltransferase 1
+T0475,PCHAS_1206600,P. chabaudi,"AP2 domain transcription factor AP2-I, putative",invasion gene transcriptional regulator,AP2 domain transcription factor AP2-I
+T0476,PocGH01_13055800,P. ovale,"nuclear formin-like protein MISFIT, putative",formin family protein MISFIT,meiotic DNA replication initiation protein
+T0477,PF3D7_1438500,P. falciparum,"cleavage and polyadenylation specificity factor subunit 3, putative",pre-mRNA-splicing factor CPSF73,cleavage and polyadenylation specificity factor subunit 3
+T0478,PY17X_1003600,P. yoelii,6-cysteine protein P52,micronemal protein P52,parasitophorous vacuole membrane formation protein P52
+T0479,PBANKA_1123500,P. berghei,"ISWI chromatin-remodeling complex ATPase, putative",ATP-dependent chromatin remodeler ISWI,ATP-dependent chromatin remodeling protein ISWI
+T0480,PBANKA_1024000,P. berghei,"thioredoxin-like protein, putative",plastid-targeted thioredoxin-like protein ATrx1,apicoplast thioredoxin ATrx1
+T0481,CNAG_01640,C. neoformans,"Cold sensitive for fermentation protein 1, putative",phagocytosis-related protein CSF1,Cell surface fusion protein 1
+T0482,PF3D7_0521700,P. falciparum,"ATP-dependent RNA helicase DDX1, putative",RNA helicase DDX1,ATP-dependent RNA helicase DDX1
+T0483,Tb927.11.3910,T. brucei,cAMP response protein 8,"hypothetical protein, conserved",axonemal protein CARP8
+T0484,PF3D7_1102500,P. falciparum,Plasmodium exported protein (PHISTb),PHISTb family protein GEXP02,"Plasmodium exported protein (PHISTb) , unknown function"
+T0485,PBANKA_0903000,P. berghei,"ribosome assembly protein 4, putative",ribosome assembly protein 4,notchless-like protein 1
+T0486,PBANKA_1104700,P. berghei,"trafficking protein particle complex subunit 8, putative",TRAPPIII complex component TRS85,trafficking protein particle complex 8
+T0487,PF3D7_MIT00500,P. falciparum,ribosomal RNA fragment RNA23t,ribosomal RNA 23S-like,"mitochondrial RNA, putative"
+T0488,PRELSG_1345700,P. relictum,"trafficking protein particle complex subunit 1, putative",prenyltransferase complex subunit 5,TRAPPI complex component BET5
+T0489,MGG_06455,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC77,Putative Zn (II) 2Cys6 transcription factor
+T0490,PF3D7_0307300,P. falciparum,end-binding protein 1,plus end-tracking protein EB1,end-binding protein 1
+T0491,PY17X_1409000,P. yoelii,"tyrosine recombinase, putative",tyrosine recombinase INT,"integrase, tyrosine recombinase"
+T0492,PRELSG_1116200,P. relictum,"phosphoinositide phosphatase SAC1, putative","This PD cannot be recommended as it states no relevant gene info exists, which contradicts the extensive experimental evidence in the paper",phosphoinositide phosphatase SAC1
+T0493,PY17X_0215800,P. yoelii,"AP2 domain transcription factor AP2-L, putative",ApiAP2 transcription factor AP2-L,liver stage development regulator AP2-L
+T0494,PF3D7_1333600,P. falciparum,"U3 small nucleolar RNA-associated protein 4, putative",WD40 repeat protein UTP4,U3 small nucleolar RNA-associated protein UTP4
+T0495,PGAL8A_00066900,P. gallinaceum,"CCR4 domain-containing protein 1, putative",CCR4 domain-containing deadenylase CCR4-1,carbon catabolite repressor 4 homolog
+T0496,PF3D7_1403900,P. falciparum,"serine/threonine protein phosphatase CPPED1, putative",serine/threonine protein phosphatase 1,S-transactivated protein 1 domain-containing protein
+T0497,PBANKA_1139500,P. berghei,"CCR4 domain-containing protein 2, putative",carbon catabolite repressor 4 homolog 2,CCR4 domain-containing protein CCR4-2
+T0498,TGME49_266810,T. gondii,"peroxisome assembly protein 22, putative",ubiquitin-conjugating enzyme Pex4 membrane anchor PEX22,peroxisomal membrane anchor protein PEX22
+T0499,PBANKA_0413400,P. berghei,male development protein MD3,male development protein MD3,sex ratio regulator MD3
+T0500,PGAL8A_00208900,P. gallinaceum,"exosome complex exonuclease RRP6, putative",heterochromatin silencing regulator RRP6,exosome-associated exoribonuclease RRP6
+T0501,PF3D7_0410300,P. falciparum,"protein phosphatase PPM1, putative",protein phosphatase 2C PPM1,protein phosphatase PPM1
+T0502,PVP01_1141400,P. vivax,"spindle assembly abnormal protein 6, putative",centriolar protein SAS-6,basal body assembly protein SAS-6
+T0503,PmUG01_12047100,P. malariae,"mediator of RNA polymerase II transcription subunit 22, putative",Mediator complex Head module subunit Med22,Mediator complex subunit MED22
+T0504,PY17X_1424200,P. yoelii,"cation diffusion facilitator family protein, putative",cation diffusion facilitator family protein CDF,membrane transport protein CDF
+T0505,Tb927.3.1570,T. brucei,Lapatinib-binding protein kinase 3,lapatinib-binding protein kinase LBPK3,protein kinase TbLBPK3
+T0506,PRCDC_0608500,P. reichenowi,"palmitoyltransferase DHHC2, putative",zygote to ookinete development factor DHHC2,palmitoyltransferase DHHC2
+T0507,PCHAS_0206800,P. chabaudi,"major facilitator superfamily-related transporter, putative",major facilitator superfamily transporter MFR2,transporter MFR2
+T0508,MGG_08094,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal zygospore formation protein FZC16,"hypothetical protein, conserved"
+T0509,AN2621,A. nidulans,"Delta-(L-alpha-aminoadipyl)-L-cysteinyl-D-valine synthetase, putative",non-ribosomal peptide synthase AcvA,cysteinyl-D-valine synthetase AcvA
+T0510,PF3D7_1105200,P. falciparum,"WD repeat-containing protein WRAP73, putative",WD repeat-containing protein WDR8,WD repeat-containing protein 8
+T0511,PocGH01_01010100,P. ovale,"small exported membrane protein 1, putative",membrane protein SEMP1,Maurer's cleft membrane protein SEMP1
+T0512,PF3D7_1431900,P. falciparum,"inner membrane complex suture component, putative",IMC suture component 3,inner membrane complex suture component ISC3
+T0513,PmUG01_11053100,P. malariae,"palmitoyltransferase DHHC2, putative",palmitoyl-S-acyltransferase DHHC2,palmitoyltransferase DHHC2
+T0514,PRELSG_0200800,P. relictum,"U3 small nucleolar RNA-associated protein 7, putative",U3 small nucleolar RNA-associated protein 7,WD repeat-containing protein WDR46
+T0515,MGG_07681,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal specific zinc finger protein,Zn2Cys6 zinc finger transcription factor FZC28
+T0516,AN4577,A. nidulans,"Kynurenine formamidase, putative",aromatic amino acid biosynthetic protein,kynurenine formamidase
+T0517,Afu4g14520,Other Fungi,Monoogygenase tpcG,trypacidin biosynthesis protein TpcG,FAD-dependent monooxygenase tpcG
+T0518,PBANKA_1422900,P. berghei,concavin,sporozoite structural integrity protein concavin,concavin
+T0519,PBANKA_1307000,P. berghei,apicomplexan kinetochore protein 9,kinetochore protein AKiT9,CENP-C paralog AKiT9
+T0520,PGAL8A_00388000,P. gallinaceum,"PRE-binding protein, putative",transcription factor PREBP,Plasmodium Responsive Element binding protein PREBP
+T0521,PRELSG_1267700,P. relictum,"myosin F, putative",Class XXII myosin MyoF,myosin MyoF
+T0522,PBANKA_1426500,P. berghei,cullin-1,SCF ubiquitin ligase complex subunit CUL1,cullin-1
+T0523,PKNH_1130300,P. knowlesi,"PIMMS43 protein, putative",GPI-anchored surface protein PIMMS43,PIMMS43 protein
+T0524,PCHAS_1436800,P. chabaudi,phospholipid-transporting ATPase 2,phospholipid-translocating P-type ATPase ATP2,P4-ATPase ATP2
+T0525,PRELSG_1347100,P. relictum,"serine/threonine protein phosphatase CPPED1, putative",cysteine protein phosphatase 1,S-transactivated protein 1
+T0526,PocGH01_12035200,P. ovale,"ribonuclease P protein subunit RPR2, putative",RNase P subunit RPR2,ribonuclease P subunit RPP21
+T0527,MGG_14175,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC60,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0528,MGG_05033,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC33
+T0529,PRCDC_0933200,P. reichenowi,"vacuolar protein sorting-associated protein 33, putative",vacuolar protein sorting-associated protein 33,HOPS/CORVET tethering complex subunit VPS33
+T0530,PF3D7_0502200,P. falciparum,"protein Mpv17, putative","inner mitochondrial membrane protein MPV17, putative",MPV17 family protein
+T0531,MGG_03711,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 transcription factor FZC87
+T0532,AN3408,A. nidulans,"Dipeptide transporter, putative",dipeptide transporter,microperfuranone biosynthetic gene cluster protein
+T0533,PocGH01_11017100,P. ovale,"CCR4 domain-containing protein 2, putative","CCR4 domain-containing protein, putative",carbon catabolite repressor 4 homolog 2
+T0534,PBANKA_1402700,P. berghei,"CorA-like Mg2+ transporter protein, putative",CorA-like Mg2+ transporter MIT2,channel protein MIT2
+T0535,PF3D7_0604100,P. falciparum,SPE2-interacting protein,subtelomeric heterochromatin-associated protein SIP2,SPE2-binding protein SIP2
+T0536,PmUG01_12067300,P. malariae,"exosome complex exonuclease RRP6, putative",RNA exosome complex-associated exoribonuclease RRP6,exosome complex component RRP6
+T0537,PVP01_1139200,P. vivax,"palmitoyltransferase DHHC2, putative",palmitoyltransferase DHHC2,zygote development protein DHHC2
+T0538,PBANKA_1407300,P. berghei,"tyrosine recombinase, putative",integrase family protein,tyrosine recombinase family integrase
+T0539,MGG_12349,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",conidiation required transcription factor CONx1,Conidiation required transcription factor x1
+T0540,PocGH01_11050400,P. ovale,"ubiquitin-conjugating enzyme E2 PEX4, putative",ubiquitin-conjugating enzyme E2 PEX4,peroxisomal ubiquitin-conjugating enzyme PEX4
+T0541,MGG_10197,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor TRA1,Transcriptional regulator a1
+T0542,PKNH_0700200,P. knowlesi,reticulocyte binding protein,microneme protein NBPXb,reticulocyte binding protein homologue Xb
+T0543,PVP01_1432000,P. vivax,"mediator of RNA polymerase II transcription subunit 18, putative",Mediator complex subunit MED18,Mediator complex Head module subunit MED18
+T0544,PKNH_0906200,P. knowlesi,"endoplasmic reticulum-resident calcium binding protein, putative",endoplasmic reticulum calcium-binding protein,CREC family protein ERC
+T0545,PGAL8A_00366800,P. gallinaceum,"AP2 domain transcription factor AP2-G5, putative",ApiAP2 transcription factor AP2-G5,no relevant gene info in this paper
+T0546,TGME49_268840,T. gondii,N6-adenosine-methyltransferase non-catalytic subunit METTL14,m6A writer complex subunit METTL14,N6-adenosine-methyltransferase subunit METTL14
+T0547,PRCDC_0501000,P. reichenowi,"anaphase-promoting complex subunit 3, putative",anaphase promoting complex subunit 3,centriolar plaque-associated protein APC3
+T0548,PY17X_1236400,P. yoelii,"SWIB/MDM2 domain-containing protein, putative",SWI/SNF-related matrix-associated actin-dependent regulator of chromatin,SWIB/MDM2 domain-containing protein
+T0549,PF3D7_1446500,P. falciparum,"nucleoporin NUP313, putative",FG repeat-containing protein NUP313,nucleoporin NUP313
+T0550,PmUG01_11022600,P. malariae,"CCR4 domain-containing protein 2, putative",carbon catabolite repressor 4 homolog 2,CCR4 family protein CCR4-2
+T0551,Tb927.11.13380,T. brucei,VSG Exclusion Protein 2,VSG exclusion complex component VEX2,UPF1-related helicase VEX2
+T0552,PRELSG_1144900,P. relictum,"trophozoite exported protein 1, putative",trophozoite exported protein 1,Maurer's cleft protein TEX1
+T0553,PRELSG_0606300,P. relictum,"kelch protein K10, putative",kelch protein,"artemisinin resistance modulator Kelch10, putative"
+T0554,MGG_06832,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal specific zinc finger C39 subfamily protein,Zn2Cys6 family transcription factor FZC39
+T0555,PGAL8A_00407400,P. gallinaceum,"autophagy-related protein 11, putative",autophagy cargo recognition protein ATG11,selective autophagy cargo receptor Atg11
+T0556,PBANKA_0212300,P. berghei,"actin-like protein, putative",dynactin complex Arp1 rod component Arp10/11,dynactin complex component ALP3
+T0557,PF3D7_0816700,P. falciparum,"trafficking protein particle complex subunit 2-like protein, putative",TRAPPII complex component Tca17,trafficking protein particle complex subunit 2L
+T0558,MGG_02866,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC31,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0559,MGG_04843,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family protein FZC11,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0560,AN3222,A. nidulans,"IMP 5'-nucleotidase, putative",polyketide synthase,5'-nucleotidase
+T0561,PBANKA_1021500,P. berghei,"copper transporter, putative",copper transporter CTR2,channel protein CTR2
+T0562,PRELSG_1242400,P. relictum,"Golgi to ER traffic protein 4, putative",protein GET4,guided entry of tail-anchored proteins 4 GET4
+T0563,MGG_09273,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC50
+T0564,PRELSG_0615800,P. relictum,"mRNA-decapping enzyme subunit 1, putative",ATP-dependent RNA helicase DDX27,mRNA decapping protein DCP1
+T0565,PCHAS_1244100,P. chabaudi,"thioredoxin-like protein, putative",thioredoxin-like protein ATrx2,apicoplast thioredoxin 2
+T0566,Tb927.5.1870,T. brucei,Fidgetin,microtubule-severing ATPase fidgetin,AAA ATPase fidgetin
+T0567,PmUG01_09056800,P. malariae,"peroxisome assembly protein 22, putative",peroxisomal membrane anchor protein PEX22,peroxisomal ubiquitin-conjugating enzyme membrane anchor PEX22
+T0568,PF3D7_1248200,P. falciparum,"pre-mRNA-splicing factor RBM22, putative",RRM and zinc finger domain-containing protein,pre-mRNA-splicing factor RBM22
+T0569,PBANKA_1015500,P. berghei,AP2 domain transcription factor AP2-O3,ookinete development regulator AP2-O3,ApiAP2 transcription factor AP2-O3
+T0570,MGG_09312,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC51
+T0571,PF3D7_MIT01800,P. falciparum,ribosomal RNA fragment RNA26t,"RNA processing intermediate, putative",ribosomal RNA 26t
+T0572,PCHAS_0204000,P. chabaudi,"double-strand break repair protein MRE11, putative",DNA repair protein MRE11,double-strand break repair protein MRE11
+T0573,PRELSG_1442500,P. ovale,"parasitophorous vacuolar protein 2, putative",EPIC complex component PV2,parasitophorous vacuole protein PV2
+T0574,PBANKA_1337500,P. berghei,"protein STU2, putative",kinetochore-associated protein STU2,STU2 family protein
+T0575,PBANKA_1364900,P. berghei,"U3 small nucleolar RNA-associated protein 15, putative",U3 small nucleolar RNA-associated protein 15,U3 small nucleolar RNA-associated protein 15 homolog UTP15
+T0576,MGG_01833,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 domain-containing protein FZC5
+T0577,PY17X_1360400,P. yoelii,"GPI mannosyltransferase 3, putative",GPI mannosyltransferase with dual GPI-MT-III and GPI-MT-IV activity,GPI mannosyltransferase III PIGB
+T0578,PVP01_0113300,P. vivax,"DNA helicase PSH3, putative",ATP-dependent DNA helicase PSH3,parasite specific helicase 3
+T0579,PF3D7_MIT00800,P. falciparum,ribosomal RNA fragment RNA25t,ribosomal RNA 25t,"mitochondrial RNA, putative"
+T0580,PGAL8A_00417600,P. gallinaceum,"nucleoporin NUP221, putative",nucleoporin NUP221,nuclear pore complex protein Nup221
+T0581,PRELSG_0928100,P. relictum,"structural maintenance of chromosomes protein 1, putative",structural maintenance of chromosomes protein SMC1,cohesin complex subunit SMC1
+T0582,PY17X_1322600,P. yoelii,"protein tyrosine phosphatase, putative",apical polarity protein PTP1,protein tyrosine phosphatase PTP1
+T0583,CNAG_05734,C. neoformans,"cell wall organization and biogenesis-related protein, putative",cytoskeleton factor SLA2,Cell wall and biogenesis-related protein Sla2
+T0584,PRELSG_0804300,P. relictum,"phosducin-like protein 3, putative",thioredoxin-like protein PhLP3,thioredoxin domain-containing protein 9
+T0585,PY17X_0944200,P. yoelii,"WD repeat-containing protein WRAP73, putative",WD repeat containing protein WDR8,WD repeat-containing protein 8
+T0586,PocGH01_10032400,P. ovale,"structural maintenance of chromosomes protein 4, putative",condensin complex subunit SMC4,structural maintenance of chromosomes protein SMC4
+T0587,MGG_04360,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC71
+T0588,PF3D7_1371700,P. falciparum,"serine/threonine protein kinase, FIKK family",FIKK kinase FIKK13,FIKK family serine/threonine protein kinase FIKK13
+T0589,LbrM.25.1320,Other Leishmania,"cAMP response protein, putative",PDE inhibitor sensitivity protein CARP4,cAMP response protein CARP4
+T0590,PF3D7_1405500,P. falciparum,"COBW domain-containing protein 1, putative","COBW domain-containing protein 1 (CBWD1 ortholog), putative",COBW domain-containing protein 1
+T0591,TGME49_201180,T. gondii,megakaryocyte stimulating factor MSF,merozoite-specific protein MSF,megakaryocyte stimulating factor MSF
+T0592,PRELSG_1126400,P. relictum,"signal recognition particle subunit SRP68, putative",signal recognition particle protein SRP68,signal recognition particle subunit 68
+T0593,PmUG01_12014000,P. malariae,"AP2 domain transcription factor AP2-O4, putative",ApiAP2 family transcriptional regulator,AP2 domain-containing transcription factor
+T0594,PRCDC_0420600,P. reichenowi,"apical asparagine-rich protein AARP, putative",rhoptry neck protein AARP,apical asparagine-rich protein AARP
+T0595,PF3D7_1226900,P. falciparum,parasitophorous vacuolar protein 2,exported protein-interacting complex component PV2,parasitophorous vacuolar protein-2 PV2
+T0596,PF3D7_0401800,P. falciparum,"Plasmodium exported protein (PHISTb), unknown function",erythrocyte cytoskeleton-associated protein PfD80,"Plasmodium exported protein (PHISTb) , pseudogene"
+T0597,PY17X_0206000,P. yoelii,"photosensitized INA-labeled protein PHIL1, putative",photosensitized INA-labeled protein PHIL1,Inner Membrane Complex component PhIL1
+T0598,PF3D7_1421900,P. falciparum,"copper transporter, putative",copper transporter CTR2,sporozoite transmission factor CTR2
+T0599,PmUG01_04019800,P. malariae,"nucleoporin NUP434, putative",nucleoporin NUP434,nuclear pore complex protein Nup434
+T0600,MGG_04674,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC32,Fungal specific zinc finger C2H2 domain-containing protein
+T0601,Tb11.02.5410,T. brucei,"ubiquitin activating enzyme (E1) subunit Aos1, putative",SUMO-activating enzyme subunit 1,SUMO-activating enzyme subunit AOS1
+T0602,TGME49_208740,Other Toxoplasma,microneme adhesive repeat protein MCP3,cyst wall protein MCP3,microneme associated antigen 3
+T0603,Tb11.1380,T. brucei,Cytoskeleton-associated protein 46 kDa,cytoskeleton-associated protein CAP46,cleavage furrow positioning protein CAP46
+T0604,PBANKA_1311800,P. berghei,"U3 small nucleolar RNA-associated protein 12, putative",U3 snoRNA-associated small subunit rRNA processing protein UTP12,U3 small nucleolar RNA-associated protein 12
+T0605,PRELSG_0214600,P. relictum,"DNA mismatch repair protein PMS1, putative",DNA mismatch repair protein PMS1,postmeiotic segregation increased protein PMS1
+T0606,AN3626,A. nidulans,"Phosphoribosylaminoimidazole carboxylase, putative",adenylosuccinate lyase,phosphoribosylaminoimidazole carboxylase
+T0607,PBANKA_0209400,P. berghei,"L-seryl-tRNA(Sec) kinase, putative",O-phosphoseryl-tRNA(Sec) kinase PSTK,phosphoseryl-tRNA kinase PSTK
+T0608,PF3D7_1108600,P. falciparum,endoplasmic reticulum-resident calcium binding protein,CREC family protein ERC,endoplasmic reticulum chaperone biP
+T0609,PRELSG_0811000,P. relictum,"U3 small nucleolar RNA-associated protein 13, putative",U3 small nucleolar RNA-associated protein,U3 snoRNA-associated small subunit rRNA processing protein UTP13
+T0610,PCHAS_0506900,P. chabaudi,"kelch protein K10, putative",Kelch-type beta-propeller domain-containing protein Kelch10,kelch protein
+T0611,PBANKA_1103800,P. berghei,"ATP-dependent RNA helicase DDX27, putative",ATP-dependent RNA helicase DDX27,ribosome biogenesis protein DDX27
+T0612,Tb927.9.12820,T. brucei,dynein light chain 2,Tctex-type dynein light chain LC2,ciliary beat frequency regulator LC2
+T0613,PBANKA_1401900,P. berghei,"LisH domain-containing protein, putative",LisH domain-containing protein,lissencephaly type-1-like protein
+T0614,PBANKA_0410500,P. berghei,"major facilitator superfamily-related transporter, putative",mitochondrial transporter MFR3,major facilitator superfamily-related transporter
+T0615,LmjF.19.0120,L. major,QA-SNARE protein putative,late endosome/lysosome-associated SNARE protein,Qa/syntaxin group SNARE protein
+T0616,PCHAS_0818300,P. chabaudi,"condensin complex subunit 3, putative",merozoite organizing protein MOP,condensin complex subunit CAP-G
+T0617,PRELSG_1225300,P. relictum,"ferlin, putative",rhoptry secretion regulator FER2,ferlin 2
+T0618,PBANKA_0620600,P. berghei,"protein CPH1, putative",conoid protein hub CPH1,conoid protein hub 1
+T0619,CNAG_02511,C. neoformans,Calcium-dependent protein kinase 1,mitogen-activated protein kinase CPK1,pheromone-responsive MAPK pathway kinase CPK1
+T0620,Afu6g01970,Other Fungi,GATA transcriptional activator AreA,transcription factor AreA,Putative zinc finger transcription factor
+T0621,PF3D7_1449700,P. falciparum,exosome complex exonuclease RRP6,exosome-associated exoribonuclease Rrp6,heterochromatin silencing factor RRP6
+T0622,PY17X_1104000,P. yoelii,"cell division control protein 6, putative",pre-replicative complex assembly factor CDC6,cell division control protein 6
+T0623,PBANKA_0209500,P. berghei,"ATP-dependent DNA/RNA helicase PSH1, putative",bipolar DNA/RNA helicase PSH1,parasite specific helicase 1
+T0624,CNAG_03366,C. neoformans,C2H2 type zinc finger transcription factor,C2H2 zinc finger protein ZNF2,hyphal development regulator ZNF2
+T0625,PGAL8A_00128700,P. gallinaceum,"kinetochore protein SPC24, putative",kinetochore protein SPC24,NDC80 complex component SPC24
+T0626,PF3D7_1437000,P. falciparum,"N-acetyltransferase, GNAT family",N-acetyltransferase NAT,GNAT family acetyltransferase
+T0627,PKNH_1243800,P. knowlesi,"Golgi to ER traffic protein 4, putative",guided entry of tail-anchored proteins pathway protein Get4,protein transport protein GET4
+T0628,PF3D7_0518200,P. falciparum,SWIB/MDM2 domain-containing protein,SWIB/MDM2 domain-containing protein MDM2,E3 ubiquitin-protein ligase MDM2
+T0629,MGG_08784,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family protein FZC47,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0630,TGME49_297070,T. gondii,carbonic anhydrase-related protein CARP,carbonic anhydrase-related protein CARP,GPI-anchored rhoptry bulb protein CARP
+T0631,CNB02490,C. neoformans,Identified spore protein 1,filament formation protein ISP1,spore-enriched protein ISP1
+T0632,PVP01_1269800,P. vivax,"trailer hitch homolog, putative",cytoplasmic mRNA-binding protein CITH,CAR-I/Trailer Hitch homolog CITH
+T0633,Tb927.9.9220,T. brucei,ribonuclease P,protein-only RNase P PRORP1,tRNA processing enzyme PRORP1
+T0634,PCHAS_0830100,P. chabaudi,"transcription initiation factor TFIID subunit 7, putative",transcription initiation factor TAF7,TFIID subunit TAF7
+T0635,PY17X_1209100,P. yoelii,"AP2 domain transcription factor AP2-I, putative",AP2 domain transcription factor AP2-I,ApiAP2 family protein
+T0636,PRELSG_0404500,P. relictum,"Golgi to ER traffic protein 2, putative",conserved protein Get2,GET complex subunit 2
+T0637,PGAL8A_00226500,P. gallinaceum,"DNA-3-methyladenine glycosylase, putative",DNA-3-methyladenine glycosylase MAG,DNA (cytosine-5) -methyltransferase
+T0638,PBANKA_MIT00900,P. berghei,ribosomal RNA fragment RNA15,unassigned mitochondrial ribosomal RNA fragment RNA15,small mitochondrial RNA RNA15
+T0639,PRCDC_1465300,P. reichenowi,"protein phosphatase containing kelch-like domains, putative",Kelch domain-containing phosphatase PPKL,protein phosphatase K-L
+T0640,TGME49_232340,T. gondii,protein phosphatase PPM2A,"hypothetical protein, conserved",PP2C family protein phosphatase PPM2A
+T0641,PKNH_1223800,P. knowlesi,knowpain-1,falcipain-like protease KP1,knowpain-1
+T0642,PF3D7_1148800,P. falciparum,"Plasmodium exported protein (hyp11), unknown function",conserved exported protein HYP11,HYP11 family exported protein
+T0643,CNAG_07884,C. neoformans,"Eukaryotic mitochondrial regulator protein, putative",cell wall maintenance protein BOT1,mitochondrial regulator protein BOT1
+T0644,Tb927.10.4440,T. brucei,SAP DNA binding domain containing protein,SAP domain-containing protein SAP,metacyclic expression site silencing factor SAP
+T0645,MGG_03669,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC68,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0646,PBANKA_0309200,P. berghei,nucleoporin NUP390,transmembrane domain-containing nucleoporin NUP390,nucleoporin Nup390
+T0647,TGME49_307770,T. gondii,pantothenate kinase 1,pantothenate kinase PanK1,pantothenate kinase complex subunit PanK1
+T0648,PGAL8A_00128000,P. gallinaceum,"parasitophorous vacuolar protein 2, putative",Exported Protein-Interacting Complex component PV2,parasitophorous vacuole protein PV2
+T0649,PY17X_0702400,P. yoelii,"folate transporter 1, putative",folate transporter FT1,p-aminobenzoic acid transporter FT1
+T0650,PF3D7_1317200,P. falciparum,"AP2 domain transcription factor AP2-G3, putative",gametocytogenesis regulator,ApiAP2 transcription factor AP2-G3
+T0651,TGME49_212800,T. gondii,"kinetochore protein SPC24, putative",NDC80 kinetochore complex component SPC24,NDC80 complex component SPC24
+T0652,PY17X_0502800,P. yoelii,"myosin essential light chain ELC, putative",myosin light chain ELC,essential light chain ELC
+T0653,TGME49_285980,Other Toxoplasma,phosphoglucomutase PGM1,phosphoglucomutase PRP1,microneme secretion regulator PRP1
+T0654,NCU00568,Other Fungi,"Peptide peptidase SppA, putative",signal peptide peptidase,signal peptide peptidase SppA
+T0655,PF3D7_1440100,P. falciparum,cohesin complex subunit RAD21,cohesin complex subunit RAD21,DNA replication licensing factor RAD21
+T0656,AN10396,A. nidulans,"farnesyl-diphosphate farnesyltransferase, putative",farnesyltransferase,"secondary metabolite biosynthetic enzyme, putative"
+T0657,PBANKA_1306800,P. berghei,"Sec7 domain-containing protein ARFGEF, putative",ADP-ribosylation factor guanine nucleotide exchange factor,Sec7 domain-containing protein
+T0658,PCHAS_1320500,P. chabaudi,"NAD(P) transhydrogenase, putative",crystalloid biogenesis protein NTH,nicotinamide nucleotide transhydrogenase NTH
+T0659,TGME49_284540,T. gondii,ATP synthase subunit O,F-type ATP synthase subunit OSCP,oligomycin sensitivity conferring protein OSCP
+T0660,PCHAS_1237400,P. chabaudi,"transcription initiation factor TFIID subunit 10, putative",TFIID subunit TAF10,transcription initiation factor TAF10
+T0661,PBANKA_1121800,P. berghei,AP2 domain transcription factor AP2-SP3,sporozoite maturation factor AP2-SP3,ApiAP2 transcription factor AP2-SP3
+T0662,CNAG_04371,C. neoformans,WD40 domain-containing protein,3-phosphorylated inositide-binding protein,WD40 protein related to 3-phosphorylated inositide-binding protein
+T0663,PRELSG_0704800,P. relictum,"ATP-dependent protease ATPase subunit ClpY, putative",ATP-dependent protease regulatory subunit ClpY,AAA+ ATPase ClpY
+T0664,MGG_05891,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC13,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0665,PF3D7_0609800,P. falciparum,"palmitoyltransferase DHHC2, putative",palmitoyltransferase DHHC2,palmitoyl-S-acyltransferase DHHC2
+T0666,PF3D7_0832200,P. falciparum,"Plasmodium exported protein (PHISTa-like), unknown function","Plasmodium exported protein (PHISTa) , unknown function",PHISTa protein
+T0667,PF3D7_0600800,P. falciparum,"rifin, pseudogene",RIFIN protein,rifin
+T0668,PRELSG_1009100,P. relictum,"iron-sulfur cluster assembly protein SufA, putative",iron-sulfur cluster assembly protein SufA,iron-sulfur cluster assembly scaffold protein SufA
+T0669,PGAL8A_00067600,P. gallinaceum,"mediator of RNA polymerase II transcription subunit 17, putative",Mediator complex Head module subunit Med17,Mediator complex subunit MED17
+T0670,Tb927.3.2440,T. brucei,AGC essential kinase 1,cytokinesis regulator,AGC family protein kinase
+T0671,PF3D7_0500900,P. falciparum,"serine/threonine protein kinase, FIKK family",serine/threonine protein kinase FIKK5,protein kinase FIKK5
+T0672,PGAL8A_00085500,P. gallinaceum,"trafficking protein particle complex subunit 2-like protein, putative",TRAPPII complex subunit TRAPPC2L,trafficking protein particle complex subunit 2L
+T0673,PRELSG_0500300,P. relictum,"inner membrane complex protein 1i, putative",subpellicular network protein IMC1i,inner membrane complex protein IMC1i
+T0674,PocGH01_11034700,P. ovale,"cytochrome b-c1 complex subunit 9, putative",ubiquinol-cytochrome c reductase subunit 9,QCR9 family protein
+T0675,Tb927.5.291b,T. brucei,Enriched in surface-labeled proteome protein 5,endosome-localized protein ESP5,endosomal membrane protein ESP5
+T0676,PCHAS_0509100,P. chabaudi,"exported protein 3, putative",exported protein-interacting complex component EXP3,exported protein-3
+T0677,PF3D7_0817800,P. falciparum,respiratory chain complex 3 associated protein 3,cytochrome bc1 complex component C3AP3,respiratory chain complex III associated protein C3AP3
+T0678,Tb927.11.13640,T. brucei,Thymine dioxygenase JBP1,Fe2+- and 2-oxoglutarate-dependent dioxygenase JBP1,thymidine hydroxylase JBP1
+T0679,AN3375,A. nidulans,DnaJ domain-containing protein,secondary metabolite biosynthetic gene cluster protein,DnaJ domain protein
+T0680,CNAG_02215,C. neoformans,CCAAT-binding transcription factor,CCAAT-binding transcription factor complex subunit Hap3,CCAAT-binding complex subunit HAP3
+T0681,NCU06402,N. crassa,putative methylsterol monooxygenase,C-4 methyl sterol oxidase ERG25,ergosterol biosynthesis enzyme ERG-25
+T0682,PmUG01_11045700,P. malariae,"histone H3 variant, putative",no relevant gene info in this paper,histone H3.3
+T0683,MGG_12776,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,conidiation regulatory factor FZC56
+T0684,PF3D7_1103800,P. falciparum,"CCR4-NOT transcription complex subunit NOT1-G, putative",CCR4-NOT complex subunit NOT1-G,gametocyte development regulator NOT1-G
+T0685,PF3D7_1444500,P. falciparum,eukaryotic translation initiation factor 2-alpha kinase 1,eIF2α kinase IK1,eukaryotic translation initiation factor 2 alpha kinase 1
+T0686,AN2229,A. nidulans,"homoserine O-acetyltransferase, putative",bifunctional serine/homoserine O-acetyltransferase,cysteine synthase
+T0687,PCHAS_0822600,P. chabaudi,"NifU-like scaffold protein, putative",NifU-like scaffold protein NFUapi,NifU-like domain containing protein NFUapi
+T0688,PF3D7_0801500,P. falciparum,"nucleolar protein 10, putative",nucleolar protein NOL10,ribosome biogenesis protein NOL10
+T0689,Tb927.7.2110,T. brucei,kinetoplastid kinetochore protein 11,kinetochore protein KKT11,kinetochore subcomplex component KKT11
+T0690,PGAL8A_00023400,P. gallinaceum,"protein Mpv17, putative",MPV17 family protein,peroxisomal protein MPV17
+T0691,PCHAS_1224500,P. chabaudi,"protein tyrosine phosphatase, putative",protein tyrosine phosphatase PTP2,"conserved Plasmodium protein, unknown function"
+T0692,PY17X_1235600,P. yoelii,"FACT complex subunit SPT16, putative",chromatin remodeling protein FACT-L,facilitates chromatin transcription complex subunit SPT16 homologue FACT-L
+T0693,TcCLB.510433.20,Other Trypanosoma,"Surface protein TolT, group B",TolT-B family protein,flagellar surface protein TolT-B
+T0694,PGAL8A_00211700,P. gallinaceum,"syntaxin-6, putative",syntaxin-6,trans-Golgi network protein Stx6
+T0695,AN6007,A. nidulans,"ATP-dependent helicase, putative",ATP-dependent helicase,asperthecin biosynthetic gene cluster protein
+T0696,PRCDC_0310000,P. reichenowi,"trafficking protein particle complex subunit 4, putative",TRAPPI complex subunit TRS23,transport protein particle complex subunit 23
+T0697,PVP01_1033000,P. vivax,"vacuolar protein sorting-associated protein 11, putative",HOPS/CORVET tethering complex subunit VPS11,vacuolar protein sorting-associated protein 11
+T0698,PRCDC_1459900,P. reichenowi,"inner membrane complex sub-compartment protein 3, putative",inner membrane complex-associated protein ISP3,IMC sub-compartment protein ISP3
+T0699,LmjF.28.1470,L. major,Qa-SNARE protein,syntaxin 1,syntaxin SNARE protein
+T0700,MGG_05829,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",C2C2 zinc finger transcription factor,Zn2Cys6 transcription factor FZC12
+T0701,MGG_02595,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",no relevant gene info in this paper,Zinc finger (C2H2 type) family protein
+T0702,PBANKA_1243700,P. berghei,"thioredoxin-like protein, putative",apicoplast thioredoxin ATrx2,thioredoxin-like protein ATrx2
+T0703,PF3D7_1438600,P. falciparum,Golgi to ER traffic protein 4,guided entry of tail-anchored proteins 4 GET4,guided entry of tail-anchored proteins complex subunit GET4
+T0704,Tb927.11.12310,T. brucei,cdc2-related kinase 12,cyclin-dependent kinase CRK12,cyclin-dependent protein kinase CRK12
+T0705,AN0579,A. nidulans,"isopentenyl-diphosphate delta-isomerase, putative",isopentenyl diphosphate delta-isomerase,sterol biosynthesis protein
+T0706,Afu4g14460,Other Fungi,Methyltransferase tpcM,FAD-dependent monooxygenase tpcM,methyltransferase TpcM
+T0707,PBANKA_1432000,P. berghei,"signal recognition particle subunit SRP19, putative",signal recognition particle 19 kDa protein,signal recognition particle 19 kDa protein SRP19
+T0708,TGME49_306410,T. gondii,conserved oligomeric Golgi complex subunit 3,conserved oligomeric Golgi complex subunit 3,Golgi vesicle tethering protein COG3
+T0709,Tb927.7.4850,T. brucei,kinetoplastid kinetochore protein 5,kinetoplastid kinetochore protein KKT5,kinetochore protein KKT5
+T0710,PRELSG_1014000,P. relictum,"AP2 domain transcription factor, putative",ApiAP2 domain transcription factor AP2-Q,ApiAP2 transcription factor AP2-Q
+T0711,PF3D7_0518600,P. falciparum,"WD repeat-containing protein 26, putative",WD repeat-containing protein 26,glucose-induced degradation protein GID7
+T0712,PY17X_1420000,P. yoelii,"golgi protein 1, putative",Golgi protein 1,PRP2 family protein
+T0713,PCHAS_0705600,P. chabaudi,"transcription initiation factor IIF subunit beta, putative",transcription initiation factor IF2,TFIIF β-subunit
+T0714,Tb927.11.1180,T. brucei,"cdc2-related kinase 6, putative",CMGC/CDK family protein kinase CRK6,cdc2-related kinase CRK6
+T0715,PGAL8A_00130800,P. gallinaceum,"liver merozoite formation protein, putative",apicoplast protein important for liver merozoite formation PALM,apicoplast-localized protein involved in liver merozoite formation
+T0716,NCU00175,N. crassa,"Repetitive proline-rich cell wall protein, putative",cell wall protein involved in fruiting body development,repetitive proline-rich cell wall protein
+T0717,AN7061,A. nidulans,Putative Zn(II)2Cys6 transcription factor,Zn(II)2Cys6 transcription factor,polyketide synthase
+T0718,PF3D7_1468100,P. falciparum,MORC family protein,microrchidia family protein MORC,microrchidia family ATPase MORC
+T0719,PRCDC_1405700,P. reichenowi,"pentatricopeptide repeat-containing protein 1, putative",apicoplast pentatricopeptide repeat protein PPR1,pentatricopeptide repeat protein PPR1
+T0720,PmUG01_10022900,P. malariae,"ATP-dependent RNA helicase DDX1, putative",ATP-dependent RNA helicase DDX1,DEAD-box helicase DDX1
+T0721,PGAL8A_00134700,P. gallinaceum,"ubiquitin-conjugating enzyme E2 PEX4, putative",ubiquitin-conjugating enzyme E2 PEX4,peroxin PEX4
+T0722,CNAG_06606,C. neoformans,rho family GTPase,Rho family GTPase RHO104,ras-related protein RHO104
+T0723,PF3D7_1208300,P. falciparum,"acyl carrier protein, mitochondrial",Fe-S cluster biogenesis protein mACP,mitochondrial acyl carrier protein mACP
+T0724,TGME49_232430,T. gondii,"kinetochore protein SPC25, putative",NDC80 complex component SPC25,NDC80 kinetochore complex component SPC25
+T0725,MGG_05724,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC74,Putative Zn (II) 2Cys6 transcription factor
+T0726,PRCDC_1326200,P. reichenowi,"ribonuclease P protein subunit RPR2, putative",ribonuclease P subunit Rpp21,RNase P subunit RPR2
+T0727,PRELSG_0111300,P. relictum,"protein tyrosine phosphatase, putative",protein tyrosine phosphatase PTP2,hypothetical protein
+T0728,PF3D7_1011700,P. falciparum,"DNA repair protein RAD23, putative",proteasome substrate shuttle factor RAD23,DNA repair and recombination protein RAD23
+T0729,Tb927.11.10230,T. brucei,"RNA polymerase-associated protein CDC73, putative",PAF complex component CDC73,CTR9-interacting protein CDC73
+T0730,PRCDC_1437900,P. reichenowi,"Golgi to ER traffic protein 4, putative",protein Get4,guided entry of tail-anchored proteins 4 GET4
+T0731,PF3D7_1360100,P. falciparum,"RNA-binding protein, putative",RNA recognition motif-containing protein PfRRM1,RNA recognition motif-containing protein RRM1
+T0732,PGAL8A_00434300,P. gallinaceum,"NifU-like scaffold protein, putative",apicoplast iron-sulfur cluster biosynthesis protein NFU,NifU-like [Fe-S] cluster transfer protein NFU
+T0733,Tb927.6.5070,T. brucei,Cytoskeleton-associated protein 52 kDa,cleavage furrow positioning factor CAP52,cytoskeleton-associated protein CAP52
+T0734,PBANKA_1300600,P. berghei,"bromodomain protein 4, putative",bromodomain-containing protein BDP4,chromatin remodeling complex component BDP4
+T0735,AN9178,Other Fungi,Molybdenum cofactor-containing nicotinate hydroxylase,hypoxanthine hydroxylase,nicotinate hydroxylase HxnS
+T0736,CNAG_00795,C. neoformans,Putative flocculin,cell flocculin CFL1,adhesin CFL1
+T0737,PKNH_0805400,P. knowlesi,"phosducin-like protein 3, putative",thioredoxin-like protein,thioredoxin domain-containing protein PhLP3
+T0738,PY17X_1027900,P. yoelii,CCR4-NOT transcription complex subunit NOT1,NOT1 protein,CCR4-NOT transcription complex subunit NOT1
+T0739,MGG_02089,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC66
+T0740,Tb927.11.8150,T. brucei,"ULK family pseudokinase, putative","autophagy regulator, putative",ULK family protein kinase
+T0741,Tb927.7.7460,T. brucei,ZC3H41-associated protein,ZC3H41-associated protein Z41AP,ribosomal protein mRNA-binding protein Z41AP
+T0742,PRELSG_0903900,P. relictum,"DNA replication ATP-dependent helicase/nuclease DNA2, putative",DNA replication ATP-dependent helicase/nuclease DNA2,R3H domain-containing protein DNA2
+T0743,MGG_09829,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC53,Fungal specific zinc finger protein
+T0744,PRELSG_0719000,P. relictum,"NifU-like scaffold protein, putative",iron-sulfur cluster assembly protein NFU,NifU-like iron-sulfur cluster scaffold protein NFU
+T0745,PF3D7_1333600,P. falciparum,"U3 small nucleolar RNA-associated protein 4, putative",WD40 repeat protein UTP4,U3 small nucleolar RNA-associated protein 4
+T0746,Tb927.7.2200,T. brucei,mitochondrial import inner membrane translocase subunit tim9,mitochondrial import inner membrane translocase subunit Tim9,intermembrane space chaperone TIM9
+T0747,PBANKA_0812300,P. berghei,"spindle and kinetochore-associated protein 1, putative",SKA complex subunit 1,spindle and kinetochore associated protein SKA1
+T0748,TGME49_200400,T. gondii,serine/threonine-protein phosphatase PP2A regulatory subunit PR48,"protein phosphatase 2A regulatory subunit PR48, putative","hypothetical protein, conserved"
+T0749,PRELSG_1212700,P. ovale,"MORC family protein, putative",microrchidia family ATPase MORC,microrchidia family protein MORC
+T0750,Afu2g14250,Other Fungi,Negative cofactor two A,Negative cofactor 2 alpha subunit,negative cofactor 2 complex alpha subunit NctA
+T0751,PCHAS_0819200,P. chabaudi,"endoplasmic reticulum chaperone BiP, putative",78 kDa glucose-regulated protein GRP78,endoplasmic reticulum chaperone BiP
+T0752,PGAL8A_00146300,P. gallinaceum,"histone H3 variant, putative",histone H3 variant H3.3,histone H3.3
+T0753,PY17X_1116700,P. yoelii,"NLI interacting factor-like phosphatase, putative",FCP-like protein phosphatase NIF2,NIF-like protein phosphatase NIF2
+T0754,CNAG_01626,C. neoformans,predicted saga histone acetyltransferase complex component,transcriptional adapter ADA2,histone acetyltransferase complex component Ada2
+T0755,TGME49_226660,T. gondii,m6A methyltransferase component VIRMA,Vir-like m6A methyltransferase associated protein VIRMA,divergent VIRMA
+T0756,PCHAS_1101500,P. chabaudi,"vacuolar protein sorting-associated protein 11, putative",vacuolar protein sorting-associated protein 11,HOPS/CORVET complex subunit VPS11
+T0757,PCHAS_1228600,P. chabaudi,"periodic tryptophan protein 2, putative",periodic tryptophan protein 2 homolog PWP2,pre-mRNA-splicing factor CWC2
+T0758,Tb927.11.16120,T. brucei,kDNA associated protein KAP68,tripartite attachment complex associated protein KAP68,kDNA-associated protein KAP68
+T0759,PRCDC_1326300,P. reichenowi,"microtubule associated protein SPM3, putative",subpellicular microtubule protein 3,subpellicular microtubule protein SPM3
+T0760,PBANKA_1420600,P. berghei,"histone H2B variant, putative",histone H2B variant H2B.Z,histone H2B.Z
+T0761,PCHAS_1039000,P. chabaudi,"nuclear formin-like protein MISFIT, putative",male-inherited sporulation factor important for transmission MISFIT,formin-like protein MISFIT
+T0762,PCHAS_0315500,P. chabaudi,"autophagy-related protein 11, putative",selective autophagy cargo receptor Atg11,autophagy-related protein ATG11
+T0763,PRELSG_1117800,P. relictum,"ribosome biogenesis protein YTM1, putative",ribosome biogenesis protein WDR12,ribosome biogenesis protein YTM1
+T0764,PBANKA_1339000,P. berghei,"vacuolar protein sorting-associated protein 52, putative",vacuolar protein sorting-associated protein 52,GARP complex subunit VPS52
+T0765,Tb927.5.810,T. brucei,zinc finger CCCH domain containing protein 11,zinc finger RNA-binding protein ZC3H11,heat shock mRNA stabilization factor ZC3H11
+T0766,PF3D7_0810300,P. falciparum,"protein phosphatase PPM5, putative",N-myristoylated protein phosphatase PPM5,PPM family protein phosphatase PPM5
+T0767,PocGH01_12060600,P. ovale,"SNF1-related serine/threonine protein kinase KIN, putative",nutrient-sensing protein kinase KIN,nutrient-sensing kinase KIN
+T0768,PBANKA_1403300,P. berghei,NLI interacting factor-like phosphatase,NIF-like (FCP) family phosphatase NIF1,FCP family phosphatase NIF1
+T0769,PGAL8A_00406200,P. gallinaceum,"Golgi to ER traffic protein 2, putative",protein Get2,GET2/CAML family protein
+T0770,PVP01_0118700,P. vivax,"nucleolar protein 10, putative",nucleolar protein 10 homolog,ribosome biogenesis protein ENP2
+T0771,PocGH01_11025300,P. ovale,"phosphoinositide phosphatase SAC1, putative",SAC1 domain-containing protein,SAC1 phosphoinositide phosphatase
+T0772,PF3D7_0816700,P. falciparum,"trafficking protein particle complex subunit 2-like protein, putative",TRAPP complex subunit Tca17,TRAPPII complex component Tca17
+T0773,PY17X_0216200,P. yoelii,"Plasmodium exported protein, unknown function",PEXEL-positive exported protein,"Plasmodium exported protein, unknown function"
+T0774,PCHAS_1305600,P. chabaudi,"cleavage and polyadenylation specificity factor subunit 3, putative",cleavage and polyadenylation specificity factor subunit 3 CPSF73,pre-mRNA-splicing factor CWC2
+T0775,PCHAS_0409600,P. chabaudi,"trafficking protein particle complex subunit 4, putative",TRAPPI complex subunit TRS23,transport protein TRS23
+T0776,PF3D7_1237600,P. falciparum,"periodic tryptophan protein 1, putative",pre-mRNA-splicing factor CWC2,periodic tryptophan protein 1 homolog PWP1
+T0777,PKNH_1405800,P. knowlesi,"site-2 protease S2P, putative",site-2 protease S2P,serine repeat antigen 2P
+T0778,PF3D7_0405000,P. falciparum,"ATP-dependent RNA helicase DDX51, putative",ATP-dependent RNA helicase DDX51,DEAD box helicase DDX51
+T0779,PY17X_1017000,P. yoelii,AP2 domain transcription factor AP2-O3,female gametocyte-specific transcription factor AP2-O3,sexual development regulator AP2-O3
+T0780,PY17X_0112700,P. yoelii,"6-cysteine protein P12p, putative",6-cysteine protein P12p,6-cys protein family protein P12p
+T0781,PF3D7_MIT00200,P. falciparum,ribosomal RNA fragment RNA20,small mitochondrial RNA RNA20,ribosomal RNA 20
+T0782,LmjF.29.2670,L. major,"Serine/threonine-protein kinase NEK6, putative",NIMA-related protein kinase NEK6,NIMA-related kinase NEK6
+T0783,PBANKA_0836000,P. berghei,"vacuolar protein sorting-associated protein 33, putative",HOPS/CORVET complex subunit VPS33,vacuolar protein sorting-associated protein 33
+T0784,PKNH_1238800,P. knowlesi,"poly(A)-specific ribonuclease PARN, putative",deadenylase PARN,polyadenylate-specific ribonuclease
+T0785,PY17X_1014500,P. yoelii,"inner membrane complex suture component, putative",inner membrane complex suture component 3,IMC suture component 3
+T0786,MGG_06626,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC37
+T0787,PVP01_1240400,P. vivax,"AP2 domain transcription factor AP2-EXP, putative",multigene family expression repressor,ApiAP2 transcription factor AP2-Sp
+T0788,MGG_12037,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family protein FZC20,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0789,Tb927.8.4760,T. brucei,kinetoplastid kinetochore protein 20,divergent polo box domain-containing protein KKT20,kinetochore protein KKT20
+T0790,PBANKA_1101500,P. berghei,anaphase-promoting complex subunit 3,anaphase promoting complex subunit 3,centriolar plaque protein APC3
+T0791,CNAG_04352,C. neoformans,Putative zinc finger transcription factor,zinc finger DNA-binding protein,zinc finger DNA-binding transcriptional regulator ZAP103
+T0792,PY17X_1106200,P. yoelii,"DNA mismatch repair protein MSH6, putative",DNA mismatch repair protein MSH6,MutS homolog 6
+T0793,PCHAS_1123000,P. chabaudi,"ISWI chromatin-remodeling complex ATPase, putative",ATP-dependent chromatin remodeler ISWI,chromatin remodeling complex ATPase chain ISWI
+T0794,PBANKA_0524300,P. berghei,intra-erythrocytic Plasmodium-induced structure protein IPIS2,intra-erythrocytic Plasmodium induced structures protein IPIS2,exported protein involved in schizont sequestration IPIS2
+T0795,PBANKA_1020600,P. berghei,"actin-related protein ARP4, putative",histone variant H2A.Z deposition factor ARP4,actin-related protein 4
+T0796,PGAL8A_00196400,P. gallinaceum,"trailer hitch homolog, putative",cytoplasmic and nuclear target of the rapamycin,CAR-I/Trailer Hitch Homolog CITH
+T0797,AN8121,A. nidulans,"phosphoribosylformylglycinamidine synthase, putative",adenylosuccinate synthetase,phosphoribosylformylglycinamidine synthetase
+T0798,PRELSG_1426600,P. relictum,"cullin-1, putative",cullin-1,SCF ubiquitin ligase complex subunit CUL1
+T0799,PCHAS_1236900,P. chabaudi,"ATP-dependent RNA helicase DDX1, putative",ATP-dependent RNA helicase DDX1,DEAD/DEAH box RNA helicase DDX1
+T0800,PCHAS_1439500,P. chabaudi,"AP2 domain transcription factor AP2-G, putative",gametocyte development regulator AP2-G,ApiAP2 transcription factor AP2-G
+T0801,Tb927.11.16360,T. brucei,"WD repeat-containing protein 82, putative",transcription termination factor Wdr82,WD repeat domain 82 homolog
+T0802,PVP01_0803400,P. malariae,"inner membrane complex protein 1c, putative",alveolin IMC1c,inner membrane complex protein 1c
+T0803,PF3D7_1200800,P. falciparum,"serine/threonine protein kinase, FIKK family",FIKK family serine/threonine protein kinase FIKK12,protein kinase FIKK12
+T0804,PBANKA_0703700,P. berghei,"ATP-dependent RNA helicase DBP10, putative",ribosome biogenesis protein DBP10,ATP-dependent RNA helicase DBP10
+T0805,TGME49_292020,T. gondii,cysteine repeat modular protein CRMPB,cysteine repeat modular protein CRMPb,rhoptry secretion regulator CRMPb
+T0806,PBANKA_1319700,P. berghei,"AP2 domain transcription factor AP2-HC, putative",heterochromatin-associated protein AP2-HC,ApiAP2 transcription factor AP2-HC
+T0807,Tb927.11.5600,T. brucei,Archaic Translocase of outer membrane 14 kDa subunit,ATOM complex subunit ATOM14,mitochondrial outer membrane protein translocase subunit ATOM14
+T0808,PBANKA_1454500,P. berghei,"polyadenylation factor subunit 2, putative",polyadenylation factor subunit 2 PFS2,pre-mRNA-splicing factor CWC2
+T0809,PF3D7_0208200,P. falciparum,"KRR1 small subunit processome component, putative",ribosome biogenesis protein KRR1,small subunit processome component KRR1
+T0810,PY17X_1309100,P. yoelii,"FACT complex subunit SSRP1, putative",FACT complex subunit FACT-S,facilitates chromatin transcription complex subunit FACT-S
+T0811,PVP01_1139200,P. vivax,"palmitoyltransferase DHHC2, putative",zygote development protein DHHC2,palmitoyl-S-acyltransferase DHHC2
+T0812,PKNH_0515800,Other Plasmodium,cysteine-rich protective antigen,micronemal protein CyRPA,cysteine-rich protective antigen CyRPA
+T0813,PCHAS_0927800,P. chabaudi,"major facilitator superfamily-related transporter, putative",aminophospholipid-transporting P4-type ATPase MFR5,major facilitator superfamily protein MFR5
+T0814,PBANKA_1408200,P. berghei,"vacuolar protein sorting-associated protein 18, putative",HOPS/CORVET complex subunit VPS18,vacuolar protein sorting-associated protein 18
+T0815,PF3D7_0502000,P. falciparum,"vacuolar protein sorting-associated protein 11, putative",HOPS/CORVET complex subunit VPS11,vacuolar protein sorting-associated protein 11
+T0816,PKNH_1342000,P. knowlesi,"protein SEY1, putative",dynamin-like protein,ER-shaping protein SEY1
+T0817,PVP01_1144800,P. malariae,"SPE2-interacting protein, putative",ApiAP2 family transcription factor SIP2,SPE2-interacting protein SIP2
+T0818,PF3D7_1348800,P. falciparum,"E1-E2 ATPase, putative",E1-E2 ATPase,cation-transporting ATPase
+T0819,PF3D7_0210600,P. falciparum,rhoptry apical surface protein RASP2,rhoptry-associated sorting protein 2,rhoptry discharge regulator RASP2
+T0820,PRELSG_1256400,P. relictum,"inner membrane complex suture component, putative",inner membrane complex suture component ISC1,IMC suture component ISC1
+T0821,PBANKA_0501800,P. berghei,"myosin essential light chain ELC, putative",essential light chain ELC,essential light chain ELC
+T0822,PRCDC_1101000,P. reichenowi,"Plasmodium exported protein (PHISTb), unknown function","Plasmodium exported protein (PHISTb) , unknown function",PHISTb family protein GEXP02
+T0823,NCU03770,N. crassa,cell wall glycosyl hydrolase Dfg5,"α-1,6-mannanase DFG5",cell wall galactomannan cross-linking protein DFG5
+T0824,TGME49_310730,T. gondii,"apicomplexan kinetochore protein AKIT4, putative",kinetochore-associated protein AKIT4,kinetochore protein AKiT4
+T0825,PF3D7_0606200,P. falciparum,"ubiquitin-conjugating enzyme E2 PEX4, putative",ubiquitin-conjugating enzyme PEX4,ubiquitin-conjugating enzyme E2 PEX4
+T0826,MGG_07777,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC43,Fungal specific zinc finger protein
+T0827,AN2873,A. nidulans,"Saccharopine dehydrogenase [NAD(+), L-lysine-forming], putative",saccharopine dehydrogenase SDH,saccharopine dehydrogenase
+T0828,PocGH01_04017700,P. ovale,"nucleoporin NUP390, putative",nucleoporin Nup390,transmembrane domain-containing nucleoporin NUP390
+T0829,PBANKA_1141900,P. berghei,"DIP13 homolog, putative",SSNA1/DIP13 homologue,coiled-coil protein DIP13
+T0830,PF3D7_0410900,P. falciparum,"apicomplexan kinetochore protein 7, putative",spindle assembly checkpoint protein MAD1,apicomplexan kinetochore protein 7
+T0831,PF3D7_0404100,P. falciparum,"AP2 domain transcription factor AP2-SP2, putative",ApiAP2 transcription factor,sporozoite development regulator AP2-SP2
+T0832,Afu1g14330,Other Fungi,Azole transporter,ABC transporter CDR1B,Putative phosphatidylinositol transfer protein
+T0833,PY17X_0717200,P. yoelii,"ATPase GET3, putative",guided entry of tail-anchored proteins 3 GET3,ATPase GET3
+T0834,PRELSG_0704800,P. relictum,"ATP-dependent protease ATPase subunit ClpY, putative",ATP-dependent Clp protease ATP-binding subunit ClpY,AAA+ ATPase ClpY
+T0835,PF3D7_1003100,P. falciparum,respiratory chain complex 4 associated protein 3,respiratory chain complex 4 associated protein C4AP3,cytochrome c oxidase component C4AP3
+T0836,PRELSG_0312400,P. relictum,"apicomplexan kinetochore protein 1, putative",apicomplexan kinetochore protein 1,kinetochore protein AKiT1
+T0837,MGG_12339,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Cysteine-rich zinc finger transcription factor,Zn2Cys6 transcription factor FZC82
+T0838,PBANKA_1217600,P. berghei,"histone H2A.Z, putative",histone H2A.Z,histone H2A variant H2A.Z
+T0839,MGG_04141,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC69
+T0840,PF3D7_1147900,P. falciparum,"peroxisome assembly protein 22, putative",peroxisomal biogenesis factor 22,"peroxisomal protein PEX22, putative"
+T0841,PRCDC_1421200,P. reichenowi,"copper transporter, putative",copper transporter CTR2,sporozoite transmission factor CTR2
+T0842,PocGH01_06026100,P. ovale,"heptatricopeptide repeat-containing protein HPR1, putative",heptatricopeptide repeat protein HPR1,heptatricopeptide repeat (HPR) family protein HPR1
+T0843,PF3D7_1149300,P. falciparum,"serine/threonine protein kinase, FIKK family",FIKK family serine/threonine protein kinase FIKK11,FIKK family kinase FIKK11
+T0844,PVP01_1413900,P. vivax,"ubiquitin-like protein Nedd8, putative",ubiquitin-like modifier NEDD8,NEDD8-like protein
+T0845,PF3D7_0620000,P. falciparum,PIMMS43 protein,PIMMS43 protein,GPI-anchored surface protein PIMMS43
+T0846,PF3D7_0709700,P. falciparum,prodrug activation and resistance esterase,prodrug activation and resistance esterase PARE,esterase PARE
+T0847,AN6139,A. nidulans,"1-acylglycerol-3-phosphate O-acyltransferase, putative",1-acylglycerol-3-phosphate acyltransferase,phospholipid biosynthesis protein
+T0848,PRELSG_1401100,P. relictum,"LisH domain-containing protein, putative",PfMDM2-binding protein,lissencephaly type-1-like protein
+T0849,PBANKA_0941400,P. berghei,centrin-4,centrin CEN-4,alveolate-specific centrin CEN-4
+T0850,PVP01_1142700,P. vivax,"ubiquitin-conjugating enzyme E2 PEX4, putative",ubiquitin-conjugating enzyme PEX4,peroxisomal ubiquitin-conjugating enzyme E2 PEX4
+T0851,PCHAS_1101700,P. chabaudi,"protein Mpv17, putative",peroxisomal marker protein MPV17,MPV17 family protein
+T0852,NCU02624,Other Fungi,"Lanosterol 14-alpha demethylase, putative",Ergosterol biosynthesis gene cluster protein 11,sterol 14alpha-demethylase ERG11
+T0853,PBANKA_1242000,P. berghei,"ubiquitin carboxyl-terminal hydrolase 14, putative",ubiquitin carboxyl-terminal hydrolase 14,proteasome-associated deubiquitinase USP14
+T0854,PF3D7_1325400,P. falciparum,"CRWN-like protein, putative",CRWN-like protein,nuclear matrix constituent protein CRWN-like
+T0855,MGG_07458,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 domain-containing protein FZC78,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0856,CNAG_07924,C. neoformans,"Pheromone receptor transcription factor, putative",transcriptional regulator MCM1,MADS-box transcription factor MCM1
+T0857,PmUG01_06019000,P. malariae,"mediator of RNA polymerase II transcription subunit 11, putative",Mediator complex Head module subunit Med11,Mediator complex subunit MED11
+T0858,AN8793,A. nidulans,"succinate dehydrogenase (ubiquinone), putative",succinate dehydrogenase subunit,alcohol dehydrogenase
+T0859,PGAL8A_00512700,P. gallinaceum,"SAS6-like protein, putative",apical ring structure protein SAS6L,SAS6-like protein SAS6L
+T0860,PVP01_0806300,P. ovale,"phosducin-like protein 3, putative",phosducin-like protein 3,thioredoxin domain-containing protein PhLP3
+T0861,CNAG_03018,C. neoformans,Putative zinc finger transcription factor,Autophagy-related protein 1,zinc finger transcription factor ASG101
+T0862,MGG_06954,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC40
+T0863,Tb927.11.4450,T. brucei,ALBA-Domain Protein,translation-associated protein ALBA2,translation regulator Alba2
+T0864,PF3D7_0109200,P. falciparum,"cleavage and polyadenylation specificity factor subunit 5, putative",pre-mRNA-splicing factor CWC2,"cleavage and polyadenylation specificity factor subunit 5, putative"
+T0865,AN3391,A. nidulans,"C2H2 and Zn(2)-Cys(6) DNA binding transcription factor, putative",microperfuranone biosynthetic gene cluster protein,transcription factor
+T0866,MGG_01624,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC3,Fungal-specific Zn (II) 2Cys6 transcription factor
+T0867,PKNH_1428400,Other Plasmodium,"serine protease HTRA2, putative",serine protease HtrA2,mitochondrial serine protease HtrA2
+T0868,PF3D7_MIT00700,P. falciparum,ribosomal RNA fragment RNA24t,"hypothetical protein, conserved",ribosomal RNA 24S
+T0869,PGAL8A_00485700,P. gallinaceum,"cell division cycle protein 20 homolog, putative",cell cycle regulator CDC20,cell division cycle protein 20 CDC20
+T0870,PBANKA_0714100,P. berghei,"trafficking protein particle complex subunit 2-like protein, putative",trafficking protein particle complex subunit 2L,TRAPP complex subunit TRAPPC2L
+T0871,AN11196,Other Fungi,Putative transporter of the major facilitator superfamily (MFS),Major Facilitator superfamily transporter HxnZ,Nicotinate uptake protein hxnZ
+T0872,MGG_00417,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family protein,Fungal specific zinc finger C65
+T0873,PBANKA_1227900,P. berghei,"periodic tryptophan protein 2, putative",U3 small nucleolar RNA-associated protein 1,periodic tryptophan protein 2 homolog
+T0874,AN7075,A. nidulans,"UDP-N-acetylmuramate dehydrogenase, putative",dehydrogenase,polyketide synthase PkgA
+T0875,LmxM.36.2100,Other Leishmania,"Kinetoplastid kinetochore protein 23, putative",Gcn5-related N-acetyltransferase domain-containing protein KKT23,kinetochore protein KKT23
+T0876,PGAL8A_00169900,P. gallinaceum,"CCR4 domain-containing protein 2, putative",carbon catabolite repressor 4 homolog 2,"CCR4 domain-containing deadenylase, putative"
+T0877,PCHAS_1360300,P. chabaudi,"myosin A, putative",myosin A,pellicle-associated motor protein MyoA
+T0878,ACA1_053870,Other Amoebozoa,"Peroxisomal biogenesis factor 13, putative",peroxisomal membrane protein PEX13,peroxisomal import receptor docking protein PEX13
+T0879,PF3D7_1252700,P. falciparum,"Plasmodium exported protein (PHISTb), unknown function",PHISTb family protein,"Plasmodium exported protein (PHISTb) , unknown function"
+T0880,MGG_13927,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC83
+T0881,PF3D7_0216700,P. falciparum,"autophagy-related protein 11, putative",autophagy-related protein ATG11,cargo selection protein Atg11
+T0882,PGAL8A_00006900,P. gallinaceum,"spindle and kinetochore-associated protein 2, putative",spindle and kinetochore associated complex subunit 2,Ska complex subunit 2
+T0883,PVP01_1343600,P. vivax,"trafficking protein particle complex subunit 1, putative",transport protein particle (TRAPP) complex subunit BET5,TRAPPI complex component BET5
+T0884,PBANKA_1113500,P. berghei,"ras-related protein Rab-1A, putative",ras-related protein Rab-1A,small GTPase RAB1a
+T0885,PRELSG_1425300,P. relictum,"serine protease HTRA2, putative",mitochondrial serine protease HTRA2,serine protease HtrA2
+T0886,PGAL8A_00523800,P. gallinaceum,"serine protease HTRA2, putative",serine protease HTRA2,mitochondrial serine protease HtrA2
+T0887,TGME49_227800,T. gondii,Eps15-like protein,endocytic complex component Eps15L,micropore protein Eps15L
+T0888,LmjF.16.1600,L. major,eukaryotic translation initiation factor 4 gamma 3,translation initiation factor eIF4G-3,cap-binding complex component LeishIF4G-3
+T0889,Tb927.10.6700,T. brucei,Kinetochore interacting protein 3,kinetochore-associated protein KKIP3,kinetochore protein KKIP3
+T0890,Tb927.9.5020,T. brucei,HMG-box domain containing protein mtHMG44,tripartite attachment complex associated protein mtHMG44,HMG-box containing protein mtHMG44
+T0891,MGG_09027,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC49
+T0892,MGG_14728,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 domain-containing protein
+T0893,PCHAS_1037800,P. chabaudi,"trafficking protein particle complex subunit 1, putative",TRAPPI complex subunit BET5,TRAPPI complex component BET5
+T0894,Tb927.11.15800,T. brucei,Tip Of Extending FAZ protein 1,cytokinesis regulator TOEFAZ1,tip of extending FAZ protein TOEFAZ1
+T0895,PBANKA_1103300,P. berghei,myosin B,myosin B,class XIV myosin MyoB
+T0896,AN2395,A. nidulans,"beta-glucuronidase, putative",beta-glucuronidase,"secondary metabolite biosynthetic enzyme, putative"
+T0897,PRELSG_1002700,P. relictum,"thioredoxin-like protein, putative",apicoplast thioredoxin ATrx2,thioredoxin-like protein ATrx2
+T0898,PF3D7_1309700,P. falciparum,"vacuolar protein sorting-associated protein 18, putative",VPS18 core subunit of HOPS and CORVET complexes,vacuolar protein sorting-associated protein 18
+T0899,Tb927.11.3010,T. brucei,ribonuclease P,protein-only RNase P PRORP2,mitochondrial protein-only RNase P PRORP2
+T0900,PKNH_0601700,P. knowlesi,"myosin essential light chain ELC, putative",essential light chain ELC,myosin A light chain
+T0901,PCHAS_1102600,P. chabaudi,"cell division control protein 6, putative",cell division control protein 6 CDC6,DNA replication licensing factor Cdc6
+T0902,PRCDC_0806700,P. reichenowi,"parasite specific helicase 3, putative",parasite specific helicase 3,parasite-specific helicase PSH3
+T0903,PGAL8A_00319700,P. gallinaceum,"parasite specific helicase 2, putative",ATP-dependent helicase PSH2,ATP-dependent RNA helicase PSH2
+T0904,PRCDC_1239100,P. reichenowi,"vacuolar protein sorting-associated protein 16, putative",HOPS/CORVET complex subunit VPS16,vacuolar protein sorting-associated protein 16
+T0905,PF3D7_1449700,P. falciparum,exosome complex exonuclease RRP6,exosome complex component RRP6,exosome-associated exoribonuclease Rrp6
+T0906,PF3D7_0514100,P. falciparum,ATP-dependent DNA helicase UvrD,DNA helicase UDN,DNA helicase UvrD
+T0907,PBANKA_0312300,P. berghei,"Golgi to ER traffic protein 2, putative",protein Get2,guided entry of tail-anchored proteins 2
+T0908,PmUG01_01013900,P. malariae,"small exported membrane protein 1, putative",membrane protein SEMP1,Maurer's cleft protein SEMP1
+T0909,PCHAS_0920500,P. chabaudi,"U6 snRNA-associated Sm-like protein LSm1, putative",mRNA decay component LSM1,U4/U6.U5 tri-snRNP-associated protein LSm1
+T0910,PF3D7_0302000,P. falciparum,"pre-mRNA-splicing factor PRP46, putative",pre-mRNA splicing factor PRP46,pre-mRNA-splicing factor PLRG1
+T0911,MGG_08314,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC46
+T0912,PF3D7_0503200,P. falciparum,"cell division control protein 6, putative",pre-replicative complex component CDC6,cell division control protein 6 homologue Cdc6
+T0913,PBANKA_1008000,P. berghei,"armadillo-type repeat protein ATRP, putative",armadillo repeat-containing protein ATRP,armadillo repeat protein ATRP
+T0914,MGG_14852,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",conidiation regulator FZC61,Fungal specific zinc finger C2H2 domain-containing protein
+T0915,PGAL8A_00139700,P. gallinaceum,"AP2 domain transcription factor AP2-EXP2, putative",ApiAP2 domain transcription factor,ApiAP2 transcription factor AP2-EXP2
+T0916,PRELSG_1321900,P. relictum,"AP2 domain transcription factor AP2-O3, putative",ApiAP2 transcription factor ap2-sp3,ApiAP2 domain transcription factor
+T0917,Tb927.3.3740,T. brucei,Nuclear FMR1 interacting protein 1,nuclear FMR1 interacting protein NUFIP,nuclear body protein NUFIP
+T0918,PF3D7_0726200,P. falciparum,"serine/threonine protein kinase, FIKK family",FIKK family protein kinase FIKK7.1,FIKK family serine/threonine protein kinase FIKK7.1
+T0919,PRELSG_0116400,P. relictum,"nucleolar protein 10, putative",nucleolar protein 10,ribosome biogenesis protein NOL10
+T0920,PBANKA_0101100,P. berghei,liver merozoite formation protein,liver merozoite formation protein PALM,apicoplast-localized protein involved in liver merozoite formation PALM
+T0921,AN0592,A. nidulans,"RNA binding protein, putative",RNA binding protein,no relevant gene info in this paper
+T0922,MGG_13360,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Cyclic AMP-dependent transcription factor,conidiation regulator CNF3
+T0923,NCU00881,N. crassa,"Hyphal anastamosis-7 protein, variant",GPI-anchored cell surface protein HAM-7,hyphal anastomosis protein HAM-7
+T0924,PY17X_1102900,P. yoelii,"vacuolar protein sorting-associated protein 11, putative",HOPS/CORVET complex core subunit VPS11,vacuolar protein sorting-associated protein 11
+T0925,MGG_09950,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC54
+T0926,MGG_00329,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal specific zinc finger transcription factor,Zn2Cys6 transcription factor FZC27
+T0927,PY17X_1040600,P. malariae,"nuclear formin-like protein MISFIT, putative",formin family protein MISFIT,male-inherited sporulation factor important for transmission MISFIT
+T0928,PF3D7_1130700,P. falciparum,structural maintenance of chromosomes protein 1,structural maintenance of chromosomes protein SMC1,cohesin complex subunit SMC1
+T0929,Tb927.10.5090,T. brucei,Enriched in surface-labeled proteome protein 18,surface-associated protein ESP18,cell body membrane protein ESP18
+T0930,Tb927.5.1320,T. brucei,Kinetochore interacting protein 2,kinetochore-associated protein KKIP2,kinetochore protein KKIP2
+T0931,PBANKA_1348300,P. berghei,"U3 small nucleolar RNA-associated protein 4, putative",U3 small nucleolar RNA-associated protein 4,U3 snoRNA-associated small subunit rRNA processing protein UTP4
+T0932,PF3D7_1235300,P. falciparum,"CCR4-NOT transcription complex subunit 4, putative",pre-mRNA-splicing factor NOT4,CCR4-NOT transcription complex subunit 4
+T0933,PF3D7_0215600,P. falciparum,Golgi to ER traffic protein 2,guided entry of tail-anchored proteins factor 2 GET2,conserved protein Get2
+T0934,PGAL8A_00224000,P. gallinaceum,"serine/threonine protein phosphatase UIS2, putative",eIF2α phosphatase UIS2,eIF2α-P phosphatase UIS2
+T0935,PF3D7_0513800,P. falciparum,ras-related protein Rab-1A,small GTPase involved in secretory organelle trafficking,ras-related protein Rab-1A
+T0936,TGME49_316530,T. gondii,"apicomplexan kinetochore protein AKIT7, putative",kinetochore-associated protein AKiT7,kinetochore protein AKiT7
+T0937,PCHAS_1133500,P. chabaudi,"U3 small nucleolar RNA-associated protein 21, putative",U3 small nucleolar RNA-associated protein,U3 snoRNA-associated small subunit rRNA processing protein UTP21
+T0938,PF3D7_1363500,P. falciparum,"CCR4 domain-containing protein 2, putative",CCR4 domain-containing protein,cytoplasmic deadenylase CCR4
+T0939,PCHAS_0522200,P. chabaudi,"apicomplexan kinetochore protein 6, putative",apicomplexan kinetochore protein AKiT6,MIS12/NANO complex component AKiT6
+T0940,AN3495,A. nidulans,Putative nonribosomal peptide synthetase,nonribosomal peptide synthetase-like enzyme InpA,inp cluster protein InpA
+T0941,PF3D7_0517400,P. falciparum,"FACT complex subunit SPT16, putative",FACT complex subunit SPT16,chromatin remodeling factor FACT-L
+T0942,PRELSG_1018200,P. ovale,"ras-related protein Rab-1A, putative",ras-related protein Rab-1A,small GTPase Rab1A
+T0943,Tb927.1.1080,T. brucei,TFIIH basal transcription factor subunit,trypanosomatid-specific protein TSP1,transcription factor TFIIH subunit TSP1
+T0944,PBANKA_1313400,P. berghei,"exosome complex exonuclease RRP6, putative",exoribonuclease Rrp6,exosome complex component RRP6
+T0945,PmUG01_04021700,P. malariae,"rhoptry apical surface protein RASP2, putative",rhoptry apical surface protein RASP2,rhoptry-associated sorting protein 2
+T0946,PVP01_0319500,P. vivax,"apicomplexan kinetochore protein 1, putative",inner kinetochore protein AKiT1,apicomplexan kinetochore protein AKiT1
+T0947,PCHAS_1024300,P. chabaudi,"eukaryotic translation initiation factor 3 subunit H, putative",eukaryotic translation initiation factor 3 subunit H,ATP synthase subunit F1F0-ATP synthase
+T0948,PF3D7_1417200,P. falciparum,"CCR4-NOT transcription complex subunit NOT1, putative",NOT family protein NOT1,CCR4-NOT transcription complex subunit 1
+T0949,MGG_06279,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC34,Fungal specific zinc finger protein
+T0950,Afu1g04950,Other Fungi,Protein phosphatase 1,protein phosphatase 1 catalytic subunit GlcA,serine/threonine phosphatase GlcA
+T0951,PRCDC_1403200,P. reichenowi,"serine/threonine protein phosphatase CPPED1, putative",CSTP1 domain-containing protein,protein phosphatase 3
+T0952,Tb927.4.5180,T. brucei,Lapatinib-binding protein kinase 1,Tousled-like kinase TbLBPK1,lapatinib-binding protein kinase LBPK1
+T0953,PCHAS_1232200,P. chabaudi,"AP2 domain transcription factor AP2-O2, putative",ApiAP2 transcription factor AP2-O2,AP2 domain transcription factor AP2-O2
+T0954,PocGH01_11017100,P. ovale,"CCR4 domain-containing protein 2, putative",CCR4 family protein CCR4-2,"CCR4 domain-containing protein, putative"
+T0955,PBANKA_1308400,P. berghei,"eukaryotic translation initiation factor 2-alpha kinase 1, putative",eukaryotic translation initiation factor 2-alpha kinase 1,eIF2α kinase 1
+T0956,PF3D7_1130700,P. falciparum,structural maintenance of chromosomes protein 1,cohesin complex subunit SMC1,structural maintenance of chromosomes protein 1
+T0957,PY17X_1025900,P. yoelii,"thioredoxin-like protein, putative",apicoplast protein trafficking regulator ATrx1,thioredoxin ATrx1
+T0958,PBANKA_0923900,P. berghei,"U6 snRNA-associated Sm-like protein LSm1, putative",mRNA decay component LSM1,U4/U6.U5 tri-snRNP-associated protein 1
+T0959,PF3D7_MIT01200,P. falciparum,ribosomal RNA fragment RNA15,small mitochondrial RNA RNA15,ribosomal RNA small subunit biogenesis RNA 15
+T0960,PVP01_0527900,P. vivax,"trafficking protein particle complex subunit 3, putative",pre-mRNA-splicing factor Bet3,TRAPPI complex subunit BET3
+T0961,PGAL8A_00420100,P. gallinaceum,"ATP-dependent protease ATPase subunit ClpY, putative",ATP-dependent Clp protease ATP-binding subunit ClpY,AAA+ ATPase family protein ClpY
+T0962,AN4739,A. nidulans,putative phosphoribosylaminoimidazolesuccinocarboxamide synthase,phosphoribosylaminoimidazole-succinocarboxamide synthase,adenylosuccinate lyase
+T0963,PF3D7_0408300,P. falciparum,"zinc finger Ran-binding domain-containing protein 2, putative",zinc finger RAN-binding domain-containing protein 2 (ZRANB2),supraspliceosome complex component ZRANB2
+T0964,LmjF.35.2120,L. major,"R-SNARE protein, putative",Ytk6 ortholog,R-SNARE Ykt6
+T0965,PRELSG_0507700,P. relictum,"male gamete fusion factor HAP2P, putative",gamete fusogen HAP2P,membrane fusogen HAP2P
+T0966,PGAL8A_00275700,P. gallinaceum,"serine/threonine protein phosphatase CPPED1, putative",S-transactivated protein 1,serine/threonine protein phosphatase CSTP1
+T0967,CNAG_01523,C. neoformans,putative mitogen-activated protein kinase HOG1,reactive oxygen species response regulator HOG1,mitogen-activated protein kinase HOG1
+T0968,PGAL8A_00132600,P. gallinaceum,"SPE2-interacting protein, putative",SPE2-interacting protein SIP2,subtelomere silencing protein 2
+T0969,CNAG_02797,C. neoformans,putative secreted protein,capsule synthesis/assembly protein CPL1,capsule protein CPL1
+T0970,LmjF.29.2570,L. major,"Serine/threonine-protein kinase NEK7, putative",NIMA-related protein kinase NEK7,NIMA-related kinase NEK7
+T0971,PKNH_1139200,Other Plasmodium,"AP2 domain transcription factor AP2-EXP2, putative",ApiAP2 transcription factor,ApiAP2 transcription factor AP2-EXP2
+T0972,PCHAS_0206700,P. chabaudi,"apicomplexan amino acid transporter ApiAT8, putative",parasite plasma membrane protein ApiAT8,cationic amino acid transporter ApiAT8
+T0973,PBANKA_0210000,P. berghei,"vacuolar protein sorting-associated protein 51, putative",vacuolar protein sorting-associated protein 51,GARP complex subunit Vps51
+T0974,MGG_07845,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family protein FZC44
+T0975,AN11188,Other Fungi,"Alpha-ketoglutarate-dependent dioxygenase, putative",α-ketoglutarate-dependent dioxygenase HxnY,L-tyrosine dioxygenase
+T0976,AN2616,A. nidulans,"RNA-directed DNA polymerase, putative",penicillin biosynthetic gene cluster protein,"RNA-directed DNA polymerase, putative"
+T0977,MGG_06312,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC35
+T0978,AN3380,A. nidulans,"Fatty acyl-CoA synthase, putative",no relevant gene info in this paper,fatty acid synthase FasA
+T0979,PGAL8A_00095800,P. gallinaceum,"apicomplexan kinetochore protein 8, putative",kinetochore protein AKiT8,kinetochore complex component AKiT8
+T0980,PVP01_1425000,P. vivax,"cation diffusion facilitator family protein, putative",cation diffusion facilitator family protein CDF,CDF family protein
+T0981,TGME49_226040,T. gondii,calmodulin CAM3,calmodulin CAM3,calmodulin-like protein CaM3
+T0982,PCHAS_0516000,P. chabaudi,"mRNA-decapping enzyme subunit 1, putative",ATP-dependent RNA helicase DDX27,mRNA decapping complex component DCP1
+T0983,PF3D7_1125600,P. falciparum,respiratory chain complex 4 associated protein 1,cytochrome c oxidase complex IV associated protein C4AP1,cytochrome c oxidase component C4AP1
+T0984,PRELSG_0510200,P. relictum,"ATPase GET3, putative",ATPase GET3,tail-anchored protein targeting factor GET3
+T0985,PGAL8A_00087400,P. gallinaceum,"structural maintenance of chromosomes protein 3, putative",structural maintenance of chromosome 3 protein SMC3,cohesin complex subunit SMC3
+T0986,AN6438,A. nidulans,Putative dipeptidyl-peptidase,polyketide synthase PkbA,dipeptidyl-peptidase
+T0987,PCHAS_1115100,P. chabaudi,"NLI interacting factor-like phosphatase, putative",protein phosphatase NIF2,NIF-like phosphatase NIF2
+T0988,PF3D7_1208400,P. falciparum,"amino acid transporter, putative",amino acid/auxin permease family protein,amino acid/auxin permease
+T0989,PRCDC_1226000,P. reichenowi,"U3 small nucleolar RNA-interacting protein 2, putative",U3 small nucleolar RNA-interacting protein,ribosomal RNA-processing protein 9
+T0990,Tb927.8.1680,T. brucei,kinetoplastid kinetochore protein 12,kinetoplastid kinetochore protein KKT12,kinetochore protein KKT12
+T0991,PY17X_1405000,P. yoelii,"NLI interacting factor-like phosphatase, putative",NIF-like phosphatase NIF1,FCP family protein phosphatase NIF1
+T0992,PY17X_1038200,P. yoelii,"pentatricopeptide repeat-containing protein 1, putative",pentatricopeptide repeat protein PPR1,apicoplast RNA-binding protein PPR1
+T0993,PBANKA_1139500,P. berghei,"CCR4 domain-containing protein 2, putative","CCR4 family deadenylase, putative",CCR4 domain-containing protein CCR4-2
+T0994,MGG_07549,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC42
+T0995,PocGH01_14029700,P. ovale,"serpentine receptor SR25, putative",putative G protein-coupled receptor SR25,potassium-sensing calcium signaling protein SR25
+T0996,AN8377,A. nidulans,"Myb-like transcription factor, putative",austinol biosynthetic gene cluster transcription factor AusR,austinol biosynthesis protein AusL
+T0997,PBANKA_0405600,P. berghei,end-binding protein 1,lateral microtubule-binding protein EB1,microtubule-binding protein EB1
+T0998,PKNH_1140400,Other Plasmodium,"palmitoyltransferase DHHC2, putative",protein essential for zygote to ookinete transformation,palmitoyltransferase DHHC2
+T0999,PF3D7_1437800,P. falciparum,"trafficking protein particle complex subunit 5, putative",trafficking protein particle complex subunit 31,TRAPPI complex subunit TRS31
+T1000,PF3D7_1105200,P. falciparum,"WD repeat-containing protein WRAP73, putative",WD repeat-containing protein WDR8,WD repeat-containing protein 8
+T1001,TGME49_309380,T. gondii,kinetochore protein NUF2,NDC80 kinetochore complex component NUF2,NDC80 complex component NUF2
+T1002,TGME49_229200,T. gondii,cyclin CYC1,mitotic cyclin CYC1,mitotic cyclin TgCyc1
+T1003,PKNH_1403600,P. knowlesi,"LisH domain-containing protein, putative",LisH domain-containing protein,lissencephaly homolog
+T1004,PCHAS_0924800,P. chabaudi,"CCR4-NOT transcription complex subunit 2, putative",pre-mRNA-splicing factor CNOT2,CCR4-NOT transcription complex subunit 2
+T1005,PBANKA_0720600,P. berghei,"trafficking protein particle complex subunit 3, putative",TRAPPI complex component BET3,trafficking protein particle complex subunit BET3
+T1006,PBANKA_1313200,P. berghei,"AP2 domain transcription factor AP2-O5, putative",ApiAP2 transcription factor AP2-O5,ookinete motility regulator PyAP2-O5
+T1007,TGME49_312050,T. gondii,ras-related protein RAB2,early secretory pathway protein RAB2,Rab family GTPase RAB2
+T1008,PBANKA_0406000,P. berghei,apicomplexan kinetochore protein 10,CENP-C paralog AKiT10,kinetochore protein AKiT10
+T1009,PKNH_1413600,Other Plasmodium,"ubiquitin-like protein Nedd8, putative",NEDD8 ubiquitin-like modifier,ubiquitin-like protein NEDD8
+T1010,CNH00970,C. neoformans,pH-response transcription factor pacC/RIM101,capsule attachment regulator Rim101,C2H2 zinc finger transcription factor Rim101
+T1011,PBANKA_0515900,P. berghei,"mRNA-decapping enzyme subunit 1, putative",mRNA decapping complex component DCP1,mRNA-decapping protein 1
+T1012,PRELSG_1107100,P. relictum,"CCR4 domain-containing protein 2, putative","CCR4 family protein, putative",CCR4 domain-containing protein CCR4-2
+T1013,PY17X_0836400,P. yoelii,"profilin, putative",profilin,actin-binding protein PFN
+T1014,MGG_05153,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 family transcription factor FZC73,Fungal-specific Zn (II) 2Cys6 transcription factor
+T1015,PCHAS_1104400,P. chabaudi,"trafficking protein particle complex subunit 8, putative",trafficking protein particle complex subunit 85,TRAPPIII complex component TRS85
+T1016,PCHAS_1024800,P. chabaudi,"thioredoxin-like protein, putative",thioredoxin ATrx1,apicoplast protein import factor ATrx1
+T1017,PKNH_0410600,P. knowlesi,"rhoptry apical surface protein RASP2, putative",rhoptry-associated secretory protein RASP2,rhoptry-associated secretory protein 2
+T1018,PCHAS_1443500,P. chabaudi,"U3 small nucleolar RNA-interacting protein 2, putative",U3 small nucleolar RNA-interacting protein 2,ribosomal RNA-processing protein 9
+T1019,PRELSG_1010100,P. relictum,"ATP-dependent RNA helicase DDX1, putative",DExD/H family protein,ATP-dependent RNA helicase DDX1
+T1020,Tb927.7.2640,T. brucei,Cytoskeleton associated protein 51,subpellicular microtubule corset protein CAP51,subpellicular microtubule corset-associated protein CAP51
+T1021,MGG_01779,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal-specific Zn (II) 2Cys6 transcription factor,Zn2Cys6 family transcription factor FZC29
+T1022,PKNH_0111700,P. knowlesi,"DNA helicase PSH3, putative",parasite specific helicase 3,ATP-dependent helicase PSH3
+T1023,PGAL8A_00137600,P. gallinaceum,"nucleoporin NUP637, putative",nucleoporin NUP637,"conserved Plasmodium protein, unknown function"
+T1024,PGAL8A_00212700,P. gallinaceum,"NAD(P) transhydrogenase, putative",nicotinamide nucleotide transhydrogenase NTH,apicoplast-targeted NAD(P)H-binding protein NTH
+T1025,PCHAS_1303800,P. chabaudi,"bromodomain protein 4, putative",bromodomain protein BDP4,epigenetic complex component BDP4
+T1026,MGG_06416,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Fungal specific zinc finger C36,Fungal-specific Zn2Cys6 transcription factor FZC36
+T1027,PY17X_0507300,P. yoelii,"RNA-binding protein UIS12, putative",RNA-binding protein UIS12,gametocyte development regulator UIS12
+T1028,PF3D7_0505100,P. falciparum,"trafficking protein particle complex subunit 8, putative",TRAPPIII complex subunit TRS85,trafficking protein particle complex III subunit Trs85
+T1029,PGAL8A_00024400,P. gallinaceum,"cell division control protein 6, putative",cell division control protein 6,DNA replication licensing factor Cdc6
+T1030,PCHAS_1351700,P. chabaudi,"trafficking protein particle complex subunit 2, putative",transport protein TRS20,TRAPPI complex subunit TRS20
+T1031,Tb927.10.7440,T. brucei,ATP-dependent RNA helicase MTR4,rRNA processing helicase MTR4,DExH-box RNA helicase MTR4
+T1032,Tb927.1.630,T. brucei,histone chaperone ASF1A,histone chaperone ASF1C,cytosolic histone H3/H4 chaperone Asf1c
+T1033,PCHAS_0208400,P. chabaudi,"vacuolar protein sorting-associated protein 51, putative",GARP complex subunit VPS51,vacuolar protein sorting-associated protein 51
+T1034,PBANKA_0501800,P. berghei,"myosin essential light chain ELC, putative",essential light chain,essential light chain ELC
+T1035,PBANKA_0102900,P. berghei,"SPE2-interacting protein, putative",spe2-interacting protein SIP2,ApiAP2 family transcription factor SIP2
+T1036,Tb927.9.7690,T. brucei,SUMO-interacting motif-containing protein,SUMO-interacting motif containing protein,hypothetical protein
+T1037,PGAL8A_00035300,P. gallinaceum,"ras-related protein Rab-1A, putative",small GTPase involved in rhoptry organization,ras-related protein Rab-1A
+T1038,PRELSG_0407500,P. relictum,"nucleoporin NUP434, putative",nucleoporin Nup434,inner ring nucleoporin NUP434
+T1039,PRELSG_1242400,P. ovale,"Golgi to ER traffic protein 4, putative",guided entry of tail-anchored proteins 4 GET4,GET complex subunit 4
+T1040,PF3D7_0410800,P. falciparum,"apicomplexan kinetochore protein 3, putative",kinetochore complex component AKiT3,kinetochore component AKiT3
+T1041,AN10294,A. nidulans,Putative Zn(II)2Cys6 transcription factor,"secondary metabolite biosynthetic enzyme, putative",Zn(II)2Cys6 transcription factor
+T1042,Tb927.9.6110,T. brucei,Nucleus and spindle associated protein 2,nucleus- and spindle-associated protein NuSAP2,MAP65/ASE1 family protein NuSAP2
+T1043,MGG_05845,P. oryzae,"Fungal-specific Zn(2)-Cys(6) domain-containing transcription factor, putative",Zn2Cys6 transcription factor FZC75,Cysteine-rich zinc finger transcription factor
+T1044,PF3D7_1308800,P. falciparum,tyrosine recombinase,tyrosine recombinase INT,integrase
+T1045,PRELSG_1248300,P. relictum,"spindle and kinetochore-associated protein 3, putative",SKA complex subunit 3,spindle and kinetochore associated complex subunit 3
+T1046,PBANKA_1019600,P. berghei,"vacuolar protein sorting-associated protein 3, putative",vacuolar protein sorting-associated protein 3,CORVET complex subunit VPS3
+T1047,PGAL8A_00014500,P. gallinaceum,"rhoptry apical surface protein RASP2, putative",rhoptry-associated sorting protein 2,rhoptry secretion regulator RASP2
+T1048,PGAL8A_00138400,P. gallinaceum,"palmitoyltransferase DHHC2, putative",palmitoyltransferase DHHC2,protein required for ookinete development

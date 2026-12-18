@@ -1,0 +1,13 @@
+tier_change,class_key,class_label,class_order,n_pairs
+commercial better,same_none,"Same protein, no information change",0,18
+commercial better,same_exchange,"Same protein, information exchanged",1,95
+commercial better,same_gain,"Same protein, finetuned adds",2,9
+commercial better,same_loss,"Same protein, commercial adds",3,66
+commercial better,different,Different protein named,4,58
+fine-tuned better,same_none,"Same protein, no information change",0,34
+fine-tuned better,same_exchange,"Same protein, information exchanged",1,141
+fine-tuned better,same_gain,"Same protein, finetuned adds",2,15
+fine-tuned better,same_loss,"Same protein, commercial adds",3,173
+fine-tuned better,different,Different protein named,4,17
+fine-tuned better,refusal_gain,"Refusal, finetuned has the content",5,2
+fine-tuned better,refusal_loss,"Refusal, commercial has the content",6,2

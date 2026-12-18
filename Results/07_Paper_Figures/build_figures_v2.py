@@ -223,10 +223,12 @@ def figure2():
            (panel_img("p2b_biomedbert.png"), None, False)])
     s.row([(panel_img("p2c_levenshtein.png"), None, False),
            (panel_img("p2d_grade_dev.png"), None, False)])
-    # decision_tree_v2: the BioMedBERT interval corrected from 0.86-0.98 (the
-    # exact-excluded fit) to 0.89-0.98, which is decision_tree_thresholds.csv, the
-    # file of record. The Levenshtein interval, 0.42-0.56, is byte-identical in
-    # both files and was already right.
+    # decision_tree_v2: the BioMedBERT interval is 0.86-0.98, the exact-excluded
+    # fit. Exact matches are Gold by rule and never reach either gate, so the
+    # thresholds are reported from the fit that excludes them; the all-96 fit
+    # gives 0.88-1.00. The Levenshtein interval, 0.42-0.56, is identical in both
+    # fits. Both are hardcoded, so a refit does not update them: check them
+    # against decision_tree_thresholds_exact_excluded.csv after any refit.
     s.full(decision_tree(), tag="E")
     s.save("Figure_2.png")
 
@@ -372,7 +374,7 @@ def decision_tree(width=CANVAS_W - 2 * MARGIN):
     _diamond(d, 900, 160, 500, 150, "Levenshtein ≥ %s ?" % THRESH_LEV,
              "(95% CI 0.42–0.56)")
     _diamond(d, 1500, 390, 520, 150, "BioMedBERT ≥ %s ?" % THRESH_BERT,
-             "(95% CI 0.89–0.98)")
+             "(95% CI 0.86–0.98)")
     _leaf(d, (20, 270, 700, 390), "BRONZE (below Good)")
     _leaf(d, (560, 500, 1240, 620), "SILVER (Good)")
     _leaf(d, (1340, 560, 2020, 680), "GOLD (Excellent)")

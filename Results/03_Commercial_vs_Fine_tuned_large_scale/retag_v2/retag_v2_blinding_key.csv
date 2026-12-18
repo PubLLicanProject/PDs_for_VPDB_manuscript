@@ -1,0 +1,1049 @@
+case_id,triple_id,comparison,PD_1_is_which_arm,PD_2_is_which_arm,arm_a_name,arm_b_name,v1_tag,n_pairs,seed,v1_note
+T0001,SUPP_282,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,mRNA decapping component vs U6 snRNA-associated Sm-like protein; same protein LSM1
+T0002,FINE_043,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,4,20261022,fine-tuned drops the iron-sulfur cluster assembly role and gives only HCF101 protein
+T0003,FINE_241,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the erythrocyte vesicle protein identity in the curator PD
+T0004,FINE_040,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names a cytosine-5 methyltransferase instead of the DNA-3-methyladenine glycosylase
+T0005,SUPP_388,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,exported protein 3 vs EPIC complex component; same protein EXP3
+T0006,SUPP_346,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cell division control protein 6 vs pre-replicative complex component; same protein CDC6
+T0007,SUPP_480,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,component vs subunit; identical meaning for MRB1820
+T0008,FINE_402,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,proteasome-associated deubiquitinase vs ubiquitin carboxyl-terminal hydrolase; same protein USP14
+T0009,FINE_057,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC52 symbol for generic curator boilerplate
+T0010,FINE_202,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,LSM domain-containing protein vs tri-snRNP-associated protein; same protein LSm1
+T0011,FINE_361,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,4,20261022,fine-tuned drops the cohesin complex assignment; same protein SMC1
+T0012,FINE_075,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC45 symbol for generic curator boilerplate
+T0013,SUPP_328,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,bradyzoite formation regulator vs bradyzoite differentiation factor; same protein BFD1
+T0014,SUPP_271,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,stress granule protein vs ZC3H30-interacting protein; same protein described by a different association
+T0015,SUPP_587,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,19 kDa protein vs subunit naming; same protein SRP19
+T0016,SUPP_155,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,GET4 vs GET complex subunit wording; same protein
+T0017,FINE_363,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,5,20261022,fine-tuned drops the quiescin sulfhydryl oxidase identity that the curator PD contains
+T0018,FINE_229,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,DOC2 is a double C2 domain protein; doublecortin is an unrelated domain family
+T0019,SUPP_322,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds spindle pole localisation; same Aurora kinase ARK2
+T0020,SUPP_438,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the kinetochore assignment; same protein SPC24
+T0021,FINE_285,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PWP2 vs U3 snoRNA-associated protein; the same protein under two naming conventions
+T0022,FINE_044,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names an Hsp70-like protein instead of the Fe-S cluster assembly factor HCF101
+T0023,FINE_237,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,2,20261022,BiP is a distinct chaperone from the CREC family calcium-binding protein ERC
+T0024,SUPP_414,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,inner membrane complex protein vs subpellicular network protein; same protein IMC1i
+T0025,FINE_387,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands TFIIA as transcription factor II-A to match the curator wording
+T0026,SUPP_429,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,assembly protein vs transfer protein; same iron-sulfur protein SufA
+T0027,FINE_197,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,rRNA processing protein vs U3 snoRNA-associated protein; same protein UTP4
+T0028,SUPP_189,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,FCP family phosphatase vs NIF-like phosphatase family protein; same protein NIF1
+T0029,FINE_190,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,transducin beta-like protein vs U3 snoRNA-associated protein; same protein UTP13
+T0030,FINE_049,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC24 symbol for generic curator boilerplate
+T0031,FINE_226,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,2,20261022,COX11 is a copper metallochaperone and assembly factor rather than a cytochrome c oxidase subunit
+T0032,SUPP_329,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,TAF1/BDP5 complex component vs bromodomain protein; same protein BDP3
+T0033,SUPP_204,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Lys48-specific vs UBA domain-containing deubiquitinase; same protein TgOTU9
+T0034,SUPP_434,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the artemisinin resistance role and the K10 number; noSUPP gave only kelch protein
+T0035,FINE_310,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the rhoptry biogenesis role for the generic curator wording
+T0036,SUPP_469,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0037,SUPP_065,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,18S rRNA processing helicase vs ATP-dependent RNA helicase; same protein DDX47
+T0038,SUPP_551,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the pseudokinase identity that the curator PD contains
+T0039,FINE_253,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,alveolin vs inner membrane complex protein; same protein IMC1e
+T0040,FINE_058,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC70 symbol for generic curator boilerplate
+T0041,FINE_407,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,the commercial PD names the HOPS and CORVET core role; fine-tuned gives only the generic curator wording for VPS11
+T0042,SUPP_099,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the ortholog qualifier; identical meaning for CBWD1
+T0043,SUPP_207,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the PHD finger identity that the curator PD contains
+T0044,FINE_109,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC58 symbol for generic curator boilerplate
+T0045,SUPP_148,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the BAR domain-like feature; same protein FlabarinL
+T0046,SUPP_078,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ATP-dependent protease vs AAA+ family ATPase; same protein ClpY
+T0047,SUPP_626,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,3,20261022,tyrosine recombinase family integrase vs tyrosine recombinase INT; identical meaning
+T0048,SUPP_390,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,exported protein 3 vs EPIC complex component; same protein EXP3
+T0049,SUPP_114,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytokinesis regulator vs cytoskeleton-associated protein; same protein CAP50
+T0050,SUPP_530,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Inner Membrane Complex component vs photosensitized INA-labeled protein; same protein PhIL1
+T0051,FINE_327,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,small mitochondrial RNA vs ribosomal RNA; fine-tuned matches the curator ribosomal wording
+T0052,FINE_353,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,site-2 protease vs sheddase; the same protein S2P
+T0053,SUPP_135,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the surface-associated role and the ESP17 symbol
+T0054,FINE_322,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry-associated protein vs rhoptry-associated sorting protein; same protein RASP2
+T0055,SUPP_088,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the deadenylase enzymatic function and the CCR4-2 symbol
+T0056,SUPP_184,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that METTL3 is the catalytic subunit of the m6A writer complex
+T0057,SUPP_061,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0058,SUPP_485,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the Class XXII myosin classification
+T0059,SUPP_392,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the female development role that the curator PD contains
+T0060,FINE_096,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC41 symbol for generic curator boilerplate
+T0061,FINE_147,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,2,20261022,fine-tuned names NIP7 instead of the NEDD8-activating enzyme UBA3
+T0062,SUPP_470,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0063,FINE_312,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the secretory organelle trafficking role for the generic curator wording
+T0064,FINE_174,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,3,20261022,fine-tuned expands HoMu as homolog of Musashi but drops the RNA-binding descriptor
+T0065,SUPP_621,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Trailer Hitch homolog vs mRNA stability and translational repression factor; same protein CITH
+T0066,FINE_029,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the CCR4-NOT complex assignment and gives only NOT1 protein
+T0067,FINE_104,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC79 symbol for a generic cysteine-rich zinc finger label
+T0068,SUPP_208,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,transcription factor vs PRE-binding protein; same protein PREBP
+T0069,SUPP_190,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the phosphatase activity and gives only FCP family protein
+T0070,FINE_061,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC18 symbol for generic curator boilerplate
+T0071,SUPP_043,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,blood-stage development regulator vs ApiAP2 transcription factor; same protein AP2-P
+T0072,SUPP_077,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ATP-dependent Clp protease subunit vs AAA+ family ATPase; same protein ClpY
+T0073,SUPP_605,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the full substrate-specific synthase name that matches the curator PD
+T0074,SUPP_394,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,flagellar associated protein vs B-tubule microtubule inner protein; same protein FAP106
+T0075,SUPP_296,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the nuclear localisation; same protein ARP6
+T0076,SUPP_083,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the C-5 sterol desaturase enzyme identity; same protein ERG-3
+T0077,SUPP_306,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the inner kinetochore assignment; same protein AKiT1
+T0078,FINE_249,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,2,20261022,ferlin family protein FER2 vs ferlin 2; identical meaning
+T0079,SUPP_210,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisomal biogenesis factor vs RING ubiquitin ligase; same protein PEX10
+T0080,SUPP_169,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore-associated protein vs kinetochore protein; same protein KKIP5
+T0081,SUPP_257,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocyte-specific protein vs RNA recognition motif-containing protein
+T0082,SUPP_261,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,differentiation repressor kinase vs repressor of differentiation kinase; identical meaning for RDK2
+T0083,SUPP_400,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,other,1,20261022,neither arm names SKI2W; noSUPP says RNA helicase and withSUPP asserts a zinc finger motif; differing domain claims worth checking
+T0084,SUPP_152,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,microneme adhesive protein vs GPI-anchored micronemal antigen; same protein GAMA
+T0085,FINE_337,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,RRB1 and GRWD1 are the same ribosome assembly protein under orthologue naming
+T0086,FINE_169,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the CRZ1 symbol; same calcineurin-responsive factor
+T0087,SUPP_342,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,heavy metal ion transporter vs cation diffusion facilitator family protein; same protein CDF
+T0088,SUPP_046,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ApiAP2 transcription factor vs sporozoite maturation factor; same protein AP2-SP3
+T0089,SUPP_233,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as the polyketide synthase PkdA; withSUPP gives the correct transcription factor
+T0090,FINE_256,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,large subunit ribosomal RNA LSUG vs fragment G; fine-tuned matches the curator wording
+T0091,FINE_012,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the helicase identity that the curator PD contains
+T0092,SUPP_564,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytochrome c oxidase component vs respiratory chain complex 4 associated protein; same protein C4AP2
+T0093,SUPP_449,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the kinetoplastid qualifier that the curator PD contains
+T0094,SUPP_482,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,pellicle-associated motor protein vs the canonical myosin A wording
+T0095,FINE_386,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,mRNA stability regulator vs cytoplasmic and trailer hitch protein; same protein CITH
+T0096,SUPP_304,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the inner kinetochore assignment and the AKiT1 symbol
+T0097,SUPP_314,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs spindle assembly checkpoint protein; same protein AKiT7
+T0098,SUPP_105,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,flagellar protein vs component of motile flagella; same protein CMF10
+T0099,FINE_372,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,BET3 named as the beta-3 subunit of the same TRAPPI complex; identical meaning
+T0100,SUPP_293,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the Arp10/11 subunit assignment and the putative hedge; symbol retained
+T0101,SUPP_479,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,flagellar microtubule inner protein vs kinetoplastid-specific axonemal protein; same protein MC3
+T0102,FINE_119,fine_tuned,finetuned,commercial,commercial,finetuned,pipeline_failure_meta_text,2,20261022,the commercial arm returned a no relevant gene info message; fine-tuned produced a description
+T0103,SUPP_227,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies a tyrosine kinase
+T0104,FINE_324,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,rhoptry-associated secretory vs sorting protein; same protein RASP2
+T0105,SUPP_561,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,succinate dehydrogenase subunit vs respiratory chain complex 2 associated protein; same protein C2AP2
+T0106,SUPP_337,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,cAMP response protein vs DM10 domain-containing protein; functional versus structural description of CARP4
+T0107,SUPP_476,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,meiotic recombinase vs meiotic recombination protein; same protein DMC1
+T0108,FINE_215,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,HapX is a CCAAT-binding transcription factor; the family name replaces the symbol
+T0109,SUPP_635,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP names NEDD8 as a modifier rather than only ubiquitin-like protein
+T0110,SUPP_118,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,4,20261022,DNA mismatch repair protein vs MutS family protein; same protein MSH2-2
+T0111,FINE_304,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,ER-shaping protein vs endoplasmic reticulum morphology protein; same protein SEY1
+T0112,FINE_213,fine_tuned,finetuned,commercial,commercial,finetuned,other,5,20261022,both arms produced the identical PD text yet the tier differs; this is one of the divergent curated-reference pairs
+T0113,SUPP_348,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,pre-replicative complex component vs the canonical cell division control protein 6 wording
+T0114,SUPP_236,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names homocysteine S-methyltransferase which is a different enzyme from the curator adenosylhomocysteinase
+T0115,SUPP_315,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,spindle assembly checkpoint protein vs kinetochore-associated protein; same protein AKiT7
+T0116,SUPP_309,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs CENP-C paralog; same protein AKiT10
+T0117,SUPP_228,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the Pseudo-Orphan family assignment; same pseudokinase
+T0118,SUPP_053,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the DEAD-box family assignment; same helicase DBP1
+T0119,SUPP_283,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP called this a polyketide synthase; withSUPP gives the dehydrogenase identity that matches the curator PD
+T0120,SUPP_499,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the FG-repeat feature; same nucleoporin NUP637
+T0121,SUPP_393,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,female gametocyte development protein vs partner of AP2-FG; same protein PFG
+T0122,FINE_382,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned reduces TRS85 to trafficking protein S85 and drops the TRAPPIII complex
+T0123,SUPP_477,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,meiotic recombination protein vs meiotic recombinase; same protein DMC1
+T0124,FINE_247,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,4,20261022,fine-tuned restores the exosome complex identity that the curator PD contains
+T0125,SUPP_402,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP adds the HPR symbol to the same descriptor
+T0126,SUPP_320,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP restores the thioredoxin identity in the curator PD and adds periplastid localisation
+T0127,FINE_398,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,tyrosine recombinase vs integrase family protein; the same enzyme family
+T0128,SUPP_093,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CAF1/CCR4/NOT complex scaffold vs CCR4-NOT complex subunit; same protein NOT1
+T0129,SUPP_180,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands MCM as minichromosome maintenance complex; same protein
+T0130,FINE_370,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,TRAPPII complex subunit vs trafficking protein particle complex 2-like; same protein
+T0131,SUPP_570,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,withSUPP renames RSA4 to the notchless homolog NLE1; likely the same protein under orthologue naming but the symbol changes
+T0132,SUPP_310,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore-associated vs CENP-C family; same protein AKiT10
+T0133,SUPP_086,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the CCR4 domain and deadenylase identity that the curator PD contains
+T0134,SUPP_042,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0135,SUPP_419,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,IMC is the abbreviated form of inner membrane complex; same protein ISP3
+T0136,SUPP_356,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the COG acronym in full; same protein COG1
+T0137,SUPP_030,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0138,SUPP_372,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,subunit vs assembly factor; same protein ApiCOX14
+T0139,FINE_375,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,TRAPPI complex subunit TRS23; the subunit number differs from the curator PD
+T0140,SUPP_279,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,transducin beta-like protein vs U3 snoRNA-associated protein; same protein UTP13
+T0141,SUPP_011,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the AP2-EXP2 identifier that noSUPP omitted
+T0142,SUPP_223,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,transcriptional regulator vs ribosomal RNA processing regulator; same protein FHL1
+T0143,SUPP_161,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ATP-dependent chromatin remodeler vs chromatin remodeling ATPase; same protein ISWI
+T0144,SUPP_251,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,sigma factor vs sigma subunit; identical meaning for ApSigma
+T0145,SUPP_225,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as an aspyridone biosynthetic cluster protein; withSUPP gives the correct protease inhibitor
+T0146,SUPP_214,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxin vs peroxisomal biogenesis factor; same protein PEX19
+T0147,FINE_010,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,2,20261022,fine-tuned expands PSH as parasite specific helicase; same protein PSH1
+T0148,SUPP_425,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands IMC as inner membrane complex; same protein ISC3
+T0149,FINE_297,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,fine-tuned names the phosphoglucomutase activity in the curator PD rather than a secretion role
+T0150,FINE_349,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,3,20261022,fine-tuned drops the SRP68 symbol
+T0151,SUPP_009,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the repressor role and target gene families; same protein AP2-exp
+T0152,FINE_149,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names a ribosomal protein instead of the NEDD8-conjugating enzyme UBC12
+T0153,SUPP_332,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,epigenetic complex component vs bromodomain-containing protein; same protein BDP4
+T0154,SUPP_016,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,female gametocyte development regulator vs ApiAP2 transcription factor; same protein AP2-FG2
+T0155,FINE_146,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,2,20261022,fine-tuned names a ribosomal protein instead of the NEDD8-activating enzyme UBA3
+T0156,SUPP_008,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the PFL1075w identifier that noSUPP supplied
+T0157,SUPP_044,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,sporogony regulator vs ApiAP2 transcription factor; same protein AP2-SP2
+T0158,FINE_059,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC80 symbol for generic curator boilerplate
+T0159,SUPP_253,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the PAF1 complex assignment; noSUPP gave only a domain description
+T0160,FINE_007,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,symbol changes from UvrD to UDR and the helicase identity is replaced by a generic replication and recombination role
+T0161,SUPP_300,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,anaphase promoting complex subunit vs microgametogenesis regulator; same protein APC3
+T0162,SUPP_121,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,mismatch repair protein vs MutS alpha complex subunit; same protein MSH2-1
+T0163,FINE_251,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,6,20261022,H2B.Z is the concise form of histone H2B variant H2B.Z; same protein
+T0164,SUPP_245,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,Qc SNARE vs Qc-SNARE protein; identical meaning
+T0165,SUPP_026,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ookinete development regulator vs ApiAP2 domain transcription factor; same protein AP2-O
+T0166,FINE_173,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,Musashi homolog vs mRNA-binding protein Musashi; same protein
+T0167,FINE_062,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC21 symbol for generic curator boilerplate
+T0168,SUPP_171,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore-associated protein vs kinetochore protein; same protein KKIP5
+T0169,SUPP_199,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast iron-sulfur cluster assembly protein vs NifU-like scaffold protein; same protein
+T0170,FINE_128,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,fine-tuned reduces to the placeholder conserved protein and trips the Failed rule
+T0171,FINE_038,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names a cytosine-5 methyltransferase instead of the DNA-3-methyladenine glycosylase
+T0172,SUPP_558,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Ras-related protein vs N-myristoylated small GTPase; same protein Rab5b
+T0173,FINE_082,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC57 symbol for generic curator boilerplate
+T0174,SUPP_192,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,NIF-like phosphatase vs FCP family protein phosphatase; the same family under two names
+T0175,SUPP_488,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP expands the MISFIT acronym but drops the formin-related identity in the curator PD
+T0176,SUPP_122,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DNA mismatch repair protein vs MutS alpha complex subunit; same protein MSH6
+T0177,SUPP_559,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Ras-related protein vs small GTPase; same protein RAB5b
+T0178,SUPP_370,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP names the cytochrome bc1 complex subunit rather than only QCR9 family protein
+T0179,FINE_211,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,3,20261022,fine-tuned drops the ATRP symbol
+T0180,SUPP_073,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the helicase SUV3
+T0181,SUPP_350,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,4,20261022,cell division cycle protein 20 vs anaphase-promoting complex activator; same protein CDC20
+T0182,SUPP_501,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a generic secondary metabolite enzyme; withSUPP gives the correct oxidoreductase
+T0183,SUPP_290,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,stage-specific protein description vs WD repeat-containing protein; same protein
+T0184,SUPP_569,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,assembly factor vs assembly protein; identical meaning for RSM22
+T0185,FINE_002,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the 3-hydroxyacyl-CoA dehydratase enzyme identity and gives only protein DEH
+T0186,SUPP_528,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the phospholipid-translocating activity; same protein ATP2
+T0187,FINE_042,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names endonuclease III-like protein instead of the DNA-3-methyladenine glycosylase
+T0188,SUPP_303,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the apicomplexan amino acid transporter identity; noSUPP gave only the symbol
+T0189,SUPP_240,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as an austinol biosynthetic cluster protein; withSUPP gives the correct peroxidase
+T0190,SUPP_038,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0191,FINE_111,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,Zn2Cys6 and C2H2 are different zinc finger classes; the fine-tuned family is wrong
+T0192,SUPP_040,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the AP2-O4 identifier that noSUPP omitted
+T0193,FINE_362,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the quiescin sulfhydryl oxidase identity that the curator PD contains
+T0194,SUPP_550,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the tyrosine kinase-like classification; same protein pTKL
+T0195,SUPP_463,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,male gametocyte surface protein vs red blood cell attachment protein; same protein P230p
+T0196,SUPP_588,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,54 kDa protein vs subunit naming; same protein SRP54
+T0197,SUPP_197,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast iron-sulfur cluster assembly protein vs NifU-like Fe-S cluster transfer protein
+T0198,SUPP_087,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the deadenylase activity but its wording matches the curator PD more closely
+T0199,FINE_214,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned drops the AS symbol; identical meaning
+T0200,SUPP_382,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the ENO symbol; identical meaning
+T0201,FINE_279,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,zygote to ookinete development factor vs palmitoyltransferase; same protein DHHC2
+T0202,SUPP_461,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,membrane fusogen vs gamete fusion protein; same protein HAP2P
+T0203,FINE_118,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,the commercial arm had no identification; fine-tuned names FZC84
+T0204,SUPP_021,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0205,SUPP_108,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the CorA family magnesium transporter identity; noSUPP gave only channel protein
+T0206,SUPP_094,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CAF1/CCR4/NOT complex scaffold vs CCR4-NOT complex subunit; same protein NOT1
+T0207,FINE_014,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,AAA+ family ATPase vs ATP-dependent protease regulatory subunit; same protein ClpY
+T0208,FINE_264,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,5,20261022,fine-tuned drops the class XIV myosin classification; same protein MyoB
+T0209,FINE_390,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned writes beta in full and matches the curator wording; same subunit
+T0210,SUPP_082,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,transcription factor vs transcription regulator; same protein BDF5
+T0211,FINE_316,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry apical surface protein vs rhoptry-associated sorting protein; same protein RASP1
+T0212,FINE_099,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC59 symbol for a generic cysteine-rich zinc finger label
+T0213,FINE_318,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry secretion regulator vs rhoptry-associated sorting protein; same protein RASP2
+T0214,SUPP_231,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0215,FINE_165,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,the curator PD names an NADH flavin oxidoreductase; fine-tuned calls it an FAD-dependent monooxygenase
+T0216,SUPP_502,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave a siderophore biosynthesis association; withSUPP gives the correct oxidoreductase
+T0217,FINE_194,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the UTP21 subunit number
+T0218,SUPP_036,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ookinete development regulator vs ApiAP2 transcription factor; same protein AP2-O3
+T0219,FINE_374,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,TRAPPI complex subunit named by its yeast number; the subunit number differs from the curator PD
+T0220,SUPP_374,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the cyst matrix role and the GRA49 synonym
+T0221,FINE_179,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned calls SIP2 a schizogony-specific protein rather than the SPE2-interacting protein
+T0222,SUPP_119,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,MutS family protein vs DNA mismatch repair protein; same protein MSH2-2
+T0223,FINE_089,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC8 symbol for generic curator boilerplate
+T0224,FINE_369,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,TRAPPII complex subunit vs trafficking protein complex-associated protein 2L; same protein
+T0225,FINE_408,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,VPS11 protein vs the full vacuolar protein sorting-associated wording; same protein
+T0226,FINE_388,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands TFIIA as transcription factor II-A to match the curator wording
+T0227,SUPP_071,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the ATP-dependent qualifier; same helicase SUV3
+T0228,SUPP_446,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the kinetoplastid qualifier that the curator PD contains
+T0229,FINE_009,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands PSH as parasite specific helicase; same protein PSH1
+T0230,FINE_383,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,TRAPPIII complex subunit TRS85 vs subunit 85; identical meaning
+T0231,FINE_294,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops phosphatidic and gives only acid phosphatase
+T0232,SUPP_032,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,withSUPP names AP2-O3 while the curator PD and noSUPP indicate AP2-O2; the identifier is wrong
+T0233,FINE_091,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,C2C2 is not the Zn2Cys6 class; the fine-tuned family is wrong and FZC86 is lost
+T0234,SUPP_222,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave a generic backbone enzyme; withSUPP gives the correct polyketide synthase
+T0235,SUPP_493,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,3,20261022,withSUPP drops the FG-nucleoporin classification; same protein NUP313
+T0236,FINE_348,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,3,20261022,fine-tuned drops the SRP54 symbol
+T0237,SUPP_373,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,hyphal branching regulator vs actin cytoskeleton assembly protein; same protein SLA1
+T0238,SUPP_265,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the STE11-like assignment and the serine/threonine specificity
+T0239,SUPP_203,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,OTU family deubiquitinase vs apicoplast OTU domain-containing protein; same protein TgOTU10
+T0240,SUPP_301,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasite plasma membrane protein vs ApiAT family protein; same protein ApiAT8
+T0241,SUPP_051,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the stator b subunit role and the ICAP2 symbol
+T0242,SUPP_397,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,FTS/HOOK/FHIP complex component vs Fused Toes ortholog; same protein FTS
+T0243,SUPP_104,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the cleavage stimulation factor 64 kDa subunit
+T0244,SUPP_520,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,peroxin is vaguer than the membrane anchor role and than the curator assembly protein wording
+T0245,FINE_397,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,tyrosine recombinase vs integrase; the same enzyme family under two conventional names
+T0246,FINE_277,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only an ookinete development role; fine-tuned names the palmitoyltransferase DHHC2
+T0247,SUPP_620,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Trailer Hitch homolog vs maternal mRNA stabilization factor; same protein CITH
+T0248,SUPP_141,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP expands FACT in full and adds the SPT16 identifier
+T0249,SUPP_584,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the eIF2-alpha abbreviation in full; same enzyme; drops the -P phospho detail
+T0250,FINE_142,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned calls the methyltransferase TpcH an FAD-dependent monooxygenase
+T0251,SUPP_015,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0252,SUPP_278,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands snoRNA as small nucleolar RNA; same protein UTP12
+T0253,FINE_148,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,6,20261022,fine-tuned names a ribosomal protein instead of the NEDD8-activating enzyme UBA3
+T0254,SUPP_624,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,other,1,20261022,noSUPP describes a CCCH zinc finger protein and withSUPP a tripartite motif protein; these are different domain claims and need checking
+T0255,FINE_240,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,8,20261022,fine-tuned drops the ENTH domain and the EpsL symbol
+T0256,SUPP_412,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the inner dynein arm assignment; same protein IC140
+T0257,SUPP_020,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,transcriptional regulator vs gametocytogenesis regulator; same protein AP2-G5
+T0258,SUPP_131,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DNAJ family protein vs Hsp40 homolog; the same chaperone family under two conventional names
+T0259,FINE_365,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,TRS20 is a TRAPPI subunit and not an R-SNARE; the fine-tuned label is wrong
+T0260,SUPP_504,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,palmitoyl-S-acyltransferase vs palmitoyltransferase; synonymous enzyme names for DHHC2
+T0261,SUPP_610,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,thioredoxin vs thioredoxin-like protein; same protein ATrx2
+T0262,SUPP_242,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a penicillin biosynthetic cluster protein; withSUPP gives a transmembrane transporter
+T0263,FINE_340,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,7,20261022,ookinete surface protein vs 6-cysteine protein; same protein PSOP25
+T0264,FINE_343,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,fine-tuned identifies the phosphatase rather than a domain-only description
+T0265,FINE_164,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PHISTc protein vs the full curator exported-protein wording; same protein
+T0266,SUPP_069,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ribosome biogenesis RNA helicase vs ATP-dependent RNA helicase; both arms name DDX27 while the curator names DRS1
+T0267,SUPP_603,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,syntaxin-6 vs trans-Golgi network protein; same protein STX6
+T0268,FINE_152,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the NifU-like scaffold identity that the curator PD contains
+T0269,FINE_153,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned calls the O-methyltransferase TpcA an FAD-dependent monooxygenase
+T0270,SUPP_589,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the SRP9 symbol; same subunit
+T0271,SUPP_234,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names a polyketide synthase or NRPS; withSUPP gives the correct Zn(II)2Cys6 transcription factor
+T0272,FINE_100,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,Zn2Cys6 and C2H2 are different zinc finger classes; the fine-tuned family is wrong and the FZC62 symbol is lost
+T0273,SUPP_049,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,AP2-Q transcription factor vs ApiAP2 transcription factor AP2-Q; same factor
+T0274,FINE_289,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PWP2 homolog UTP1 vs U3 snoRNA-associated protein 1; the same protein
+T0275,SUPP_334,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,EF-hand domain-containing protein vs cAMP response protein; same protein CARP6
+T0276,FINE_239,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,ENTH domain-containing protein vs epsin-like protein; same protein EpsL
+T0277,FINE_025,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4; same protein
+T0278,SUPP_595,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the squalene epoxidase enzyme identity rather than a generic pathway description
+T0279,SUPP_427,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,withSUPP shortens the descriptor but adds the CIR1 symbol; same regulator
+T0280,SUPP_107,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the metal ion transport function; noSUPP gave only channel protein
+T0281,FINE_391,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,TATA-box binding protein associated factor vs transcription initiation factor; same protein TAF10
+T0282,SUPP_399,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the Type II HSP40 chaperone classification although its wording matches the curator PD more closely
+T0283,FINE_354,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the M50 metalloprotease family assignment; same protein S2P
+T0284,FINE_187,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,3,20261022,fine-tuned drops the UTP12 subunit number
+T0285,FINE_155,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the ookinete surface localisation; same protein PIMMS43
+T0286,FINE_170,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the ZAP103 symbol and the transcriptional regulator role
+T0287,FINE_032,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned shortens to cullin-3 which is the curator wording; same protein CUL3
+T0288,SUPP_110,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,sporozoite salivary gland colonization protein vs metal ion transporter; same protein MIT1
+T0289,SUPP_464,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds correct Middle module scaffold detail; same subunit identity
+T0290,FINE_227,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,DOC2 is a double C2 domain protein; doublecortin is an unrelated domain family
+T0291,FINE_216,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,fine-tuned adds the transmembrane descriptor that the curator PD carries; same protein BTP1
+T0292,FINE_037,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,3,20261022,fine-tuned names the replication and repair function rather than a domain-only description of DNA2
+T0293,SUPP_333,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,withSUPP names TAF1 instead of the bromodomain protein BDP5; these are different proteins
+T0294,SUPP_557,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,protein vs GTPase; withSUPP adds the correct enzyme class for Rab7
+T0295,SUPP_517,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the pentatricopeptide repeat identity that the curator PD contains
+T0296,SUPP_193,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,NIF-like vs FCP-like phosphatase; the same family under two names
+T0297,SUPP_367,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the cysteine repeat modular identity that the curator PD contains
+T0298,FINE_394,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,transcription associated factor vs transcription initiation factor; same protein TAF10
+T0299,SUPP_229,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP calls this a biosynthetic backbone enzyme; withSUPP correctly makes it the transcription factor dbaA
+T0300,SUPP_527,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,P4-type ATPase vs aminophospholipid transporter; same protein ATP2
+T0301,SUPP_432,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,artemisinin resistance modulator vs kelch protein; same protein Kelch10
+T0302,SUPP_116,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,hook complex-associated protein vs hook complex protein; same protein CAP62
+T0303,SUPP_004,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasitophorous vacuole membrane formation protein vs micronemal protein; same protein P36
+T0304,SUPP_616,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,withSUPP expands TRAPP in full; same protein TRAPPC2L
+T0305,SUPP_274,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,DNase is the abbreviated form of deoxyribonuclease; same protein TatD
+T0306,FINE_280,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,PSH3 symbol replaced by the trailing number 3; identical meaning
+T0307,FINE_319,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,rhoptry apical surface protein vs rhoptry-associated secretory protein; same protein RASP2
+T0308,FINE_198,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,UTP7 and WDR46 are the same protein under orthologue naming
+T0309,FINE_236,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,2,20261022,BiP is a distinct chaperone from the CREC family calcium-binding protein ERC
+T0310,SUPP_440,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs NDC80 complex subunit; same protein SPC24
+T0311,SUPP_160,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ATP-dependent chromatin remodeler vs chromatin remodeling ATPase; same protein ISWI
+T0312,FINE_290,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PhLP3 and TXNDC9 are the same thioredoxin-like protein under orthologue naming
+T0313,SUPP_224,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a biosynthetic gene cluster protein; withSUPP identifies a transmembrane transporter
+T0314,SUPP_441,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,kinetochore protein vs NDC80 kinetochore complex component; same protein SPC24
+T0315,SUPP_533,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP specifies that this is a splicing factor; same protein SLU7
+T0316,FINE_046,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC10 symbol for generic curator boilerplate
+T0317,FINE_255,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,knowpain-3 vs papain-like cysteine protease 3; the knowpains are papain-family proteases
+T0318,FINE_178,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned calls SIP2 a subtelomere binding protein rather than the SPE2-interacting protein
+T0319,FINE_045,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names an Hsp70-like protein instead of the Fe-S cluster assembly factor HCF101
+T0320,SUPP_127,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,chromatin regulator vs chromatin-binding protein; essentially the same description
+T0321,FINE_381,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,the commercial PD names the TRAPPIII complex; fine-tuned gives only the generic curator wording
+T0322,SUPP_418,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,IMC is the abbreviated form of inner membrane complex; same protein ISP1
+T0323,SUPP_066,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only DExD/H-box family protein; withSUPP identifies the helicase DDX47
+T0324,SUPP_321,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast-minus IPP-rescued naming vs apicoplast biogenesis protein; same protein AMR4
+T0325,FINE_286,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PWP2 and UTP1 are the same U3 snoRNA-associated protein under two naming conventions
+T0326,SUPP_217,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisomal biogenesis protein vs AAA-type ATPase; same protein PEX6
+T0327,FINE_287,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names WDR1 instead of periodic tryptophan protein 2
+T0328,SUPP_361,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,withSUPP moves to the canonical cullin-1 wording used by the curator
+T0329,SUPP_048,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,regulator vs factor; identical meaning for AP2-SP3
+T0330,FINE_185,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,trypacidin biosynthesis transcription factor TpcE vs trypacidin cluster transcription factor E; identical meaning
+T0331,SUPP_472,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0332,SUPP_212,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisome division factor vs peroxisome proliferation protein; same protein PEX11b
+T0333,SUPP_622,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,Trailer Hitch homolog vs mRNA stability regulator; same protein CITH
+T0334,SUPP_268,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the word protein from protein kinase; identical meaning
+T0335,SUPP_120,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,mismatch repair protein vs MutS family protein; same protein MSH2-1
+T0336,SUPP_259,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,RNA-binding protein vs regulator of ESAG9-1; same protein REG9.1
+T0337,SUPP_027,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,oocyst development regulator vs ApiAP2 transcription factor; same protein AP2-O2
+T0338,SUPP_364,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cullin-1 vs SCF ubiquitin ligase complex subunit; same protein CUL1
+T0339,SUPP_454,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,liver merozoite vs liver-stage merozoite; same protein and essentially identical wording
+T0340,SUPP_250,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the cytosine methyltransferase activity that the curator PD contains
+T0341,FINE_018,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the transcription factor role; same protein ZNF3
+T0342,SUPP_403,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the heptatricopeptide repeat description that the curator PD contains
+T0343,FINE_276,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only a zygote transformation role; fine-tuned names the palmitoyltransferase DHHC2
+T0344,FINE_186,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned says small nuclear ribonucleoprotein rather than small nucleolar RNA; these are different complexes
+T0345,FINE_300,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,2,20261022,fine-tuned names the splicing factor CWC2 instead of polyadenylation factor subunit 2
+T0346,SUPP_489,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,3,20261022,withSUPP drops the FG-nucleoporin classification; same protein NUP138
+T0347,FINE_158,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PHISTa protein vs the full curator exported-protein wording; same protein
+T0348,FINE_350,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,5,20261022,68 kDa protein vs subunit 68; same protein SRP68
+T0349,SUPP_215,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisomal biogenesis protein vs Pex4 membrane anchor protein; same protein PEX22
+T0350,SUPP_450,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that this is a fragment which matches the curator PD
+T0351,SUPP_056,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only DEAD box family protein; withSUPP identifies the helicase DDX1
+T0352,FINE_235,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,3,20261022,CREC family protein vs endoplasmic reticulum chaperone; same protein ERC
+T0353,SUPP_146,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds Cajal body localisation; same protein fibrillarin2
+T0354,SUPP_156,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the ookinete descriptor that the curator PD contains
+T0355,FINE_066,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC30 symbol for generic curator boilerplate
+T0356,SUPP_031,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the AP2-O2 identifier that noSUPP omitted
+T0357,SUPP_132,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,RNA-binding protein vs mRNA stability regulator; same protein DRBD3
+T0358,FINE_138,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,LisH domain vs lissencephaly type-1-like protein; the same domain under two names
+T0359,FINE_130,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,guided entry of tail-anchored proteins vs protein transport protein; same protein GET4
+T0360,SUPP_543,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocyte development regulator vs PP2C family protein phosphatase; same protein PPM2
+T0361,SUPP_241,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies a transmembrane transporter
+T0362,FINE_230,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the TpcL symbol; same anthrone oxidase
+T0363,SUPP_134,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the membrane localisation; same protein ESP1
+T0364,SUPP_572,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ookinete surface protein vs ookinete maturation factor; same protein PSOP25
+T0365,SUPP_165,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ribosome biogenesis factor vs small subunit processome component; same protein KRR1
+T0366,FINE_193,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,2,20261022,fine-tuned expands snoRNA as small nucleolar RNA to match the curator wording; same protein UTP21
+T0367,SUPP_387,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,exported protein vs EPIC complex component; same protein EXP3
+T0368,SUPP_490,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,5,20261022,withSUPP drops the FG-nucleoporin classification; same protein NUP205
+T0369,SUPP_023,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,heterochromatin-associated protein vs AP2 domain transcription factor; same protein AP2-HC
+T0370,SUPP_187,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the proton-translocating mechanism; same enzyme NTH
+T0371,FINE_026,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4; same protein
+T0372,FINE_166,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the PDR802 symbol and the binuclear cluster classification
+T0373,FINE_081,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC55 symbol for generic curator boilerplate
+T0374,SUPP_216,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the peroxisomal localisation present in noSUPP and in the curator PD
+T0375,SUPP_413,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,2,20261022,withSUPP drops the inner membrane complex identity that the curator PD contains
+T0376,FINE_357,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,site-2 protease vs sheddase; the same protein S2P
+T0377,FINE_225,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,COX11 is a copper metallochaperone and assembly factor rather than a cytochrome c oxidase subunit
+T0378,SUPP_164,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands IP7 kinase in full; note the curator says heptakisphosphate and withSUPP hexakisphosphate which are the product and substrate conventions
+T0379,SUPP_072,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the mitochondrial degradosome context; same helicase SUV3
+T0380,FINE_314,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,reticulocyte binding-like protein NBPXa vs reticulocyte binding protein homologue alpha; same protein
+T0381,SUPP_125,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP narrows to exonuclease and drops the replication helicase/nuclease description in the curator PD
+T0382,FINE_182,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,7,20261022,a SWIB/MDM2 domain-containing protein is not the E3 ligase MDM2 itself
+T0383,SUPP_404,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,H2A.Z is the concise form of histone H2A variant H2A.Z; same protein
+T0384,SUPP_067,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0385,SUPP_294,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,actin-related protein vs H2A.Z deposition factor; same protein ARP4
+T0386,SUPP_519,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisome biogenesis factor vs peroxisomal membrane protein; same protein PEX16
+T0387,SUPP_103,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,withSUPP renames CFAP44 to component of motile flagella 7 and drops the symbol; identity label changes
+T0388,FINE_334,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,3,20261022,ribosome assembly protein RSA4 vs notchless homolog; the same protein under orthologue naming
+T0389,FINE_400,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,3,20261022,tyrosine recombinase family integrase vs integrase; same enzyme
+T0390,SUPP_277,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,RpdA-interacting vs histone deacetylase complex component; same protein DepA
+T0391,SUPP_593,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the SKA acronym in full; same protein SKA3
+T0392,FINE_033,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,nicotinate utilization regulator vs nitrogen source-inducible transcription factor; same protein HxnR
+T0393,SUPP_249,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the cytosine-5 methyltransferase activity; noSUPP gave only NSUN family protein
+T0394,FINE_001,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the histone mark reader role; same protein 14-3-3I
+T0395,SUPP_019,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocytogenesis regulator vs AP2 domain transcription factor; same protein AP2-G3
+T0396,FINE_305,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,kelch domain-containing phosphatase PPKL vs protein phosphatase K-L; identical meaning
+T0397,SUPP_102,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,centrosomal protein vs basal body protein; same protein CEP120B
+T0398,SUPP_623,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,Trailer Hitch homolog vs translational repressor; same protein CITH
+T0399,SUPP_478,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,motility-associated protein vs kinetoplastid-specific flagellar protein; same protein MC15
+T0400,FINE_005,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names AP2-SP2 while the curator PD is AP2-LT; the identifier is wrong
+T0401,SUPP_176,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the casein kinase 1 delta-like classification; same protein TbLBPK2
+T0402,SUPP_211,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisome division protein vs peroxisomal membrane protein; same protein PEX11a
+T0403,SUPP_495,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the transmembrane domain; same nucleoporin NUP390
+T0404,FINE_410,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,4,20261022,the commercial PD names the HOPS and CORVET core role; fine-tuned gives only the generic curator wording for VPS16
+T0405,SUPP_560,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,small GTPase vs Ras-related protein; same protein Rab5B
+T0406,SUPP_029,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the macrogametocyte association and the transcription factor role
+T0407,SUPP_465,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds correct Middle module scaffold detail; same subunit identity
+T0408,SUPP_375,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,same symbol MRE11 but withSUPP calls it a transcriptional regulator rather than a DSB repair protein; the ascribed function looks wrong or paper-specific
+T0409,FINE_129,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the tail-anchored protein entry function and gives only protein GET2
+T0410,SUPP_150,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the radial spoke identity that matches the curator PD
+T0411,SUPP_546,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,protein phosphatase M family vs PP2C family; the same family under two conventional names
+T0412,FINE_093,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC15 symbol for a generic cysteine-rich zinc finger label
+T0413,FINE_133,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,guided entry of tail-anchored proteins vs protein transport protein; same protein GET4
+T0414,FINE_283,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,periodic tryptophan protein 1 homolog vs pre-rRNA-processing protein; same protein PWP1
+T0415,SUPP_406,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands to histone H2A variant H2A.Z; same protein
+T0416,SUPP_149,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,flagella connector protein vs old flagellum zone protein; same protein FCP3
+T0417,SUPP_628,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,de-ubiquitinase vs ubiquitin carboxyl-terminal hydrolase; same protein UBP1
+T0418,SUPP_054,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0419,SUPP_376,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,double-strand break repair nuclease vs double-strand break repair protein; same protein MRE11
+T0420,FINE_392,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,fine-tuned adopts the curator TFIID subunit 10 wording; same protein TAF10
+T0421,SUPP_617,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,4,20261022,component vs subunit; identical meaning for BET3
+T0422,SUPP_195,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the RNA polymerase II CTD substrate; same phosphatase NIF4
+T0423,FINE_355,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,site-2 protease vs sheddase; the same protein S2P
+T0424,SUPP_326,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,4,20261022,autophagy-related protein vs phosphatidylinositol 3-phosphate binding protein; same protein ATG18
+T0425,FINE_039,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names a cytosine-5 methyltransferase instead of the DNA-3-methyladenine glycosylase
+T0426,SUPP_416,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,subpellicular network protein vs inner membrane complex protein; same protein IMC1i
+T0427,FINE_121,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the GAT201 symbol and the DNA-binding regulator description
+T0428,SUPP_111,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,regulator vs transcription factor; same protein HxnR
+T0429,SUPP_206,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a generic secondary metabolite enzyme; withSUPP gives the correct cyclase
+T0430,FINE_220,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the alveolate-specific qualifier; same centrin
+T0431,SUPP_037,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,AP2 domain transcription factor vs oocyst development regulator; same protein AP2-O4
+T0432,SUPP_500,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP called this a prenyltransferase; withSUPP gives the oxidoreductase identity that matches the curator PD
+T0433,FINE_135,fine_tuned,finetuned,commercial,commercial,finetuned,pipeline_failure_meta_text,1,20261022,the commercial arm returned a no relevant gene info message; the fine-tuned answer is also wrong for a GET4 gene
+T0434,SUPP_459,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,gamete fusion protein vs gamete fusogen; identical meaning for HAP2P
+T0435,SUPP_106,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the CorA-like Mg2+ transporter identity; noSUPP gave only channel
+T0436,SUPP_365,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the transcriptional qualifier; same protein CYC9
+T0437,SUPP_170,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs kinetochore-associated protein; same protein KKIP5
+T0438,FINE_338,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,ribosome assembly protein vs pre-rRNA-processing protein; same protein RRB1
+T0439,FINE_063,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC22 symbol for generic curator boilerplate
+T0440,FINE_232,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the microtubule plus-end tracking description; same protein EB1
+T0441,FINE_341,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the ookinete surface localisation; same protein PSOP25
+T0442,FINE_168,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the CRZ1 symbol; same calcineurin-responsive factor
+T0443,FINE_352,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,5,20261022,signal recognition particle 9 kDa protein vs signal recognition particle 9; identical meaning
+T0444,SUPP_573,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,2,20261022,withSUPP drops the mitochondrial localisation; same protease HTRA2
+T0445,SUPP_452,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,withSUPP adds the Plasmodium qualifier; otherwise identical wording
+T0446,FINE_030,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,calcium-responsive regulator vs zinc finger C2H2-type protein; same protein ZipD
+T0447,SUPP_062,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,60S ribosome biogenesis protein vs ATP-dependent RNA helicase; same protein DDX27
+T0448,FINE_295,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the SEC14-1 symbol; otherwise the same transfer protein
+T0449,SUPP_471,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0450,SUPP_599,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,structural maintenance of chromosomes protein vs condensin complex subunit; same protein SMC4
+T0451,FINE_248,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,putative RNA helicase vs female development protein; fine-tuned matches the curator wording for FD1
+T0452,FINE_106,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC85 symbol for a generic cysteine-rich zinc finger label
+T0453,SUPP_473,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0454,SUPP_395,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,flagellar associated protein vs B-tubule microtubule inner protein; same protein FAP45
+T0455,SUPP_380,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP replaces the canonical endonuclease V identity with the vaguer ribonuclease
+T0456,SUPP_338,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytokinesis regulator vs CAMK family protein kinase; same protein
+T0457,FINE_114,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the conidiation role and the FZC25 symbol for generic curator boilerplate
+T0458,SUPP_230,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,3,20261022,noSUPP had no identification; withSUPP identifies the Zn(II)2Cys6 transcription factor
+T0459,SUPP_513,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasitophorous vacuolar protein vs EPIC complex component; same protein PV2
+T0460,SUPP_095,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CCR4-associated factor 1 vs CCR4-NOT transcription complex subunit 1; same protein NOT1
+T0461,SUPP_580,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that the kinase is exported; same protein FIKK4.2
+T0462,SUPP_460,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,gamete membrane fusion protein vs gamete fusion protein; identical meaning for HAP2P
+T0463,SUPP_138,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the GPI-anchored surface protein ESP7
+T0464,SUPP_420,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,IMC is the abbreviated form of inner membrane complex; same protein ISP3
+T0465,FINE_270,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the MISFIT symbol; otherwise the same formin-like protein
+T0466,SUPP_254,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CUGBP Elav-like family protein vs RRM domain-containing RNA-binding protein
+T0467,SUPP_602,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,syntaxin-6 vs trans-Golgi network SNARE protein; same protein STX6
+T0468,SUPP_248,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the m5C specificity and gives only RNA methyltransferase
+T0469,FINE_298,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,the commercial PD names a maternal mRNA storage component; fine-tuned gives the correct phosphoglycerate mutase
+T0470,SUPP_281,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP renames to the WDR46 orthologue and drops the U3 snoRNA association in the curator PD
+T0471,FINE_228,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,DOC2 is a double C2 domain protein; doublecortin is an unrelated domain family
+T0472,FINE_336,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,3,20261022,ribosome assembly protein RSA4 vs notchless homolog; same protein under orthologue naming
+T0473,SUPP_002,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,6-cys protein family protein vs 6-cysteine domain protein; identical meaning for P12p
+T0474,FINE_123,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names an O-fucosyltransferase instead of the GDP-fucose GMP antiporter
+T0475,FINE_004,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,4,20261022,fine-tuned adds the AP2-I identifier that the commercial PD omitted
+T0476,FINE_269,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned calls MISFIT a meiotic DNA replication initiation protein rather than a formin-like protein
+T0477,FINE_221,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,6,20261022,CPSF73 symbol retained; pre-mRNA-splicing factor is a loose but related label for a 3-prime processing factor
+T0478,SUPP_005,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasitophorous vacuole membrane formation protein vs micronemal protein; same protein P52
+T0479,FINE_136,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,3,20261022,ATP-dependent chromatin remodeler vs chromatin remodeling protein; same protein ISWI
+T0480,SUPP_607,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast thioredoxin vs plastid-targeted thioredoxin-like protein; same protein ATrx1
+T0481,FINE_031,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,the curator PD is cold sensitive for fermentation protein 1; fine-tuned invents a cell surface fusion protein
+T0482,SUPP_060,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the ATP-dependent qualifier; same helicase DDX1
+T0483,SUPP_335,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the axonemal protein CARP8
+T0484,FINE_160,fine_tuned,commercial,finetuned,commercial,finetuned,other,1,20261022,fine-tuned reproduces the curator wording but appends unknown function which trips the Failed rule; a rule artefact rather than a worse description
+T0485,FINE_335,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,ribosome assembly protein 4 vs notchless-like protein 1; same protein under orthologue naming
+T0486,FINE_379,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,the commercial PD names the TRAPPIII complex; fine-tuned gives only the generic curator wording
+T0487,FINE_330,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only a generic mitochondrial RNA; fine-tuned identifies the 23S-like fragment
+T0488,FINE_364,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,BET5 is a TRAPPI subunit and not a prenyltransferase complex subunit
+T0489,FINE_103,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC77 symbol for generic curator boilerplate
+T0490,FINE_231,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the plus-end tracking description; same protein EB1
+T0491,FINE_399,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,tyrosine recombinase INT vs integrase tyrosine recombinase; same enzyme
+T0492,SUPP_525,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned reviewer commentary rather than a product description
+T0493,SUPP_025,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,liver stage development regulator vs ApiAP2 transcription factor; same protein AP2-L
+T0494,SUPP_280,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,WD40 repeat protein vs U3 snoRNA-associated protein; same protein UTP4
+T0495,FINE_019,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4 but drops the deadenylase activity
+T0496,FINE_346,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only a domain description; fine-tuned identifies the phosphatase in the curator PD
+T0497,FINE_022,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,4,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4; same protein
+T0498,SUPP_522,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the Pex4 membrane anchor role; same protein PEX22
+T0499,SUPP_458,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,male development protein vs sex ratio regulator; same protein MD3
+T0500,SUPP_386,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP restores the exosome exoribonuclease identity that the curator PD contains
+T0501,SUPP_542,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the 2C family assignment; same protein PPM1
+T0502,SUPP_594,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,centriolar protein vs basal body assembly protein; same protein SAS-6
+T0503,SUPP_474,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0504,SUPP_343,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the cation diffusion facilitator family assignment rather than generic membrane transport
+T0505,SUPP_177,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the lapatinib-binding identity; noSUPP gave only protein kinase
+T0506,SUPP_509,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,zygote to ookinete development factor vs the canonical palmitoyltransferase wording
+T0507,SUPP_457,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP shortens to transporter and drops the major facilitator superfamily assignment
+T0508,FINE_117,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,the commercial arm had no identification; fine-tuned names FZC16
+T0509,SUPP_128,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the cysteinyl-D-valine synthetase identity which matches the curator PD
+T0510,SUPP_289,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,WDR8 symbol replaced by the trailing number 8; identical meaning
+T0511,FINE_358,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the Maurer's cleft localisation; same protein SEMP1
+T0512,SUPP_423,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands IMC as inner membrane complex and adds the ISC3 symbol
+T0513,SUPP_505,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,palmitoyltransferase vs palmitoyl-S-acyltransferase; synonymous enzyme names for DHHC2
+T0514,FINE_199,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,UTP7 and WDR46 are the same protein under orthologue naming
+T0515,FINE_110,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC28 symbol for a generic zinc finger label
+T0516,SUPP_173,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave a generic biosynthetic protein; withSUPP gives the correct kynurenine formamidase
+T0517,FINE_145,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,fine-tuned names the monooxygenase activity that the curator PD gives; same protein TpcG
+T0518,SUPP_354,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP shortens to the canonical concavin wording used by the curator
+T0519,SUPP_317,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs CENP-C paralog; same protein AKiT9
+T0520,SUPP_209,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands PRE as Plasmodium Responsive Element; same protein PREBP
+T0521,SUPP_484,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the Class XXII myosin classification
+T0522,SUPP_362,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cullin-1 vs SCF ubiquitin ligase complex subunit; same protein CUL1
+T0523,FINE_156,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the GPI-anchored surface localisation; same protein PIMMS43
+T0524,SUPP_526,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the phospholipid-translocating activity; same protein ATP2
+T0525,FINE_344,fine_tuned,finetuned,commercial,commercial,finetuned,other,1,20261022,fine-tuned identifies a phosphatase but calls it a cysteine protein phosphatase which does not match the curator CPPED1
+T0526,FINE_325,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,RPR2 and RPP21 are the same RNase P subunit under orthologue naming
+T0527,FINE_083,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC60 symbol for generic curator boilerplate
+T0528,FINE_069,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC33 symbol for generic curator boilerplate
+T0529,FINE_415,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,the commercial PD names the HOPS/CORVET tethering complex; fine-tuned gives only the generic curator wording for VPS33
+T0530,SUPP_538,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds inner mitochondrial membrane localisation; same protein MPV17
+T0531,FINE_107,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC87 symbol for generic curator boilerplate
+T0532,SUPP_129,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a microperfuranone biosynthetic cluster protein; withSUPP gives a dipeptide transporter
+T0533,FINE_023,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4; same protein
+T0534,SUPP_109,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the CorA-like Mg2+ transporter identity; noSUPP gave only channel protein
+T0535,FINE_175,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,subtelomeric heterochromatin-associated protein vs SPE2-binding protein; same protein SIP2
+T0536,FINE_245,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,RNA exosome-associated exoribonuclease vs exosome complex component; same protein RRP6
+T0537,FINE_278,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,zygote development protein vs palmitoyltransferase; same protein DHHC2
+T0538,FINE_401,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,tyrosine recombinase family integrase vs integrase family protein; same enzyme
+T0539,FINE_116,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,conidiation required transcription factor CONx1 written out in full; identical meaning
+T0540,SUPP_630,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the peroxisomal localisation; same enzyme PEX4
+T0541,FINE_108,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the Zn2Cys6 class and the TRA1 identity
+T0542,FINE_313,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,microneme protein vs reticulocyte binding protein homologue; same protein NBPXb
+T0543,SUPP_468,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0544,FINE_234,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,CREC family protein vs endoplasmic reticulum calcium-binding protein; same protein ERC
+T0545,SUPP_022,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0546,SUPP_183,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,N6-adenosine-methyltransferase subunit vs m6A writer complex subunit; same protein METTL14
+T0547,SUPP_299,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,anaphase promoting complex subunit vs centriolar plaque-associated protein; same protein APC3
+T0548,FINE_183,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names a SWI/SNF chromatin regulator rather than a SWIB/MDM2 domain protein
+T0549,SUPP_492,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,FG repeat-containing protein vs nucleoporin; same protein NUP313
+T0550,FINE_024,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4; same protein
+T0551,SUPP_286,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,UPF1-related helicase vs VSG exclusion complex component; same protein VEX2
+T0552,SUPP_625,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,trophozoite exported protein vs Maurer's cleft protein; same protein TEX1
+T0553,SUPP_435,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the artemisinin resistance role and the K10 number plus the putative hedge
+T0554,FINE_072,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,fine-tuned keeps the C39 subfamily identifier under a different naming convention
+T0555,SUPP_323,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,autophagy cargo recognition protein vs selective autophagy cargo receptor; same protein ATG11
+T0556,SUPP_292,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,symbol changes from ALP3 to Arp10/11; likely the same actin-like dynactin component under different naming but not certain
+T0557,FINE_368,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,TRAPPII complex component Tca17 vs trafficking protein particle complex subunit 2L; same protein
+T0558,FINE_067,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC31 symbol for generic curator boilerplate
+T0559,FINE_053,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC11 symbol for generic curator boilerplate
+T0560,SUPP_159,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a polyketide synthase; withSUPP gives the correct nucleotidase
+T0561,SUPP_358,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,4,20261022,withSUPP adds the copper substrate; noSUPP gave only channel protein
+T0562,FINE_131,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the tail-anchored protein entry function and gives only protein GET4
+T0563,FINE_078,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC50 symbol for generic curator boilerplate
+T0564,FINE_259,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names the helicase DDX27 instead of the mRNA-decapping enzyme subunit DCP1
+T0565,SUPP_611,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds apicoplast localisation; same protein ATrx2
+T0566,SUPP_147,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the microtubule-severing activity and gives only AAA ATPase
+T0567,SUPP_521,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the ubiquitin-conjugating enzyme anchor role; same protein PEX22
+T0568,SUPP_532,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a domain description; withSUPP identifies the splicing factor RBM22
+T0569,SUPP_033,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ookinete development regulator vs ApiAP2 transcription factor; same protein AP2-O3
+T0570,FINE_079,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC51 symbol for generic curator boilerplate
+T0571,FINE_333,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only a generic processing intermediate; fine-tuned identifies the 26t fragment
+T0572,SUPP_377,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,3,20261022,withSUPP adds that the repair is of double-strand breaks; same protein MRE11
+T0573,SUPP_514,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,parasitophorous vacuole protein vs EPIC complex component; same protein PV2
+T0574,SUPP_541,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the kinetochore association; noSUPP gave only STU2 family protein
+T0575,FINE_191,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,8,20261022,homolog UTP15 vs the curator numbered wording; same protein
+T0576,FINE_050,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC5 symbol for generic curator boilerplate
+T0577,SUPP_151,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the dual GPI-MT-III and GPI-MT-IV activity finding
+T0578,FINE_034,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands PSH as parasite specific helicase; same protein PSH3
+T0579,FINE_332,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,the commercial PD gave only a generic mitochondrial RNA; fine-tuned identifies the 25t fragment
+T0580,SUPP_491,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,nuclear pore complex protein and nucleoporin are synonymous; same protein NUP221
+T0581,SUPP_597,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cohesin complex subunit vs structural maintenance of chromosomes protein; same protein SMC1
+T0582,SUPP_547,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apical polarity protein vs protein tyrosine phosphatase; same protein PTP1
+T0583,FINE_219,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,cytoskeleton factor vs cell wall and biogenesis-related protein; same protein Sla2
+T0584,FINE_293,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,PhLP3 and TXNDC9 are the same thioredoxin-like protein under orthologue naming
+T0585,FINE_206,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,WDR8 symbol replaced by the trailing number 8; identical meaning
+T0586,SUPP_600,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,structural maintenance of chromosomes protein vs condensin complex subunit; same protein SMC4
+T0587,FINE_087,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC71 symbol for generic curator boilerplate
+T0588,SUPP_579,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the serine/threonine specificity; same kinase FIKK13
+T0589,SUPP_336,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,PDE inhibitor sensitivity protein vs cAMP response protein; same protein CARP4
+T0590,SUPP_098,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the CBWD1 orthologue assignment and the putative hedge
+T0591,SUPP_475,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,merozoite-specific protein vs megakaryocyte stimulating factor; same protein MSF
+T0592,FINE_351,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,signal recognition particle protein vs subunit 68; same protein SRP68
+T0593,SUPP_039,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ApiAP2 family transcriptional regulator vs AP2 domain-containing transcription factor
+T0594,FINE_210,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry neck protein vs apical asparagine-rich protein; fine-tuned matches the curator wording
+T0595,SUPP_512,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasitophorous vacuolar protein vs EPIC complex component; same protein PV2
+T0596,FINE_163,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the erythrocyte cytoskeleton association and the PfD80 identity
+T0597,SUPP_531,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Inner Membrane Complex component vs photosensitized INA-labeled protein; same protein PHIL1
+T0598,SUPP_360,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP restores the copper transporter identity that the curator PD contains
+T0599,FINE_274,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,nuclear pore complex protein and nucleoporin are synonymous; same protein NUP434
+T0600,FINE_068,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,C2H2 is not the Zn2Cys6 class; the fine-tuned family is wrong and FZC32 is lost
+T0601,SUPP_627,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,subunit 1 replaced by the AOS1 symbol; identical meaning
+T0602,FINE_261,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,cyst wall protein vs microneme associated antigen; same protein MCP3
+T0603,SUPP_113,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytoskeleton-associated protein vs cleavage furrow positioning protein; same protein CAP46
+T0604,FINE_188,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,4,20261022,fine-tuned expands snoRNA as small nucleolar RNA to match the curator wording; same protein UTP12
+T0605,SUPP_124,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the PMS acronym as postmeiotic segregation increased; same protein but loses the mismatch repair wording
+T0606,SUPP_219,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names adenylosuccinate lyase which is a different enzyme from the curator carboxylase
+T0607,SUPP_174,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,3,20261022,withSUPP gives the full O-phosphoseryl-tRNA(Sec) substrate that matches the curator PD
+T0608,FINE_233,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,BiP is a distinct chaperone from the CREC family calcium-binding protein ERC
+T0609,FINE_189,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the UTP13 subunit number
+T0610,SUPP_433,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the Kelch beta-propeller domain and the K10 number; noSUPP gave only kelch protein
+T0611,SUPP_064,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,ribosome biogenesis protein vs ATP-dependent RNA helicase; same protein DDX27
+T0612,SUPP_378,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the dynein light chain identity that the curator PD contains
+T0613,FINE_140,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,5,20261022,LisH domain vs lissencephaly type-1-like protein; LisH is the lissencephaly type-1-like helical domain
+T0614,FINE_260,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,6,20261022,fine-tuned drops the mitochondrial localisation and the MFR3 symbol
+T0615,SUPP_243,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,loses the Qa/syntaxin classification but gains endosome/lysosome localisation; roughly equal information
+T0616,SUPP_355,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names a merozoite organizing protein; withSUPP correctly gives the condensin subunit
+T0617,FINE_250,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry secretion regulator vs ferlin 2; same protein FER2
+T0618,SUPP_537,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,3,20261022,CPH1 symbol replaced by the trailing number 1; identical meaning
+T0619,SUPP_101,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,neither arm matches the curator calcium-dependent protein kinase 1; both call CPK1 a MAPK pathway kinase and this needs checking
+T0620,FINE_122,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the AreA symbol and the GATA family and mislabels it a zinc finger factor
+T0621,SUPP_385,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the exosome exonuclease identity that the curator PD contains
+T0622,SUPP_347,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,pre-replicative complex assembly factor vs the canonical cell division control protein 6 wording
+T0623,FINE_011,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,8,20261022,fine-tuned expands PSH as parasite specific helicase; same protein PSH1
+T0624,FINE_017,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,hyphal development regulator vs C2H2 zinc finger protein; same protein ZNF2
+T0625,SUPP_439,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs NDC80 complex component; same protein SPC24
+T0626,SUPP_182,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,N-acetyltransferase vs GNAT family acetyltransferase; same enzyme
+T0627,FINE_134,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,guided entry of tail-anchored proteins pathway protein vs protein transport protein; same protein GET4
+T0628,FINE_181,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,a SWIB/MDM2 domain-containing protein is not the E3 ligase MDM2 itself
+T0629,FINE_056,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC47 symbol for generic curator boilerplate
+T0630,SUPP_340,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the carbonic anhydrase-related identity present in the curator PD for a localisation description
+T0631,SUPP_163,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,filament formation protein vs spore-enriched protein; same protein ISP1
+T0632,FINE_385,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,Trailer Hitch homolog vs cytoplasmic mRNA-binding protein; same protein CITH
+T0633,SUPP_567,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,tRNA processing enzyme vs protein-only RNase P; same protein PRORP1
+T0634,FINE_395,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,TFIID subunit vs transcription initiation factor; same protein TAF7
+T0635,FINE_003,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,fine-tuned adds the AP2-I identifier that the commercial PD omitted
+T0636,FINE_125,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops to the placeholder conserved protein and loses the GET complex subunit identity
+T0637,FINE_041,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,5,20261022,fine-tuned names a cytosine-5 methyltransferase instead of the DNA-3-methyladenine glycosylase
+T0638,SUPP_568,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that the fragment is an unassigned ribosomal RNA; same RNA15
+T0639,FINE_306,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,kelch domain-containing phosphatase PPKL vs protein phosphatase K-L; identical meaning
+T0640,SUPP_544,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP loses the identification entirely and returns hypothetical protein
+T0641,FINE_254,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,knowpain-1 vs falcipain-like protease KP1; the same protease under two conventional names
+T0642,SUPP_220,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,conserved exported protein vs HYP11 family exported protein; same protein
+T0643,SUPP_140,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,same symbol BOT1 but withSUPP calls it a cell wall maintenance protein rather than a mitochondrial regulator; the ascribed role conflicts with the curator PD
+T0644,SUPP_262,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,SAP domain-containing protein vs metacyclic expression site silencing factor; same protein SAP
+T0645,FINE_085,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC68 symbol for generic curator boilerplate
+T0646,SUPP_494,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the transmembrane domain; same nucleoporin NUP390
+T0647,SUPP_510,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the complex subunit assignment; same kinase PanK1
+T0648,SUPP_515,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,parasitophorous vacuole protein vs EPIC complex component; same protein PV2
+T0649,SUPP_396,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,folate transporter vs p-aminobenzoic acid transporter; same protein FT1 with a different substrate emphasis
+T0650,SUPP_018,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the AP2-G3 identifier that noSUPP omitted
+T0651,SUPP_437,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the kinetochore assignment; same protein SPC24
+T0652,FINE_268,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,essential light chain vs myosin light chain; same protein ELC
+T0653,FINE_296,fine_tuned,finetuned,commercial,commercial,finetuned,information_gain,1,20261022,fine-tuned names the phosphoglucomutase activity in the curator PD rather than a secretion role
+T0654,FINE_157,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the SppA symbol; otherwise the same peptidase
+T0655,FINE_224,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned calls the cohesin subunit RAD21 a DNA replication licensing factor
+T0656,SUPP_391,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a generic secondary metabolite enzyme; withSUPP gives the correct farnesyltransferase
+T0657,FINE_184,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,8,20261022,Sec7 domain-containing protein vs ARF guanine nucleotide exchange factor; the curator PD names ARFGEF
+T0658,SUPP_186,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the transhydrogenase identity present in the curator PD
+T0659,SUPP_052,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands OSCP in full; same subunit but drops the ATP synthase context
+T0660,FINE_393,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,TFIID subunit vs transcription initiation factor; same protein TAF10
+T0661,SUPP_047,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,sporozoite maturation factor vs ApiAP2 transcription factor; same protein AP2-SP3
+T0662,FINE_208,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the WD40 domain that both the curator PD and the commercial PD carry
+T0663,FINE_013,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,AAA+ ATPase vs ATP-dependent protease regulatory subunit; same protein ClpY
+T0664,FINE_060,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC13 symbol for generic curator boilerplate
+T0665,FINE_275,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,palmitoyl-S-acyltransferase vs palmitoyltransferase; synonymous enzyme names for DHHC2
+T0666,FINE_159,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PHISTa protein vs the full curator exported-protein wording; same protein
+T0667,SUPP_571,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP is the concise form of RIFIN protein and matches the curator wording; shorter string scores worse
+T0668,SUPP_428,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the scaffold role; same protein SufA
+T0669,SUPP_467,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,3,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0670,SUPP_006,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytokinesis regulator vs AGC family protein kinase; same kinase
+T0671,SUPP_582,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the serine/threonine specificity; same kinase FIKK5
+T0672,FINE_371,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,TRAPPII complex subunit TRAPPC2L vs subunit 2L; identical meaning
+T0673,SUPP_415,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,inner membrane complex protein vs subpellicular network protein; same protein IMC1i
+T0674,SUPP_371,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP names the ubiquinol-cytochrome c reductase subunit rather than only QCR9 family protein
+T0675,SUPP_137,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,endosomal membrane protein vs endosome-localized protein; identical meaning for ESP5
+T0676,SUPP_389,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,3,20261022,exported protein 3 vs EPIC complex component; same protein EXP3
+T0677,SUPP_562,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytochrome bc1 complex component vs respiratory chain complex III associated protein; same protein C3AP3
+T0678,SUPP_275,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Fe2+ and 2-oxoglutarate-dependent dioxygenase vs thymidine hydroxylase; same protein JBP1
+T0679,SUPP_130,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a biosynthetic gene cluster protein; withSUPP identifies a DnaJ domain protein
+T0680,SUPP_085,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the transcription factor role; same protein Hap3
+T0681,SUPP_552,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP gives the C-4 methyl sterol oxidase enzyme identity rather than a generic pathway description
+T0682,SUPP_409,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,withSUPP returned a no relevant gene info message instead of a product description
+T0683,FINE_115,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the conidiation role and the FZC56 symbol for generic curator boilerplate
+T0684,SUPP_097,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocyte development regulator vs CCR4-NOT complex subunit; same protein NOT1-G
+T0685,FINE_242,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands eIF2-alpha in full to match the curator wording
+T0686,SUPP_411,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names cysteine synthase which is a different enzyme from the curator homoserine O-acetyltransferase
+T0687,SUPP_198,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,NifU-like domain containing protein vs NifU-like scaffold protein; same protein NFUapi
+T0688,FINE_273,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,nucleolar protein vs ribosome biogenesis protein; same protein NOL10
+T0689,SUPP_443,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs kinetochore subcomplex component; same protein KKT11
+T0690,SUPP_540,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the peroxisomal localisation and gives only MPV17 family protein
+T0691,SUPP_549,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,3,20261022,withSUPP loses the identification and returns conserved protein of unknown function
+T0692,SUPP_143,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP expands FACT in full and adds the SPT16 identifier
+T0693,SUPP_272,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the flagellar surface localisation; same protein TolT-B
+T0694,SUPP_604,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,syntaxin-6 vs trans-Golgi network protein; same protein Stx6
+T0695,SUPP_074,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as an asperthecin biosynthetic cluster protein; withSUPP gives an ATP-dependent helicase
+T0696,FINE_377,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,trafficking vs transport protein particle complex; same protein TRS23
+T0697,FINE_406,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,the commercial PD names the HOPS/CORVET tethering complex; fine-tuned gives only the generic curator wording for VPS11
+T0698,SUPP_421,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the sub-compartment wording which matches the curator PD
+T0699,SUPP_244,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,withSUPP asserts syntaxin 1 identity which is more specific than the curator Qa-SNARE wording and is not corroborated here
+T0700,FINE_092,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,C2C2 is not the Zn2Cys6 class; the fine-tuned family is wrong and FZC12 is lost
+T0701,FINE_120,fine_tuned,commercial,finetuned,commercial,finetuned,pipeline_failure_meta_text,1,20261022,the commercial arm returned a no relevant gene info message; fine-tuned produced a description
+T0702,SUPP_612,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds apicoplast localisation; same protein ATrx2
+T0703,SUPP_153,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,GET4 vs GET complex subunit wording; same protein
+T0704,SUPP_344,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the word protein from protein kinase; identical meaning for CRK12
+T0705,SUPP_430,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave a generic sterol biosynthesis protein; withSUPP gives the correct isomerase
+T0706,FINE_143,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned calls the methyltransferase TpcM an FAD-dependent monooxygenase
+T0707,FINE_347,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,6,20261022,fine-tuned drops the SRP19 symbol
+T0708,SUPP_357,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,conserved oligomeric Golgi complex subunit vs Golgi vesicle tethering protein; same protein COG3
+T0709,SUPP_448,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the kinetoplastid qualifier that the curator PD contains
+T0710,SUPP_050,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,ApiAP2 transcription factor vs ApiAP2 domain transcription factor; identical meaning for AP2-Q
+T0711,SUPP_287,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,glucose-induced degradation protein GID7 vs WD repeat-containing protein 26; same protein
+T0712,SUPP_398,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names a PRP2 family protein; withSUPP gives the Golgi protein 1 identity in the curator PD
+T0713,FINE_389,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,IF2 is a bacterial translation initiation factor and not the TFIIF beta subunit
+T0714,SUPP_345,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CMGC/CDK family protein kinase vs cdc2-related kinase; same protein CRK6
+T0715,SUPP_453,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the PALM symbol present in noSUPP
+T0716,SUPP_260,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,fruiting body development cell wall protein vs repetitive proline-rich cell wall protein
+T0717,SUPP_232,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a polyketide synthase; withSUPP gives the correct Zn(II)2Cys6 transcription factor
+T0718,SUPP_178,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the ATPase activity that noSUPP stated; mirror of the reverse case elsewhere
+T0719,SUPP_518,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds apicoplast localisation; same protein PPR1
+T0720,SUPP_057,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DEAD-box helicase vs ATP-dependent RNA helicase; same protein DDX1
+T0721,SUPP_629,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,peroxin is vaguer and drops the ubiquitin-conjugating enzyme E2 identity in the curator PD
+T0722,FINE_315,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,Rho family GTPase vs ras-related protein; same protein RHO104
+T0723,SUPP_297,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Fe-S cluster biogenesis protein vs mitochondrial acyl carrier protein; same protein mACP
+T0724,SUPP_442,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the kinetochore assignment; same protein SPC25
+T0725,FINE_101,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC74 symbol for generic curator boilerplate
+T0726,FINE_326,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,RPR2 and RPP21 are the same RNase P subunit under orthologue naming
+T0727,SUPP_548,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the phosphatase PTP2
+T0728,FINE_036,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,proteasome substrate shuttle factor vs DNA repair and recombination protein; same protein RAD23
+T0729,SUPP_252,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CTR9-interacting vs PAF complex component; both describe the same CDC73 complex role
+T0730,FINE_132,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the tail-anchored protein entry function and gives only protein Get4
+T0731,SUPP_256,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,species prefix Pf added to the RRM1 symbol; identical meaning
+T0732,SUPP_200,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast iron-sulfur cluster biosynthesis protein vs NifU-like Fe-S cluster transfer protein
+T0733,SUPP_115,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytoskeleton-associated protein vs cleavage furrow positioning factor; same protein CAP52
+T0734,SUPP_330,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,chromatin remodeling complex component vs bromodomain-containing protein; same protein BDP4
+T0735,FINE_144,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names hypoxanthine hydroxylase instead of the nicotinate hydroxylase HxnS
+T0736,SUPP_238,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cell flocculin vs adhesin; same protein CFL1
+T0737,FINE_292,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the PhLP3 symbol and the thioredoxin domain description
+T0738,SUPP_092,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the CCR4-NOT complex assignment; noSUPP gave only NOT1 protein
+T0739,FINE_084,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC66 symbol for generic curator boilerplate
+T0740,SUPP_285,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the ULK family kinase identity; noSUPP gave only autophagy regulator
+T0741,SUPP_291,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ribosomal protein mRNA-binding protein vs ZC3H41-associated protein; same protein Z41AP
+T0742,SUPP_126,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP gives the full replication helicase/nuclease identity rather than a domain description
+T0743,FINE_098,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC53 symbol for generic curator boilerplate
+T0744,FINE_151,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the NifU-like scaffold identity that the curator PD contains
+T0745,FINE_196,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,WD40 repeat protein vs U3 snoRNA-associated protein; same protein UTP4
+T0746,SUPP_481,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,intermembrane space chaperone vs the canonical translocase subunit wording; same protein Tim9
+T0747,SUPP_590,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the SKA acronym in full; same protein SKA1
+T0748,SUPP_585,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies the PP2A regulatory subunit PR48
+T0749,SUPP_179,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,3,20261022,withSUPP adds the ATPase enzyme class; same MORC family protein
+T0750,FINE_150,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands NctA as negative cofactor 2 alpha subunit; same protein
+T0751,SUPP_381,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,GRP78 vs the canonical endoplasmic reticulum chaperone BiP naming; same protein
+T0752,SUPP_408,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,4,20261022,withSUPP expands to histone H3 variant H3.3; same protein
+T0753,SUPP_196,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,NIF-like vs FCP-like protein phosphatase; the same family under two names
+T0754,SUPP_534,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,histone acetyltransferase complex component vs transcriptional adapter; same protein ADA2
+T0755,SUPP_455,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the VIRMA acronym in full; same protein
+T0756,FINE_405,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,3,20261022,the commercial PD names the HOPS/CORVET complex; fine-tuned gives only the generic curator wording for VPS11
+T0757,FINE_288,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,4,20261022,fine-tuned names the splicing factor CWC2 instead of periodic tryptophan protein 2
+T0758,SUPP_431,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kDNA-associated protein vs tripartite attachment complex associated protein; same protein KAP68
+T0759,FINE_262,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,subpellicular microtubule protein 3 vs SPM3; identical meaning
+T0760,SUPP_407,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,3,20261022,H2B.Z is the concise form of histone H2B variant H2B.Z; same protein
+T0761,SUPP_487,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,2,20261022,withSUPP expands the MISFIT acronym but drops the formin-like identity that the curator PD contains
+T0762,SUPP_325,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,autophagy-related protein vs selective autophagy cargo receptor; same protein ATG11
+T0763,FINE_339,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,YTM1 and WDR12 are the same ribosome biogenesis protein under orthologue naming
+T0764,FINE_418,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,11,20261022,the commercial PD names the GARP complex; fine-tuned gives only the generic curator wording for VPS52
+T0765,SUPP_637,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,zinc finger RNA-binding protein vs heat shock mRNA stabilization factor; same protein ZC3H11
+T0766,SUPP_545,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,N-myristoylated protein phosphatase vs PPM family protein phosphatase; same protein PPM5
+T0767,SUPP_264,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the word protein from protein kinase; identical meaning
+T0768,SUPP_188,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the NIF-like naming which matches the curator NLI interacting factor-like wording
+T0769,FINE_126,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the GET2/CAML family assignment and gives only protein Get2
+T0770,FINE_272,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,NOL10 and ENP2 are the same ribosome biogenesis protein under orthologue naming
+T0771,SUPP_524,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the phosphoinositide phosphatase activity and gives only a domain description
+T0772,SUPP_615,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,TRAPPII complex component vs TRAPP complex subunit; identical meaning for Tca17
+T0773,SUPP_221,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,PEXEL-positive exported protein vs Plasmodium exported protein of unknown function
+T0774,FINE_222,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names the splicing factor CWC2 instead of the CPSF subunit CPSF73
+T0775,FINE_376,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the TRAPPI complex assignment; same protein TRS23
+T0776,FINE_282,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,3,20261022,fine-tuned names the splicing factor CWC2 instead of periodic tryptophan protein 1
+T0777,FINE_356,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names the serine repeat antigen rather than the site-2 protease S2P
+T0778,SUPP_068,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DEAD box helicase vs ATP-dependent RNA helicase; same protein DDX51
+T0779,SUPP_034,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,sexual development regulator vs female gametocyte-specific transcription factor; same protein AP2-O3
+T0780,SUPP_003,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,6-cys protein family protein vs 6-cysteine protein; identical meaning for P12p
+T0781,FINE_329,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,small mitochondrial RNA vs ribosomal RNA; fine-tuned matches the curator ribosomal wording
+T0782,SUPP_269,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the word protein from protein kinase; identical meaning
+T0783,FINE_414,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,5,20261022,the commercial PD names the HOPS/CORVET complex; fine-tuned gives only the generic curator wording for VPS33
+T0784,FINE_299,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands PARN as polyadenylate-specific ribonuclease; same enzyme
+T0785,SUPP_422,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands IMC as inner membrane complex; same protein
+T0786,FINE_071,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC37 symbol for generic curator boilerplate
+T0787,SUPP_010,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,other,1,20261022,noSUPP describes a multigene family expression repressor and withSUPP names AP2-Sp rather than the curator AP2-EXP; the identifier changes and needs checking
+T0788,FINE_054,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC20 symbol for generic curator boilerplate
+T0789,SUPP_447,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs divergent polo box domain-containing protein; same protein KKT20
+T0790,SUPP_298,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,anaphase promoting complex subunit vs centriolar plaque protein; same protein APC3
+T0791,FINE_171,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the ZAP103 symbol and the transcriptional regulator role
+T0792,SUPP_123,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,MutS homolog vs DNA mismatch repair protein; same protein MSH6
+T0793,SUPP_162,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,ATP-dependent chromatin remodeler vs chromatin remodeling complex ATPase chain; same protein ISWI
+T0794,SUPP_426,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,IPIS2 structures protein vs exported protein in schizont sequestration; same protein
+T0795,SUPP_295,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,3,20261022,actin-related protein vs histone variant H2A.Z deposition factor; same protein ARP4
+T0796,FINE_384,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned returns a TOR-related description unrelated to the Trailer Hitch homolog CITH
+T0797,SUPP_529,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names adenylosuccinate synthetase which is a different enzyme from the curator synthetase
+T0798,SUPP_363,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,3,20261022,cullin-1 vs SCF ubiquitin ligase complex subunit; same protein CUL1
+T0799,SUPP_058,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DEAD/DEAH box RNA helicase vs ATP-dependent RNA helicase; same protein DDX1
+T0800,SUPP_017,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocyte development regulator vs ApiAP2 transcription factor; same protein AP2-G
+T0801,SUPP_288,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,WD repeat domain homolog vs transcription termination factor; same protein Wdr82
+T0802,FINE_252,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,alveolin vs inner membrane complex protein; same protein IMC1c
+T0803,SUPP_581,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the FIKK family and serine/threonine specificity; same kinase FIKK12
+T0804,SUPP_055,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,4,20261022,ribosome biogenesis protein vs ATP-dependent RNA helicase; same protein DBP10
+T0805,SUPP_368,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,rhoptry secretion regulator vs cysteine repeat modular protein; same protein CRMPb
+T0806,SUPP_024,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,heterochromatin-associated protein vs ApiAP2 transcription factor; same protein AP2-HC
+T0807,SUPP_081,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the ATOM acronym in full; same protein ATOM14
+T0808,FINE_301,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,6,20261022,fine-tuned names the splicing factor CWC2 instead of polyadenylation factor subunit 2
+T0809,SUPP_166,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,4,20261022,ribosome biogenesis protein vs small subunit processome component; same protein KRR1
+T0810,SUPP_144,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the FACT acronym in full; same complex subunit
+T0811,SUPP_508,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the palmitoyl-S-acyltransferase enzyme identity; same protein DHHC2
+T0812,SUPP_369,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the cysteine-rich protective antigen identity that the curator PD contains
+T0813,SUPP_456,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names a P4-type aminophospholipid ATPase which is a different transporter family from the curator major facilitator superfamily protein
+T0814,FINE_411,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,2,20261022,the commercial PD names the HOPS/CORVET complex; fine-tuned gives only the generic curator wording for VPS18
+T0815,SUPP_636,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,HOPS/CORVET complex subunit vs vacuolar protein sorting-associated protein; same protein VPS11
+T0816,FINE_303,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,5,20261022,SEY1 is a dynamin-like GTPase; the family name replaces the ER-shaping descriptor
+T0817,FINE_176,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,ApiAP2 family transcription factor vs SPE2-interacting protein; same protein SIP2
+T0818,SUPP_133,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,E1-E2 ATPase vs cation-transporting ATPase; the same pump described two ways
+T0819,FINE_317,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry discharge regulator vs rhoptry-associated sorting protein; same protein RASP2
+T0820,SUPP_424,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands IMC as inner membrane complex; same protein ISC1
+T0821,FINE_266,fine_tuned,commercial,finetuned,commercial,finetuned,other,2,20261022,both arms produced the identical PD text yet the tier differs; this is one of the divergent curated-reference pairs
+T0822,FINE_162,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PHISTb family protein vs the full curator exported-protein wording; same protein
+T0823,SUPP_352,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,alpha-1
+T0824,SUPP_318,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs kinetochore-associated protein; same protein AKiT4
+T0825,SUPP_632,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the E2 class that matches the curator PD; same enzyme PEX4
+T0826,FINE_097,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC43 symbol for generic curator boilerplate
+T0827,SUPP_267,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP adds the SDH symbol to the same descriptor
+T0828,SUPP_496,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the transmembrane domain; same nucleoporin NUP390
+T0829,SUPP_117,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,coiled-coil protein vs SSNA1/DIP13 homologue; same protein DIP13
+T0830,SUPP_313,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,other,1,20261022,withSUPP relabels AKiT7 as MAD1; probably the orthologue assignment but the identity label changes so worth checking
+T0831,SUPP_045,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the AP2-SP2 identifier and the sporozoite development role
+T0832,FINE_016,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names a phosphatidylinositol transfer protein instead of the ABC azole transporter CDR1B
+T0833,SUPP_079,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,withSUPP moves to the canonical ATPase GET3 wording used by the curator
+T0834,SUPP_075,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,AAA+ ATPase vs ATP-dependent Clp protease subunit; same protein ClpY
+T0835,SUPP_565,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cytochrome c oxidase component vs respiratory chain complex 4 associated protein; same protein C4AP3
+T0836,SUPP_307,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,kinetochore protein AKiT1 vs apicomplexan kinetochore protein 1; the same protein under the curator wording
+T0837,FINE_105,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC82 symbol for a generic cysteine-rich zinc finger label
+T0838,SUPP_405,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,4,20261022,H2A.Z is the concise form of histone H2A variant H2A.Z; same protein
+T0839,FINE_086,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC69 symbol for generic curator boilerplate
+T0840,SUPP_523,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,peroxisomal protein vs peroxisomal biogenesis factor; same protein PEX22
+T0841,SUPP_359,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the copper transporter identity that the curator PD contains
+T0842,SUPP_401,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP adds the HPR acronym in brackets; identical meaning
+T0843,SUPP_577,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the serine/threonine specificity; same kinase FIKK11
+T0844,SUPP_634,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP names NEDD8 as a ubiquitin-like modifier rather than a NEDD8-like protein
+T0845,FINE_154,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the GPI-anchored surface localisation; same protein PIMMS43
+T0846,SUPP_535,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the prodrug activation and resistance role; noSUPP gave only esterase
+T0847,SUPP_001,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave a generic phospholipid biosynthesis protein; withSUPP gives the correct acyltransferase
+T0848,FINE_141,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,MDM2-binding protein vs lissencephaly type-1-like protein; fine-tuned is closer to the curator LisH wording
+T0849,SUPP_353,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the alveolate-specific qualifier; same centrin CEN-4
+T0850,SUPP_631,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the peroxisomal localisation and the E2 class; same enzyme PEX4
+T0851,SUPP_539,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,4,20261022,withSUPP drops the peroxisomal marker role and gives only MPV17 family protein
+T0852,FINE_137,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the sterol 14-alpha demethylase enzyme identity for a gene-cluster label
+T0853,FINE_403,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,8,20261022,proteasome-associated deubiquitinase vs ubiquitin carboxyl-terminal hydrolase; same protein USP14
+T0854,SUPP_100,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP shortens to the canonical CRWN-like protein wording used by the curator
+T0855,FINE_051,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC78 symbol for generic curator boilerplate
+T0856,SUPP_218,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the MADS-box family assignment; same protein MCM1
+T0857,SUPP_466,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds correct Head module sub-complex detail; same subunit identity
+T0858,SUPP_601,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names alcohol dehydrogenase which is a different enzyme from the curator succinate dehydrogenase
+T0859,SUPP_263,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apical ring structure protein vs SAS6-like protein; same protein SAS6L
+T0860,FINE_291,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,thioredoxin domain-containing protein vs phosducin-like protein 3; same protein
+T0861,FINE_172,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names an autophagy-related protein instead of the zinc finger transcription factor ASG101
+T0862,FINE_073,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC40 symbol for generic curator boilerplate
+T0863,SUPP_007,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,translation-associated protein vs translation regulator; same protein Alba2
+T0864,FINE_223,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names the splicing factor CWC2 instead of CPSF subunit 5
+T0865,SUPP_084,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a microperfuranone biosynthetic cluster protein; withSUPP gives a transcription factor
+T0866,FINE_065,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC3 symbol for generic curator boilerplate
+T0867,SUPP_575,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,2,20261022,withSUPP drops the mitochondrial localisation; same protease HtrA2
+T0868,FINE_331,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,the commercial arm had no identification; fine-tuned identifies the 24S ribosomal RNA
+T0869,SUPP_351,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,cell cycle regulator is vaguer than cell division cycle protein 20 which matches the curator PD
+T0870,FINE_367,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,4,20261022,TRAPP complex subunit TRAPPC2L vs subunit 2L; identical meaning
+T0871,FINE_167,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,major facilitator superfamily transporter vs nicotinate uptake protein; same protein HxnZ
+T0872,FINE_052,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,Zn2Cys6 family protein vs fungal specific zinc finger C65; same family
+T0873,FINE_284,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,PWP2 and UTP1 are the same U3 snoRNA-associated protein under two naming conventions
+T0874,SUPP_284,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP called this a polyketide synthase; withSUPP gives the dehydrogenase identity that matches the curator PD
+T0875,SUPP_172,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the GNAT acetyltransferase domain; same protein KKT23
+T0876,FINE_020,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands CCR4 as carbon catabolite repressor 4 but drops the deadenylase activity
+T0877,SUPP_483,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,3,20261022,pellicle-associated motor protein vs the canonical myosin A wording
+T0878,SUPP_213,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the import receptor docking role; same protein PEX13
+T0879,FINE_161,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,PHISTb family protein vs the full curator exported-protein wording; same protein
+T0880,FINE_090,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC83 symbol for generic curator boilerplate
+T0881,SUPP_324,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,autophagy-related protein vs cargo selection protein; same protein ATG11
+T0882,SUPP_591,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,4,20261022,withSUPP expands the Ska acronym in full; same complex subunit
+T0883,SUPP_614,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands TRAPP in full; same protein BET5
+T0884,FINE_308,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,small GTPase vs ras-related protein; same protein Rab-1A
+T0885,SUPP_576,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds mitochondrial localisation; same protease HTRA2
+T0886,SUPP_574,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the mitochondrial localisation; same protease HTRA2
+T0887,SUPP_139,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,endocytic complex component vs micropore protein; same protein Eps15L
+T0888,SUPP_384,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cap-binding complex component vs translation initiation factor; same protein eIF4G-3
+T0889,SUPP_168,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore-associated protein vs kinetochore protein; same protein KKIP3
+T0890,SUPP_157,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,HMG-box containing protein vs tripartite attachment complex associated protein; same protein mtHMG44
+T0891,FINE_077,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC49 symbol for generic curator boilerplate
+T0892,FINE_048,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,Zn2Cys6 domain-containing protein vs the curator transcription factor wording; neither arm gives a symbol
+T0893,SUPP_613,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,4,20261022,component vs subunit; identical meaning for BET5
+T0894,SUPP_276,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,tip of extending FAZ protein vs cytokinesis regulator; same protein TOEFAZ1
+T0895,FINE_263,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the class XIV myosin classification; same protein MyoB
+T0896,SUPP_327,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a generic secondary metabolite enzyme; withSUPP gives the correct beta-glucuronidase
+T0897,SUPP_608,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,apicoplast thioredoxin vs thioredoxin-like protein; same protein ATrx2
+T0898,FINE_412,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,3,20261022,the commercial PD names the HOPS and CORVET core role; fine-tuned gives only the generic curator wording for VPS18
+T0899,SUPP_566,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the mitochondrial localisation; same protein PRORP2
+T0900,FINE_267,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,essential light chain vs myosin A light chain; same protein
+T0901,FINE_218,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,cell division control protein 6 vs DNA replication licensing factor; same protein Cdc6
+T0902,FINE_281,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,2,20261022,PSH3 symbol replaced by the trailing number 3; identical meaning
+T0903,SUPP_511,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that the helicase acts on RNA; same protein PSH2
+T0904,FINE_409,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,the commercial PD names the HOPS/CORVET complex; fine-tuned gives only the generic curator wording for VPS16
+T0905,FINE_244,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,exosome-associated exoribonuclease vs exosome complex component; same protein RRP6
+T0906,FINE_006,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,symbol changes from UvrD to UDN; the helicase identity is not preserved
+T0907,FINE_127,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the tail-anchored protein entry function and gives only protein Get2
+T0908,FINE_359,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the Maurer's cleft localisation; same protein SEMP1
+T0909,FINE_205,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,both describe an Sm-like snRNP association for LSm1 although the specific snRNP differs
+T0910,FINE_302,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,PRP46 and PLRG1 are the same splicing factor under orthologue naming
+T0911,FINE_076,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC46 symbol for generic curator boilerplate
+T0912,SUPP_349,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,pre-replicative complex component vs cell division control protein 6 homologue; same protein Cdc6
+T0913,FINE_212,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,6,20261022,armadillo repeat-containing protein vs armadillo repeat protein; identical meaning for ATRP
+T0914,FINE_113,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned assigns the wrong zinc finger class and drops the conidiation regulator FZC61
+T0915,SUPP_013,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,2,20261022,withSUPP drops the specific AP2-EXP2 identifier and gives only the generic family
+T0916,SUPP_035,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the specific AP2-O3 identifier and gives only the generic family
+T0917,SUPP_201,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the FMR1 interacting identity that the curator PD contains
+T0918,SUPP_578,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the serine/threonine specificity; same kinase FIKK7.1
+T0919,FINE_271,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,nucleolar protein vs ribosome biogenesis protein; same protein NOL10
+T0920,SUPP_451,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds apicoplast localisation; same protein PALM
+T0921,SUPP_247,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0922,FINE_112,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,fine-tuned names a cyclic AMP-dependent factor rather than the conidiation regulator CNF3
+T0923,SUPP_158,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the hyphal anastomosis identity that the curator PD contains
+T0924,FINE_404,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,the commercial PD names the HOPS/CORVET core complex; fine-tuned gives only the generic curator wording for VPS11
+T0925,FINE_080,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC54 symbol for generic curator boilerplate
+T0926,FINE_094,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC27 symbol for generic curator boilerplate
+T0927,SUPP_486,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,3,20261022,withSUPP expands the MISFIT acronym but drops the formin-like identity that the curator PD contains
+T0928,SUPP_596,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,cohesin complex subunit vs structural maintenance of chromosomes protein; same protein SMC1
+T0929,SUPP_136,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,surface-associated protein vs cell body membrane protein; same protein ESP18
+T0930,SUPP_167,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore-associated protein vs kinetochore protein; same protein KKIP2
+T0931,FINE_195,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,5,20261022,fine-tuned expands snoRNA as small nucleolar RNA to match the curator wording; same protein UTP4
+T0932,FINE_028,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,NOT4 symbol retained but assigned to the wrong family; it is a CCR4-NOT subunit not a splicing factor
+T0933,FINE_124,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned reduces to the placeholder conserved protein and trips the Failed rule
+T0934,SUPP_583,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP specifies the phosphorylated eIF2-alpha substrate; same protein UIS2
+T0935,FINE_307,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the secretory organelle trafficking role for the generic curator wording
+T0936,SUPP_319,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs kinetochore-associated protein; same protein AKiT7
+T0937,FINE_192,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,2,20261022,fine-tuned drops the UTP21 subunit number
+T0938,FINE_021,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,CCR4 domain-containing protein vs cytoplasmic deadenylase; same protein
+T0939,SUPP_312,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore protein vs MIS12/NANO complex component; same protein AKiT6
+T0940,SUPP_239,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the NRPS-like enzyme identity; noSUPP gave only inp cluster protein
+T0941,SUPP_142,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,chromatin remodeling factor FACT-L vs FACT complex subunit SPT16; same protein
+T0942,FINE_309,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,4,20261022,small GTPase vs ras-related protein; same protein Rab1A
+T0943,SUPP_273,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the TFIIH subunit assignment that the curator PD contains
+T0944,FINE_246,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,5,20261022,exoribonuclease vs exosome complex component; same protein RRP6
+T0945,FINE_320,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,rhoptry apical surface protein vs rhoptry-associated sorting protein; same protein RASP2
+T0946,SUPP_305,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the inner kinetochore assignment; same protein AKiT1
+T0947,SUPP_383,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names an ATP synthase subunit which is a different protein from the curator eIF3 subunit
+T0948,SUPP_096,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the CCR4-NOT complex assignment; noSUPP gave only NOT family protein
+T0949,FINE_095,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC34 symbol for generic curator boilerplate
+T0950,SUPP_226,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds that this is the protein phosphatase 1 catalytic subunit; same protein GlcA
+T0951,FINE_342,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,fine-tuned identifies a phosphatase although the subtype number differs from the curator PD
+T0952,SUPP_175,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,Tousled-like kinase vs lapatinib-binding protein kinase; same protein LBPK1
+T0953,SUPP_028,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,AP2 domain vs ApiAP2 naming convention; same factor AP2-O2
+T0954,SUPP_091,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CCR4 domain-containing protein vs CCR4 family protein plus the CCR4-2 symbol
+T0955,FINE_243,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands eIF2-alpha in full to match the curator wording
+T0956,FINE_360,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the cohesin complex assignment; same protein SMC1
+T0957,SUPP_606,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP restores the thioredoxin identity that the curator PD contains
+T0958,FINE_204,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,4,20261022,both describe an Sm-like snRNP association for LSm1 although the specific snRNP differs
+T0959,FINE_328,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,small mitochondrial RNA vs ribosomal RNA small subunit biogenesis RNA; same RNA15
+T0960,FINE_373,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,BET3 is a TRAPPI subunit and not a pre-mRNA-splicing factor
+T0961,SUPP_076,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ATP-dependent Clp protease subunit vs AAA+ ATPase family protein; same protein ClpY
+T0962,SUPP_554,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names adenylosuccinate lyase which is a different enzyme from the curator synthase
+T0963,SUPP_638,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,supraspliceosome complex component vs zinc finger RAN-binding domain protein; same protein ZRANB2
+T0964,SUPP_246,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP names the R-SNARE Ykt6 and corrects the Ytk6 spelling in noSUPP
+T0965,SUPP_462,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,membrane fusogen vs gamete fusogen; same protein HAP2P
+T0966,FINE_345,fine_tuned,commercial,finetuned,commercial,finetuned,information_gain,1,20261022,fine-tuned identifies the serine/threonine phosphatase rather than a domain-only description
+T0967,SUPP_553,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,reactive oxygen species response regulator vs mitogen-activated protein kinase; same protein HOG1
+T0968,FINE_180,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned calls SIP2 a subtelomere silencing protein rather than the SPE2-interacting protein
+T0969,SUPP_555,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the synthesis and assembly role and gives only capsule protein
+T0970,SUPP_270,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP adds the word protein to NIMA-related kinase; identical meaning for NEK7
+T0971,SUPP_014,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the specific AP2-EXP2 identifier and gives only the generic family
+T0972,SUPP_302,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the cationic amino acid transporter function; same protein ApiAT8
+T0973,FINE_417,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,the commercial PD names the GARP complex; fine-tuned gives only the generic curator wording for VPS51
+T0974,FINE_055,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC44 symbol for generic curator boilerplate
+T0975,FINE_015,fine_tuned,commercial,finetuned,commercial,finetuned,different_entity,1,20261022,fine-tuned names an L-tyrosine dioxygenase rather than the alpha-ketoglutarate-dependent dioxygenase HxnY
+T0976,SUPP_258,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as a penicillin biosynthetic cluster protein; withSUPP gives the correct polymerase
+T0977,FINE_070,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC35 symbol for generic curator boilerplate
+T0978,SUPP_145,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,pipeline_failure_meta_text,1,20261022,noSUPP returned a no relevant gene info message; withSUPP recovered the identification
+T0979,SUPP_316,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,kinetochore complex component vs kinetochore protein; same protein AKiT8
+T0980,SUPP_341,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the CDF acronym in full; same protein
+T0981,SUPP_339,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,calmodulin-like protein vs calmodulin; same protein CAM3
+T0982,FINE_257,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,2,20261022,fine-tuned names the helicase DDX27 instead of the mRNA-decapping complex component DCP1
+T0983,SUPP_563,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the complex IV assignment; same protein C4AP1
+T0984,SUPP_080,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,withSUPP moves to the canonical ATPase GET3 wording used by the curator
+T0985,SUPP_598,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,structural maintenance of chromosomes protein vs cohesin complex subunit; same protein SMC3
+T0986,SUPP_237,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP misidentifies this as the polyketide synthase PkbA; withSUPP gives the correct dipeptidyl-peptidase
+T0987,SUPP_194,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the NIF-like family assignment that the curator PD contains
+T0988,FINE_209,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,amino acid/auxin permease family protein vs amino acid/auxin permease; identical meaning
+T0989,FINE_200,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,ribosomal RNA-processing protein 9 vs U3 snoRNA-interacting protein; same protein
+T0990,SUPP_444,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the kinetoplastid qualifier that the curator PD contains
+T0991,SUPP_191,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,NIF-like phosphatase vs FCP family protein phosphatase; the same family under two names
+T0992,SUPP_516,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP restores the pentatricopeptide repeat identity that the curator PD contains
+T0993,SUPP_089,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,2,20261022,withSUPP adds the deadenylase enzymatic function; same protein CCR4-2
+T0994,FINE_074,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC42 symbol for generic curator boilerplate
+T0995,SUPP_586,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,potassium-sensing calcium signaling protein vs putative G protein-coupled receptor; same protein SR25
+T0996,SUPP_181,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,different_entity,1,20261022,noSUPP names AusL and withSUPP AusR; these are different genes in the austinol cluster
+T0997,SUPP_379,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the lateral binding detail; same protein EB1
+T0998,SUPP_506,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the palmitoyltransferase enzyme identity and the DHHC2 symbol
+T0999,FINE_378,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,1,20261022,TRAPPI complex subunit TRS31 vs subunit 31; identical meaning
+T1000,FINE_207,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,6,20261022,WDR8 symbol replaced by the trailing number 8; identical meaning
+T1001,SUPP_436,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the kinetochore assignment; same protein NUF2
+T1002,SUPP_366,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP drops the Tg species prefix from the cyclin symbol; identical meaning
+T1003,FINE_139,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,2,20261022,LisH domain-containing protein vs lissencephaly homolog; the same domain
+T1004,FINE_027,fine_tuned,finetuned,commercial,commercial,finetuned,different_entity,1,20261022,CNOT2 symbol retained but assigned to the wrong family; it is a CCR4-NOT subunit not a splicing factor
+T1005,SUPP_618,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,withSUPP expands TRAPP as trafficking protein particle complex; same protein BET3
+T1006,SUPP_041,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,ookinete motility regulator vs ApiAP2 transcription factor; same protein AP2-O5
+T1007,SUPP_556,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,early secretory pathway protein vs Rab family GTPase; same protein RAB2
+T1008,SUPP_308,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,CENP-C paralog vs kinetochore protein; same protein AKiT10
+T1009,SUPP_633,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,NEDD8 ubiquitin-like modifier vs ubiquitin-like protein NEDD8; identical meaning
+T1010,SUPP_503,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,C2H2 zinc finger transcription factor vs capsule attachment regulator; same protein Rim101
+T1011,FINE_258,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,3,20261022,mRNA decapping complex component DCP1 vs mRNA-decapping protein 1; identical meaning
+T1012,SUPP_090,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the CCR4-2 identifier and gives only the generic family
+T1013,SUPP_536,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,profilin vs actin-binding protein; same protein PFN
+T1014,FINE_088,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC73 symbol for generic curator boilerplate
+T1015,FINE_380,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,the commercial PD names the TRAPPIII complex; fine-tuned gives only the generic curator wording
+T1016,SUPP_609,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the thioredoxin identity that the curator PD contains
+T1017,FINE_323,fine_tuned,commercial,finetuned,commercial,finetuned,symbol_abbreviation_identical,1,20261022,RASP2 symbol replaced by the trailing number 2; identical meaning
+T1018,FINE_201,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,ribosomal RNA-processing protein 9 vs U3 snoRNA-interacting protein 2; the same protein under two conventions
+T1019,SUPP_059,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only DExD/H family protein; withSUPP identifies the helicase DDX1
+T1020,SUPP_112,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,corset-associated protein vs corset protein; identical meaning for CAP51
+T1021,FINE_064,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC29 symbol for generic curator boilerplate
+T1022,FINE_035,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands PSH as parasite specific helicase; same protein PSH3
+T1023,SUPP_498,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification at all; withSUPP identifies the nucleoporin NUP637
+T1024,SUPP_185,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_loss,1,20261022,withSUPP drops the transhydrogenase identity present in the curator PD for a localisation description
+T1025,SUPP_331,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,2,20261022,epigenetic complex component vs bromodomain protein; same protein BDP4
+T1026,FINE_047,fine_tuned,finetuned,commercial,commercial,finetuned,symbol_abbreviation_identical,1,20261022,fine-tuned expands FZC36 as fungal specific zinc finger C36; same protein
+T1027,SUPP_255,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,gametocyte development regulator vs RNA-binding protein; same protein UIS12
+T1028,SUPP_619,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands TRAPP in full; same protein Trs85
+T1029,FINE_217,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,4,20261022,cell division control protein 6 vs DNA replication licensing factor; same protein Cdc6
+T1030,FINE_366,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,3,20261022,fine-tuned drops the TRAPPI complex assignment; same protein TRS20
+T1031,SUPP_070,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,DExH-box RNA helicase vs rRNA processing helicase; same protein MTR4
+T1032,SUPP_410,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds cytosolic localisation and the H3/H4 substrate; same chaperone Asf1c
+T1033,FINE_416,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,8,20261022,the commercial PD names the GARP complex; fine-tuned gives only the generic curator wording for VPS51
+T1034,FINE_265,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,12,20261022,fine-tuned drops the ELC symbol
+T1035,FINE_177,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,ApiAP2 family transcription factor vs SPE2-interacting protein; same protein SIP2
+T1036,SUPP_266,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP had no identification; withSUPP identifies a SUMO-interacting motif protein
+T1037,FINE_311,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the rhoptry organization role for the generic curator wording
+T1038,SUPP_497,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the inner ring assignment; same nucleoporin NUP434
+T1039,SUPP_154,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,GET is the abbreviated form of guided entry of tail-anchored proteins; same protein
+T1040,SUPP_311,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,2,20261022,kinetochore complex component vs kinetochore component; identical meaning for AKiT3
+T1041,SUPP_235,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,information_gain,1,20261022,noSUPP gave only a generic secondary metabolite enzyme; withSUPP gives the correct transcription factor
+T1042,SUPP_202,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,nomenclature_style_swap,1,20261022,nucleus- and spindle-associated protein vs MAP65/ASE1 family protein; same protein NuSAP2
+T1043,FINE_102,fine_tuned,commercial,finetuned,commercial,finetuned,information_loss,1,20261022,fine-tuned drops the FZC75 symbol for a generic cysteine-rich zinc finger label
+T1044,FINE_396,fine_tuned,commercial,finetuned,commercial,finetuned,nomenclature_style_swap,1,20261022,tyrosine recombinase vs integrase; the same enzyme family under two conventional names
+T1045,SUPP_592,supplementary,noSUPP,withSUPP,noSUPP,withSUPP,symbol_abbreviation_identical,1,20261022,withSUPP expands the SKA acronym in full; same complex subunit
+T1046,FINE_413,fine_tuned,finetuned,commercial,commercial,finetuned,information_loss,6,20261022,the commercial PD names the CORVET complex; fine-tuned gives only the generic curator wording for VPS3
+T1047,FINE_321,fine_tuned,finetuned,commercial,commercial,finetuned,nomenclature_style_swap,2,20261022,rhoptry secretion regulator vs rhoptry-associated sorting protein; same protein RASP2
+T1048,SUPP_507,supplementary,withSUPP,noSUPP,noSUPP,withSUPP,information_gain,1,20261022,withSUPP adds the palmitoyltransferase enzyme identity and the DHHC2 symbol

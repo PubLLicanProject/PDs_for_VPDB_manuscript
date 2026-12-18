@@ -1,6 +1,6 @@
 approach,accuracy
-Tree B (BB->Lev),0.84375
-Tree A (Lev->BB),0.8125
+Tree B (BB->Lev),0.8229166666666666
+Tree A (Lev->BB),0.7916666666666666
 Levenshtein only,0.78125
 Composite only,0.7708333333333334
-BioMedBERT only,0.7291666666666666
+BioMedBERT only,0.7395833333333334

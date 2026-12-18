@@ -240,6 +240,14 @@ add_table("Table S1", pub_table(
 supp_tag <- safe_read(file.path(R3, "SUPP_vs_noSUPP/changed_PDs_tagged.csv"),
                       col_types = cols(.default = "c"))
 
+# Tables S5 and S6 are built from the v2 classification (retag_v2), which
+# replaced the single-axis v1 tag taxonomy: identity, information and
+# correctness are now judged independently. The v1 tags remain in
+# changed_PDs_tagged.csv for provenance and are no longer tabulated.
+s5_v2 <- safe_read(file.path(R3, "retag_v2/table_S5_v2.csv"))
+s6_v2 <- safe_read(file.path(R3, "retag_v2/table_S6_examples.csv"),
+                   col_types = cols(.default = "c"))
+
 TIER_RANK <- c("Failed (unusable)" = 0, "Bronze (acceptable or worse)" = 1,
                "Silver (good)" = 2, "Gold (excellent)" = 3)
 
@@ -261,62 +269,82 @@ TAG_DEF <- c(
                                         "field in place of a PD"),
   other                         = "Anything not fitting the above; explanatory note mandatory")
 
-if (!is.null(supp_tag)) {
-  st_dir <- supp_tag %>%
-    mutate(rank_no   = unname(TIER_RANK[tier_class_noSUPP]),
-           rank_with = unname(TIER_RANK[tier_class_withSUPP]),
-           better = case_when(rank_with > rank_no ~ "With supplementary",
-                              rank_no > rank_with ~ "Without supplementary",
-                              TRUE ~ "No change")) %>%
-    filter(better != "No change")
+ARM_LAB <- c(noSUPP = "Without supplementary", withSUPP = "With supplementary",
+             commercial = "Commercial pipeline", finetuned = "Fine-tuned model")
+IDENT_LAB <- c(same_entity = "Same protein", different_entity = "Different protein named",
+               refusal = "Refusal", other = "Other")
 
-  s2 <- st_dir %>%
-    count(Tag, better, name = "n") %>%
-    pivot_wider(names_from = better, values_from = n, values_fill = 0) %>%
-    mutate(Total = rowSums(across(where(is.numeric))),
-           Category = tidy_lab(Tag),
-           Meaning = unname(TAG_DEF[Tag])) %>%
-    select(Category, Meaning, `With supplementary`, `Without supplementary`, Total) %>%
-    arrange(desc(Total))
+if (!is.null(s5_v2)) {
+  s5 <- s5_v2 %>%
+    mutate(Comparison = if_else(comparison == "supplementary",
+                                "Supplementary material", "Fine-tuned model"),
+           Identity = unname(IDENT_LAB[identity]),
+           Information = case_when(
+             information == "none"     ~ "No information change",
+             information == "exchange" ~ "Each states something the other omits",
+             information == "gain"     ~ paste(unname(ARM_LAB[arm_b]), "adds"),
+             information == "loss"     ~ paste(unname(ARM_LAB[arm_a]), "adds"),
+             TRUE                      ~ information)) %>%
+    select(Comparison, Identity, Information, Triples = triples, Pairs = pairs)
 
   add_table("Table S5", pub_table(
-    s2,
-    paste("Table S5. Differences between the two PDs where processing a publication",
-          "with and without its supplementary material changes the assigned tier, and",
-          "which arm each difference favours."),
-    note = paste("Categories describe the difference between the two descriptions, not",
-                 "which is correct, and are therefore direction-neutral by construction.",
-                 "Nomenclature convention splits almost symmetrically, as it should.",
-                 "Where the difference is biological, the supplementary arm is almost",
-                 "always the beneficiary. Plotted without the direction split as",
-                 "Supplementary Figure 4C.")),
-    landscape = TRUE)
-
-  # --- S6. Worked examples where the protein named changed ------------------
-  s3supp <- st_dir %>%
-    filter(Tag %in% c("different_entity", "information_gain"),
-           better == "With supplementary") %>%
-    arrange(Tag, genus_group, gene_ID) %>%
-    group_by(Tag, genus_group) %>% slice_head(n = 2) %>% ungroup() %>%
-    transmute(Category = tidy_lab(Tag), Genus = genus_group, Gene = gene_ID,
-              `Curated description`       = keep(Official_Description),
-              `Without supplementary`     = keep(RPD_noSUPP),
-              `With supplementary`        = keep(RPD_withSUPP))
-
-  add_table("Table S6", pub_table(
-    s3supp,
-    paste("Table S6. Worked examples of the biological differences in Table S5, where",
-          "processing supplementary material produced the better PD."),
-    widths = c(1.4, 1.1, 1.2, 1.8, 1.8, 1.8),
-    note = paste("Without supplementary material the pipeline frequently named a",
-                 "related protein from the same pathway; with it, the correct one.",
-                 "In Fungi every change of protein identity favoured the supplementary",
-                 "arm.")),
+    s5,
+    paste("Table S5. Differences between the two descriptions where the assigned tier",
+          "changes, classified on three independent axes: which protein is named,",
+          "which description carries more information, and whether either is doubtful."),
+    note = paste("Identity and information are judged separately, so a pair naming a",
+                 "different protein can still exchange information. Counts are given",
+                 "per unique description triple and per gene-paper pair, since one",
+                 "triple can recur across orthologues. Seven triples used as worked",
+                 "examples in the classification prompt are excluded. Plotted per",
+                 "genus as Supplementary Figure 4C and by direction as Supplementary",
+                 "Figure 7B.")),
     landscape = TRUE)
 } else {
   add_table("Table S5", pub_table(
-    placeholder("Table S5", "SUPP_vs_noSUPP/changed_PDs_tagged.csv not found"),
-    "Table S5. Supplementary-material change taxonomy."))
+    placeholder("Table S5", "retag_v2/table_S5_v2.csv not found; run build_panel_data.py"),
+    "Table S5. Tier-change classification."))
+}
+
+if (!is.null(s6_v2)) {
+  # The stored classification and arm names are the analysis enums; give the
+  # reader the same wording Table S5 uses.
+  pretty_class <- function(x) {
+    id  <- unname(IDENT_LAB[str_trim(str_split_i(x, ",", 1))])
+    inf <- str_trim(str_split_i(x, ",", 2))
+    inf <- recode(inf, none = "no information change",
+                  exchange = "each states something the other omits",
+                  gain = "second description adds",
+                  loss = "first description adds", .default = inf)
+    paste0(id, "; ", inf)
+  }
+
+  s6 <- s6_v2 %>%
+    mutate(Classification = pretty_class(Classification),
+           `Arm judged wrong` = if_else(`Arm judged wrong` %in% names(ARM_LAB),
+                                        unname(ARM_LAB[`Arm judged wrong`]),
+                                        `Arm judged wrong`),
+           Comparison = if_else(Comparison == "supplementary",
+                                "Supplementary material", "Fine-tuned model"),
+           `Description A` = if_else(Comparison == "Supplementary material",
+                                     `Without supplementary`, `Commercial pipeline`),
+           `Description B` = if_else(Comparison == "Supplementary material",
+                                     `With supplementary`, `Fine-tuned model`)) %>%
+    select(Comparison, Gene, Classification, `Arm judged wrong`,
+           `Curated description`, `Description A`, `Description B`)
+
+  add_table("Table S6", pub_table(
+    s6,
+    paste("Table S6. Worked examples of the differences in Table S5, chosen to show",
+          "each way the two descriptions can diverge."),
+    widths = c(1.2, 1.1, 1.3, 1.0, 1.7, 1.7, 1.7),
+    note = paste("Description A is the arm without supplementary material or the",
+                 "commercial pipeline; description B is the arm with supplementary",
+                 "material or the fine-tuned model. Without supplementary material the",
+                 "pipeline often fell back on the paper's biosynthetic-cluster framing",
+                 "instead of naming the enzyme. The fine-tuned model's errors are",
+                 "confident specific names for the wrong protein.")),
+    landscape = TRUE)
 }
 
 if (!is.null(review)) {

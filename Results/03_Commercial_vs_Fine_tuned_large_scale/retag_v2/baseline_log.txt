@@ -1,0 +1,13 @@
+read ANTHROPIC_API_KEY from C:\Users\jtzve\Desktop\VPDB_AI_gene_paper_summary\.env
+--------------------------------------------------------------------------
+IS THE CONTROL DRIFT THE CORRECTION, OR JUST NONDETERMINISM?
+--------------------------------------------------------------------------
+                         same prompt (floor)      corrected prompt
+  identity                66 of  66 (100.0%)       65 of  66 ( 98.5%)
+  information             62 of  66 ( 93.9%)       63 of  66 ( 95.5%)
+  correctness_likely      61 of  66 ( 92.4%)       61 of  66 ( 92.4%)
+  all three               57 of  66 ( 86.4%)       57 of  66 ( 86.4%)
+
+  If the two columns are close, the drift is the model, not the
+  correction, and the partial re-run is sound. If the corrected
+  column is clearly worse, re-run the whole frame.

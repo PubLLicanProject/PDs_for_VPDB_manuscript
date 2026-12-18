@@ -1,23 +1,23 @@
 item,n,n_ft_better,n_comm_better,n_tied,pct_ft_better,median_delta,mean_delta,wilcoxon_p,block,commercial_pct,finetuned_pct,gained_by_ft,lost_by_ft,mcnemar_p,THRESHOLD_VERSION
-Levenshtein,1840,744,588,508,40.43478260869565,0,0.026524129384178228,9.498887521462727e-5,metric_delta,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-BioMedBERT,1840,1093,544,203,59.40217391304348,0.01609748601913441,0.018841900514519724,2.3144020833436614e-48,metric_delta,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Composite,1840,1004,633,203,54.565217391304344,0.014726728200912476,0.02268301494934898,3.281130222505327e-12,metric_delta,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Exact match,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,30.92391304347826,35.869565217391305,313,222,9.981575840220198e-5,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Exact or one-word-out,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,46.03260869565217,50.21739130434783,305,228,0.00099503994646408145,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Failed (unusable) -> Failed (unusable),0,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Bronze (acceptable or worse) -> Failed (unusable),2,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Silver (good) -> Failed (unusable),3,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Gold (excellent) -> Failed (unusable),0,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Failed (unusable) -> Bronze (acceptable or worse),4,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Bronze (acceptable or worse) -> Bronze (acceptable or worse),323,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Silver (good) -> Bronze (acceptable or worse),44,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Gold (excellent) -> Bronze (acceptable or worse),169,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Failed (unusable) -> Silver (good),2,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Bronze (acceptable or worse) -> Silver (good),23,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Silver (good) -> Silver (good),48,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Gold (excellent) -> Silver (good),33,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Failed (unusable) -> Gold (excellent),1,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Bronze (acceptable or worse) -> Gold (excellent),231,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Silver (good) -> Gold (excellent),186,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-Gold (excellent) -> Gold (excellent),771,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
-fine-tuned better / commercial better,NA,447,251,NA,NA,NA,NA,1.0912193945789409e-13,tier_sign_test,NA,NA,NA,NA,NA,beta-2026-08 (Tree A gates fitted on 55 dev pairs; Failed rule uncalibrated; PROVISIONAL)
+Levenshtein,1840,751,577,512,40.81521739130435,0,0.02901356036166904,1.4163599091101197e-5,metric_delta,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+BioMedBERT,1840,844,644,352,45.869565217391305,0,0.006690055326275199,8.476588706254831e-8,metric_delta,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Composite,1840,870,618,352,47.28260869565217,0,0.017851807843972122,8.530589580087508e-7,metric_delta,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Exact match,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,30.92391304347826,36.19565217391305,316,219,3.318339495964941e-5,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Exact or one-word-out,NA,NA,NA,NA,NA,NA,NA,NA,match_flag,46.03260869565217,50.65217391304348,308,223,2.67090953683743e-4,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Failed (unusable) -> Failed (unusable),0,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Bronze (acceptable or worse) -> Failed (unusable),2,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Silver (good) -> Failed (unusable),3,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Gold (excellent) -> Failed (unusable),0,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Failed (unusable) -> Bronze (acceptable or worse),4,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Bronze (acceptable or worse) -> Bronze (acceptable or worse),322,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Silver (good) -> Bronze (acceptable or worse),35,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Gold (excellent) -> Bronze (acceptable or worse),170,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Failed (unusable) -> Silver (good),2,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Bronze (acceptable or worse) -> Silver (good),23,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Silver (good) -> Silver (good),45,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Gold (excellent) -> Silver (good),36,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Failed (unusable) -> Gold (excellent),1,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Bronze (acceptable or worse) -> Gold (excellent),232,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Silver (good) -> Gold (excellent),124,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+Gold (excellent) -> Gold (excellent),841,NA,NA,NA,NA,NA,NA,NA,tier_transition,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"
+fine-tuned better / commercial better,NA,386,246,NA,NA,NA,NA,2.8392940774433868e-8,tier_sign_test,NA,NA,NA,NA,NA,"Tree A gates, fitted on the curator-graded development set; Failed is a content rule"

@@ -46,3 +46,12 @@ SUBFOLDERS - each with its own README
                                        ../Bronze tier curator scores/prepare_bronze_data.py
                                      JT_verification/                  hand check of the
                                        LLM labels (own README)
+  retag_v2/                        classification of every pair whose tier differed
+                                   between two arms (Supplementary Methods S7).
+                                   -> Table S5, S6; Supplementary Figures 4C, 7B.
+                                     RETAG_V2_PROMPT.md       the prompt, sent verbatim
+                                     retag_v2_deblinded.csv   labels and justifications
+                                     RETAG_V2_PROVENANCE.md   why and how it was run
+  blind_check/                     blind re-grade of 100 sampled tier-change triples,
+                                   checking the retag_v2 labels
+                                   (BLIND_CHECK_FINDINGS.md)

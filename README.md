@@ -1,5 +1,7 @@
 # LLM-generated gene product descriptions: analysis and figures
 
+<!-- Zenodo DOI badge: paste the Markdown from the Zenodo record here after the first release -->
+
 Analysis code and figures for a study of large language model pipelines that draft
 **gene product descriptions** from the primary literature, benchmarked against
 curator-written descriptions from [VEuPathDB](https://veupathdb.org/).
@@ -124,7 +126,12 @@ Not distributed:
 
 ## Licence
 
-**Not yet settled.** See `LICENCE`. The curated product descriptions and user comments
-are VEuPathDB-derived, so the licence has to be confirmed with the University of
-Liverpool and the VEuPathDB team before public release. The intended default, subject
-to that confirmation, is MIT for code and CC BY 4.0 for data.
+Code (the `.R` and `.py` scripts) is released under the MIT License, and data (tables,
+figures and text files) under CC BY 4.0; see `LICENCE`. The curated product descriptions
+and user-comment records are derived from VEuPathDB and redistributed with the agreement
+of the VEuPathDB team; please credit VEuPathDB as the source when reusing them.
+
+## Citation
+
+If you use this repository, please cite the paper (citation to follow on publication)
+and the archived release on Zenodo (DOI to follow).

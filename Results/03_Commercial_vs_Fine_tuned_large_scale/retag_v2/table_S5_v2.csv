@@ -1,0 +1,15 @@
+comparison,arm_a,arm_b,identity,information,triples,pairs
+supplementary,noSUPP,withSUPP,different_entity,exchange,29,29
+supplementary,noSUPP,withSUPP,refusal,gain,7,7
+supplementary,noSUPP,withSUPP,refusal,loss,7,7
+supplementary,noSUPP,withSUPP,same_entity,exchange,259,289
+supplementary,noSUPP,withSUPP,same_entity,gain,148,188
+supplementary,noSUPP,withSUPP,same_entity,loss,68,84
+supplementary,noSUPP,withSUPP,same_entity,none,71,85
+fine_tuned,commercial,finetuned,different_entity,exchange,41,75
+fine_tuned,commercial,finetuned,refusal,gain,1,2
+fine_tuned,commercial,finetuned,refusal,loss,2,2
+fine_tuned,commercial,finetuned,same_entity,exchange,170,236
+fine_tuned,commercial,finetuned,same_entity,gain,20,24
+fine_tuned,commercial,finetuned,same_entity,loss,122,239
+fine_tuned,commercial,finetuned,same_entity,none,36,52

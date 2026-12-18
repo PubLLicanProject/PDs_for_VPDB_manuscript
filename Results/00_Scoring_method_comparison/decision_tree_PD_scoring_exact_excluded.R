@@ -197,8 +197,7 @@ p1 <- ggplot(p1_df, aes(grp, lev, fill = grp)) +
            label = sprintf("cut = %.2f", lev_thr), fontface = "bold", size = 5) +
   scale_fill_manual(values = c("Acceptable or worse" = "#C0626A", "Good or better" = "#7F8C8D"), guide = "none") +
   labs(x = NULL, y = "Levenshtein similarity",
-       title = "Step 1 - Levenshtein gates 'good or better'",
-       subtitle = sprintf("non-exact PDs only (n = %d; %d exact peeled off)", nrow(dat_fit), n_exact)) +
+       title = "Step 1 - Levenshtein gates 'good or better'") +
   theme_minimal(base_size = BASE) + theme(plot.title = element_text(face = "bold"))
 
 # (2) STEP 2: BioMedBERT among good-or-better (fit subset), excellent vs good
@@ -211,8 +210,7 @@ p2 <- ggplot(p2_df, aes(grp, bb, fill = grp)) +
            label = sprintf("cut = %.2f", bb_thr), fontface = "bold", size = 5) +
   scale_fill_manual(values = c("Good" = "#7F8C8D", "Excellent" = "#D4AF37"), guide = "none") +
   labs(x = NULL, y = "BioMedBERT cosine",
-       title = "Step 2 - BioMedBERT promotes to 'excellent'",
-       subtitle = sprintf("non-exact good-or-better PDs (excellent n = %d)", n_exc_ne)) +
+       title = "Step 2 - BioMedBERT promotes to 'excellent'") +
   theme_minimal(base_size = BASE) + theme(plot.title = element_text(face = "bold"))
 
 # (3) Decision regions (Tree A): exact matches marked distinctly (auto-Gold)
@@ -228,9 +226,14 @@ p3 <- ggplot(dat, aes(lev, bb)) +
   scale_shape_manual(values = c(`FALSE` = 16, `TRUE` = 4), name = NULL,
                      labels = c(`FALSE` = "non-exact (fit)", `TRUE` = "exact (auto-Gold)")) +
   labs(x = "Levenshtein similarity", y = "BioMedBERT cosine",
-       title = "Tree A decision regions vs curator grades (exact-excluded fit)") +
+       title = "Decision regions vs curator grades") +
   theme_minimal(base_size = BASE) +
-  theme(legend.position = "top", plot.title = element_text(face = "bold"))
+  # Legends sit below the panel: side by side above, they overflow its
+  # width and clip when patchwork composes the overview. The fit subset
+  # and the auto-Gold rule are described in the figure caption.
+  theme(legend.position = "bottom", legend.box = "vertical",
+        legend.margin = margin(0, 0, 0, 0),
+        plot.title = element_text(face = "bold"))
 
 # (4) Confusion matrix (deployment rule)
 p4 <- ggplot(confusion, aes(dt_pred, curator_full, fill = n)) +

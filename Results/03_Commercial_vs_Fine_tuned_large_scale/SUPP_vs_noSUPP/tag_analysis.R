@@ -69,9 +69,18 @@ changed <- pairs %>%
   filter(tier_change %in% c("improved", "degraded")) %>%
   left_join(tags, by = c("Official_Description", "RPD_noSUPP", "RPD_withSUPP"))
 
-stopifnot(nrow(changed) == 762, all(!is.na(changed$Tag)))
-cat(sprintf("Changed pairs tagged: %d (%d degraded, %d improved)\n", nrow(changed),
-            sum(changed$tier_change == "degraded"), sum(changed$tier_change == "improved")))
+# The changed-pair count is data-derived and moved from 762 to 694 when the
+# BioMedBERT reference-cleaning artefact was corrected: a stranded comma left by
+# gene-symbol and "putative" removal had depressed the cosine on ~20% of curated
+# references, so some pairs that looked tier-changed no longer are. 688 of the
+# 694 carry a v1 manual tag; 6 newly entered the set and have none. Table S5,
+# Table S6 and Supplementary Figure 4C are built from the v2 classification,
+# which covers all 694, so the v1 tags below are kept for provenance only.
+stopifnot(nrow(changed) == 694)
+n_untagged <- sum(is.na(changed$Tag))
+cat(sprintf("Changed pairs: %d (%d degraded, %d improved); v1-tagged %d, untagged %d\n",
+            nrow(changed), sum(changed$tier_change == "degraded"),
+            sum(changed$tier_change == "improved"), nrow(changed) - n_untagged, n_untagged))
 
 changed <- changed %>%
   mutate(transition = paste(str_extract(tier_class_noSUPP, "^\\w+"), "->",

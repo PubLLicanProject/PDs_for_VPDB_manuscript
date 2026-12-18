@@ -868,28 +868,35 @@ if (!have_scores) {
     geom_density(alpha = 0.55, colour = NA) +
     geom_vline(xintercept = dt_lev_gate, colour = "white", linewidth = 2) +
     geom_vline(xintercept = dt_lev_gate, colour = "#7F8C8D", linetype = "dashed", linewidth = 1.5) +
-    annotate("text", x = dt_lev_gate, y = Inf, hjust = -0.05, vjust = 1.4,
+    annotate("text", x = Inf, y = Inf, hjust = 1.03, vjust = 1.25,
              label = sprintf("Good-or-better gate %.3f\nbeats %.0f%% of random", dt_lev_gate, lev_beats_random),
-             fontface = "bold", size = 5, colour = "grey20") +
+             fontface = "bold", size = 8, colour = "grey20") +
     scale_fill_manual(values = twostep_fill, name = NULL) +
-    labs(x = "Levenshtein similarity", y = "Density", title = "Gate 1: Levenshtein (good-or-better)") +
-    theme_minimal(base_size = 26) + theme(legend.position = "top", plot.title = element_text(face = "bold"))
+    labs(x = "Levenshtein similarity", y = "Density",
+         title = "Gate 1: Levenshtein",
+         subtitle = "all pairs") +
+    theme_minimal(base_size = 26) +
+    theme(legend.position = "none", plot.title = element_text(face = "bold"),
+          plot.subtitle = element_text(size = 20, colour = "grey30"))
 
   pR <- ggplot(surv, aes(cosine, fill = pool)) +
     geom_density(alpha = 0.55, colour = NA) +
     geom_vline(xintercept = dt_excellent_gate, colour = "white", linewidth = 2) +
     geom_vline(xintercept = dt_excellent_gate, colour = "#D4AF37", linetype = "dashed", linewidth = 1.5) +
-    annotate("text", x = dt_excellent_gate, y = Inf, hjust = 1.05, vjust = 1.4,
+    annotate("text", x = -Inf, y = Inf, hjust = -0.03, vjust = 1.25,
              label = sprintf("Excellent gate %.3f\nbeats %.0f%% of surviving random", dt_excellent_gate, bb_beats_surv),
-             fontface = "bold", size = 5, colour = "grey20") +
+             fontface = "bold", size = 8, colour = "grey20") +
     scale_fill_manual(values = twostep_fill, name = NULL) +
     labs(x = "BioMedBERT cosine similarity", y = "Density",
-         title = "Gate 2: BioMedBERT (Excellent) - good-or-better survivors only") +
-    theme_minimal(base_size = 26) + theme(legend.position = "top", plot.title = element_text(face = "bold"))
+         title = "Gate 2: BioMedBERT",
+         subtitle = "good-or-better survivors only") +
+    theme_minimal(base_size = 26) +
+    theme(legend.position = "none", plot.title = element_text(face = "bold"),
+          plot.subtitle = element_text(size = 20, colour = "grey30"))
 
-  p_treeA_twostep <- (pL | pR) +
-    plot_annotation(title = "Tree A two-step baseline: Levenshtein gates good-or-better, then BioMedBERT promotes survivors to Excellent",
-                    theme = theme(plot.title = element_text(face = "bold", size = 17)))
+  # No overall title and no legend: this goes onto the Supplementary Figure 2
+  # slide as panels E and F, where the caption carries both.
+  p_treeA_twostep <- (pL | pR)
   ggsave(file.path(OUTPUT_DIR, "real_vs_B_null_treeA_twostep.png"), p_treeA_twostep, width = 18, height = 8, dpi = 300)
 
   dens_cols <- c("Real (pipeline vs curated)" = "#7B6FD0",      # vibrant violet (Set3 #BEBADA family)

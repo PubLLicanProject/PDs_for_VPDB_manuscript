@@ -1,0 +1,28 @@
+{
+  "title": "Automated Curation of Gene Product Descriptions for VEuPathDB: analysis code and data",
+  "upload_type": "software",
+  "description": "<p>Analysis code, data and figures for the paper <em>Automated Curation of Gene Product Descriptions for VEuPathDB</em>. The study develops a three-stage, quotation-grounded large language model pipeline that drafts VEuPathDB-style gene product descriptions from full-text publications, evaluates it against expert curator grades and 10,196 curated descriptions, applies it to publications cited in VEuPathDB user comments, and reports its deployment in the VEuPathDB user-comment system.</p><p>The deposit contains the scripts and analysis-ready tables needed to regenerate the figures and tables of the paper, including the curated product descriptions with their linked publications and the user-comment records, retrieved from VEuPathDB through its API. User-comment records are pseudonymised: contributor names, affiliations and user IDs are blanked, and deployment users are labelled user_01 to user_18. The generation pipeline and the scoring metrics are in the related PubLLican repositories (https://github.com/PubLLicanProject).</p><p>Licences: code under MIT, data under CC BY 4.0 (see LICENCE). Please credit VEuPathDB as the source of the curated data.</p>",
+  "creators": [
+    {"name": "Tzvetkov, Jordan", "affiliation": "Computational Biology Facility, University of Liverpool"},
+    {"name": "Böhme, Ulrike", "affiliation": "Institute of Systems, Molecular & Integrative Biology, University of Liverpool"},
+    {"name": "MacCallum, Robert M", "affiliation": "Imperial College London"},
+    {"name": "Zhang, Tianhui", "affiliation": "Shanghai Key Laboratory of Trustworthy Computing, East China Normal University"},
+    {"name": "Roos, David S", "affiliation": "Department of Biology, University of Pennsylvania"},
+    {"name": "Jones, Andrew R", "affiliation": "University of Liverpool"},
+    {"name": "McCabe, Antony", "affiliation": "University of Liverpool"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "biocuration",
+    "large language models",
+    "gene product descriptions",
+    "VEuPathDB",
+    "functional annotation",
+    "text mining"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://github.com/PubLLicanProject/VPDB_AI_gene_paper_summary", "relation": "isSupplementedBy", "scheme": "url"},
+    {"identifier": "https://github.com/PubLLicanProject/NLP_scoring", "relation": "isSupplementedBy", "scheme": "url"}
+  ]
+}

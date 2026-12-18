@@ -1,0 +1,82 @@
+TIER-CHANGE TAGGING: THE RUBRIC AND THE INSTRUCTION AS ISSUED
+=============================================================================
+Exported verbatim from the session plan under which the tagging was carried
+out, for deposit alongside the analysis scripts (Supplementary Methods S7).
+
+Model          : claude-opus-5
+Dates          : 11 August 2026 (with / without supplementary material)
+                 13 August 2026 (commercial / fine-tuned)
+Unit of work   : the unique (curated PD, arm-A PD, arm-B PD) text triple.
+                 638 triples for the supplementary comparison, propagated to
+                 762 pairs; 418 triples for the fine-tuned comparison,
+                 propagated to 698 pairs. Repeated triples are orthologous
+                 genes carrying identical descriptions.
+
+WHAT THE TAGGER WAS SHOWN
+-----------------------------------------------------------------------------
+The plan specifies reading each triple "printing curated PD, noSUPP PD,
+withSUPP PD and the tier transition". The arm names and the tier transition
+were therefore visible. Similarity scores were not shown and there is no
+record of them being supplied.
+
+This is a known limitation: the labels were assigned with knowledge of which
+arm scored better. It is the circularity the blind re-check in blind_check/
+is designed to remove.
+
+THE INSTRUCTION
+-----------------------------------------------------------------------------
+Recorded in the plan as decisions locked before the work began:
+
+  - No classifier code. Every changed PD is read and tagged individually.
+    "Rules would beg the question the tagging exists to answer."
+  - Both directions, degraded and improved, tagged with one shared
+    direction-neutral taxonomy, so the two can be compared like for like.
+  - Every tag and note is a judgement, written out explicitly. No rules, and
+    no inference from the metrics.
+  - Notes are short and specific, and are mandatory for `other` and
+    `different_entity`.
+  - This is a first pass; an author verifies afterwards.
+
+THE TAXONOMY
+-----------------------------------------------------------------------------
+Direction-neutral by construction. The `tier_change` column carries the
+direction; the tag does not.
+
+symbol_abbreviation_identical
+    Same meaning; one side is the compressed or expanded form of the other
+    via the gene symbol.
+    e.g. "histone H2B variant H2B.Z" against "histone H2B.Z"
+
+nomenclature_style_swap
+    Same entity, but canonical family nomenclature replaced by a functional,
+    complex or localisation paraphrase. No information change.
+    e.g. "cullin-1" against "SCF ubiquitin ligase complex subunit CUL1"
+
+information_gain
+    Genuinely new, correct, specific content that the other arm lacks.
+    e.g. "hypothetical protein" to a named, correct product
+
+information_loss
+    Dropped to a vaguer or family-level term with no compensating detail.
+
+hedge_only
+    Differs only by putative / probable / conserved.
+    DEFINED BUT NEVER ASSIGNED: 0 of 1,056 triples.
+
+different_entity
+    Identity actually changed; one arm is wrong.
+    e.g. "bromodomain protein 5 (BDP5)" against "TBP-associated factor TAF1"
+
+pipeline_failure_meta_text
+    Refusal or commentary leaked into the PD field.
+    e.g. "This PD cannot be recommended as it states no relevant gene info
+    exists..."
+
+other
+    Anything not fitting the above. Notes mandatory.
+
+NOTE ON THE DISTINCTION THAT MATTERED
+-----------------------------------------------------------------------------
+The plan singles out one boundary as the one the exercise exists to resolve:
+"information_gain versus symbol_abbreviation_identical / nomenclature_style_swap
+is the distinction that answers the user's question about the improvements."

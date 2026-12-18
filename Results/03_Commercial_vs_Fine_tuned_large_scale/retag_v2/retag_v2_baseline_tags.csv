@@ -1,0 +1,101 @@
+case_id,identity,information,correctness_likely,note,model,prompt
+T0003,same_entity,exchange,both_plausible,PD_1 states erythrocyte vesicle association while PD_2 states export instead,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0007,same_entity,none,both_plausible,component vs subunit is wording only,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0048,same_entity,exchange,pd2_doubtful,"PD_1 states the protein is itself exported protein 3, while PD_2 instead states complex membership/interaction with exported proteins, a reinterpretation not supported by the curated 'exported protein 3'",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0052,same_entity,exchange,pd2_doubtful,"PD_1 states the site-2 protease family, PD_2 instead states a sheddase activity, which misdescribes an intramembrane S2P protease",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0055,same_entity,loss_pd2,both_plausible,PD_2 drops the deadenylase function and the specific CCR4-2 identifier,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0066,same_entity,gain_pd2,both_plausible,PD_2 adds complex membership that PD_1 omits,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0067,same_entity,gain_pd2,both_plausible,PD_2 adds the Zn2Cys6 domain class and the specific symbol FZC79,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0068,same_entity,exchange,both_plausible,"PD_1 states transcription factor role, PD_2 states PRE-binding specificity",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0069,same_entity,loss_pd2,both_plausible,"PD_2 drops the phosphatase activity and the NIF-like descriptor, keeping only FCP family",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0071,same_entity,exchange,both_plausible,"PD_1 states blood-stage developmental regulation, PD_2 states the ApiAP2 transcription factor family",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0074,same_entity,loss_pd2,both_plausible,PD_2 drops the B-tubule microtubule inner protein detail.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0081,same_entity,exchange,cannot_tell,"PD_1 states gametocyte-stage specificity, PD_2 states the RRM domain/RNA-binding family",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0084,same_entity,exchange,both_plausible,"PD_1 states adhesive function, PD_2 states GPI anchoring",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0100,same_entity,loss_pd2,cannot_tell,PD_2 drops the Arp10/11 subunit specification retained in PD_1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0107,same_entity,none,both_plausible,recombinase vs recombination protein is wording for the same DMC1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0108,same_entity,exchange,pd2_doubtful,"PD_1 gives the specific symbol HapX while PD_2 instead states CCAAT-binding, a property of the CCAAT-binding complex that HapX associates with rather than binds directly",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0113,same_entity,exchange,both_plausible,PD_1 states pre-replicative complex membership while PD_2 supplies the specific CDC6 identity,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0121,same_entity,exchange,both_plausible,"PD_1 states female gametocyte development, PD_2 states partnership with AP2-FG instead",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0122,same_entity,gain_pd2,both_plausible,PD_2 adds TRAPPIII complex membership,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0129,same_entity,none,both_plausible,PD_2 is the abbreviated form of the same name,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0130,same_entity,gain_pd2,cannot_tell,"PD_2 adds TRAPPII complex membership, which cannot be verified from the generic curated PD.",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0144,same_entity,none,both_plausible,"""sigma subunit"" and ""sigma factor"" are synonymous wording for the same apicoplast RNA polymerase sigma protein",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0150,same_entity,none,both_plausible,"PD_2 appends the symbol SRP68, which merely restates the '68 kDa' designation already present",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0162,same_entity,exchange,cannot_tell,"PD_1 states mismatch repair function, PD_2 states MutSalpha complex membership instead",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0168,same_entity,none,both_plausible,Same protein KKIP5; 'kinetochore-associated' vs 'kinetochore' is wording only.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0169,same_entity,exchange,both_plausible,PD_1 states apicoplast localisation and iron-sulfur cluster assembly; PD_2 states the NifU-like family and scaffold role,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0172,same_entity,gain_pd2,both_plausible,PD_2 adds N-myristoylation and small GTPase descriptors,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0197,same_entity,exchange,both_plausible,PD_1 states apicoplast localisation while PD_2 states the NifU-like family and transfer role,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0202,same_entity,exchange,both_plausible,"PD_1 states gamete fusion context, PD_2 states membrane fusogen activity without the gamete specificity",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0219,same_entity,loss_pd2,both_plausible,"PD_2 drops the TRAPPI complex specification, retaining only the expanded TRAPP subunit name",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0221,same_entity,exchange,pd2_doubtful,"PD_1 states SPE2 binding, PD_2 instead claims schizogony specificity, which looks like a mis-expansion of the SIP2 acronym",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0226,same_entity,none,both_plausible,PD_2 merely expands the TFIIA abbreviation,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0235,same_entity,loss_pd2,both_plausible,PD_2 drops the FG-repeat qualifier,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0244,same_entity,loss_pd2,both_plausible,PD_2 drops the peroxisomal membrane anchor role stated by PD_1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0248,same_entity,gain_pd2,both_plausible,PD_2 adds FACT complex membership and the SPT16 subunit identity,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0256,same_entity,gain_pd2,both_plausible,PD_2 adds the inner dynein arm localisation/complex that PD_1 leaves generic,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0262,same_entity,exchange,cannot_tell,"PD_1 states penicillin cluster membership, PD_2 states transmembrane transport function",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0267,same_entity,loss_pd2,both_plausible,PD_2 drops the trans-Golgi network localisation stated by PD_1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0275,same_entity,gain_pd2,cannot_tell,PD_2 abbreviates the name to CARP6 and adds an EF-hand domain claim I cannot verify,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0320,same_entity,exchange,cannot_tell,"PD_1 states a regulatory role, PD_2 states a binding activity; neither claim is checkable against the generic curated PD",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0336,same_entity,exchange,both_plausible,"PD_1 states regulation of ESAG9-1, PD_2 states RNA-binding activity instead",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0348,same_entity,none,both_plausible,"Same protein named with equivalent wording; PD_1's kDa/symbol is reformatting, not information.",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0374,same_entity,loss_pd2,both_plausible,PD_2 drops the peroxisomal localisation stated by PD_1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0391,same_entity,loss_pd2,both_plausible,PD_2 drops the SKA complex membership; the spindle/kinetochore wording is just the expansion of SKA,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0396,same_entity,none,both_plausible,PD_2 expands the K-L abbreviation to kelch domain and uses the PPKL symbol; same name reformatted.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0409,same_entity,loss_pd2,both_plausible,PD_2 drops the tail-anchored protein insertion pathway expansion,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0411,same_entity,none,both_plausible,"PPM and PP2C are alternative names for the same phosphatase family, so no information moves",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0414,same_entity,exchange,both_plausible,"PD_1 states the periodic tryptophan protein family name, PD_2 instead states the pre-rRNA-processing function",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0435,same_entity,gain_pd2,both_plausible,PD_2 adds the CorA-like family and Mg2+ substrate.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0439,same_entity,exchange,both_plausible,PD_1 names the specific member FZC22 while PD_2 adds the fungal-specific qualifier,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0466,same_entity,exchange,cannot_tell,PD_1 states the RRM domain while PD_2 states CUGBP Elav-like family membership; neither claim is checkable against the generic curated PD,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0477,same_entity,exchange,pd1_doubtful,PD_1 states a splicing-factor role and the CPSF73 symbol while PD_2 states the cleavage and polyadenylation specificity factor complex and subunit number; CPSF73 is a 3'-end processing endonuclease rather than a splicing factor,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0489,same_entity,loss_pd2,both_plausible,PD_2 drops the specific symbol FZC77,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0505,same_entity,loss_pd2,both_plausible,PD_2 drops the lapatinib-binding specificity; Tb prefix is not information,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0511,same_entity,gain_pd2,both_plausible,"PD_2 adds Maurer's cleft localisation, consistent with SEMP1",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0512,same_entity,none,both_plausible,PD_2 expands IMC and renders the member number as the symbol ISC3; no added information,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0531,same_entity,exchange,both_plausible,"PD_1 states fungal-specific, PD_2 adds the specific symbol FZC87",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0537,same_entity,exchange,cannot_tell,PD_1 states palmitoyltransferase activity while PD_2 states a zygote development role instead; the developmental claim cannot be checked,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0544,same_entity,exchange,both_plausible,PD_1 states ER localisation and calcium binding; PD_2 instead states the CREC family and the symbol ERC,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0565,same_entity,none,both_plausible,PD_2 expands the symbol ATrx2 into apicoplast thioredoxin 2; expansion is not information.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0569,same_entity,exchange,both_plausible,"PD_1 states ookinete development role, PD_2 states ApiAP2 transcription factor family",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0574,same_entity,loss_pd2,both_plausible,PD_2 drops the kinetochore association stated by PD_1.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0589,same_entity,exchange,both_plausible,"PD_1 states PDE-inhibitor sensitivity while PD_2 states cAMP response, each absent from the other",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0594,same_entity,exchange,both_plausible,PD_1 states rhoptry neck localisation while PD_2 states the apical asparagine-rich description,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0610,same_entity,loss_pd2,both_plausible,PD_2 drops the Kelch10 identifier and beta-propeller domain stated by PD_1,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0627,same_entity,loss_pd2,both_plausible,"PD_2 drops the tail-anchored protein insertion (GET) pathway detail, giving only generic protein transport.",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0633,same_entity,exchange,both_plausible,PD_1 states the protein-only RNase P identity; PD_2 instead states tRNA processing as the function,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0645,same_entity,exchange,both_plausible,PD_1 adds the specific symbol FZC68 while PD_2 adds the fungal-specific family qualifier,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0650,same_entity,exchange,both_plausible,"PD_1 states the gametocytogenesis role, PD_2 states the ApiAP2 transcription factor family and the AP2-G3 identifier",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0655,same_entity,exchange,pd2_doubtful,"PD_1 states cohesin complex membership while PD_2 states a DNA replication licensing role, which belongs to MCM proteins rather than RAD21",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0656,same_entity,exchange,pd2_doubtful,"PD_1 states transferase activity while PD_2 states only a secondary metabolite pathway role, which conflicts with the curated farnesyl-diphosphate farnesyltransferase assignment",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0684,same_entity,exchange,both_plausible,PD_1 states CCR4-NOT complex membership while PD_2 states a gametocyte development role,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0692,same_entity,gain_pd2,both_plausible,PD_2 adds the FACT complex subunit SPT16 identity,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0696,same_entity,loss_pd2,both_plausible,"PD_2 drops the specific TRAPPI subcomplex assignment, keeping only the generic complex and subunit number",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0711,same_entity,exchange,both_plausible,PD_1 states the WD repeat domain while PD_2 states the glucose-induced degradation (GID/CTLH) role and GID7 symbol,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0733,same_entity,exchange,cannot_tell,"PD_1 states a cleavage furrow positioning role, PD_2 states cytoskeleton association; the functional claim cannot be checked",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0756,same_entity,gain_pd2,both_plausible,PD_2 adds HOPS/CORVET complex membership,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0782,same_entity,none,both_plausible,"same name, only wording differs",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0791,same_entity,gain_pd2,both_plausible,PD_2 adds the specific symbol ZAP103 and transcriptional regulator role,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0794,same_entity,exchange,pd2_doubtful,"PD_1 states the intra-erythrocytic induced-structure localisation while PD_2 states export and a role in schizont sequestration, a function reported for IPIS3 rather than IPIS2",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0823,same_entity,exchange,both_plausible,"PD_1 states α-1,6-mannanase activity; PD_2 states cell wall localisation and galactomannan cross-linking role",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0824,same_entity,none,both_plausible,"Same AKiT4 kinetochore protein, wording only.",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0841,same_entity,exchange,pd2_doubtful,PD_1 states copper transport while PD_2 instead states a sporozoite transmission role; the transporter function in the curated PD is replaced by an unverifiable phenotypic claim,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0843,same_entity,loss_pd2,both_plausible,PD_2 drops the serine/threonine specificity,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0846,same_entity,loss_pd2,both_plausible,PD_2 drops the prodrug activation and resistance function,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0847,same_entity,exchange,both_plausible,"PD_1 states the enzyme class and substrate, PD_2 states only the phospholipid biosynthesis pathway role",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0853,same_entity,gain_pd2,both_plausible,PD_2 adds proteasome association,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0860,same_entity,gain_pd2,both_plausible,PD_2 adds the thioredoxin domain for the same PhLP3 protein,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0872,same_entity,gain_pd2,pd2_doubtful,"PD_2 adds the fungal-specific qualifier but renders the domain as 'zinc finger C65', apparently a garbled form of the Zn(2)-Cys(6) / C6 zinc finger",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0918,same_entity,gain_pd2,both_plausible,PD_2 states serine/threonine kinase specificity that PD_1 omits,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0920,same_entity,gain_pd2,cannot_tell,"PD_2 adds apicoplast localization, which the curated PD does not confirm",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0925,same_entity,exchange,both_plausible,PD_1 states fungal-specific; PD_2 adds the specific symbol FZC54,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0929,same_entity,exchange,both_plausible,"PD_1 states surface association, PD_2 instead states cell body membrane localisation",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0938,same_entity,exchange,both_plausible,PD_1 states the CCR4 domain; PD_2 instead states deadenylase activity and cytoplasmic localisation,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0952,same_entity,loss_pd2,cannot_tell,"PD_2 only expands the LBPK1 symbol while PD_1 additionally assigns the Tousled-like kinase family, which I cannot verify",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0953,same_entity,none,both_plausible,ApiAP2 family naming and AP2 domain naming are equivalent conventions for the same factor,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T0993,same_entity,exchange,both_plausible,"PD_1 states deadenylase activity, PD_2 adds the specific designation CCR4-2",claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T1012,same_entity,gain_pd2,both_plausible,PD_2 adds the CCR4 domain and the specific member designation CCR4-2,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T1029,same_entity,gain_pd2,both_plausible,PD_2 adds the DNA replication licensing role.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
+T1044,same_entity,loss_pd2,both_plausible,PD_2 drops the tyrosine recombinase family designation and the INT symbol.,claude-opus-5,RETAG_V2_PROMPT_asrun_2026-10-22.md
